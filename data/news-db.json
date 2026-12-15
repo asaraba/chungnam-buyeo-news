@@ -1,7 +1,46 @@
 {
-  "updatedAt": "2026-12-15T23:14:15.127Z",
-  "count": 381,
+  "updatedAt": "2026-12-15T23:26:15.455Z",
+  "count": 389,
   "articles": [
+    {
+      "id": "23a581a4fddda853",
+      "title": "충남도의회, 예산 의결하고 폐회",
+      "summary": "충청남도의회(의장 조철기)는 15일 제372회 정례회 제4차 본회의를 열고 2027년도 충남도와 충남도교육청 예산안 등 94개 안건을 처리한 뒤 폐회했다. 이번 정례회는 41일간 이어졌다. 의회는 행정사무감사에서 도정과 교육행정 추진 상황을 검증해 867건의 시정...",
+      "url": "https://cp.news.search.daum.net/p/185640435",
+      "press": "대전뉴스",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-15T23:20:10.596Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-15T23:26:15.454Z",
+      "starred": false
+    },
+    {
+      "id": "a26bfe7d3429f6a2",
+      "title": "[인사] 충남도교육청",
+      "summary": "배준혁 ▲부여고 이상수 ▲예산여자고 정현욱 ▲천안 임주연, 이명선, 김주희, 오헌 ▲공주 이우찬, 김예원 ▲보령 김나현, 김민선, 김정아, 박병소, 최인호, 김보경, 박종은 ▲아산 정재훈, 홍민일 ▲서산 백의주, 남궁민선, 명재민, 고은정, 강채윤, 김태석 ▲논산계룡 도성훈, 서유진, 조여진, 이세빈 ▲당진...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095557",
+      "press": "신아일보",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청",
+        "부여교육지원청",
+        "부여고등학교"
+      ],
+      "publishedAt": "2026-12-15T23:19:45.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google",
+        "Naver"
+      ],
+      "collectedAt": "2026-12-15T23:26:15.453Z",
+      "starred": false
+    },
     {
       "id": "9c1b52a2ed8ddccf",
       "title": "충청권 청렴도 평가 ‘희비’… 충남도 1등급·대전시 2등급 도약 속 대전·세종교육청 4등급 추락",
@@ -623,6 +662,24 @@
       "starred": false
     },
     {
+      "id": "55bb4dcef000c5ef",
+      "title": "충남교육청, 일반직공무원 907명 정기인사 단행…서기관 승진 6명",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1abzJWV2xFTHRSNzlaS2NhaXFLYUxodHBCT19lU0pzeXg1T2xlNHFDeENQVW0yOWpfTlpXbzVLZzFhWUx1UUxOcnpDZzlUdnZIX3Mw?oc=5",
+      "press": "아산데일리",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-15T10:26:28.000Z",
+      "publishedDateKST": "2026-12-15",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-15T23:26:15.453Z",
+      "starred": false
+    },
+    {
       "id": "b65f97a03baa1860",
       "title": "[인사] 충남교육청",
       "summary": "배준혁 ▲부여고 이상수 ▲예산여자고 정현욱 ▲천안 임주연, 이명선, 김주희, 오헌 ▲공주 이우찬, 김예원 ▲보령 김나현, 김민선, 김정아, 박병소, 최인호, 김보경, 박종은 ▲아산 정재훈, 홍민일 ▲서산 백의주, 남궁민선, 명재민, 고은정, 강채윤, 김태석 ▲논산계룡 도성훈, 서유진, 조여진, 이세빈 ▲당진...",
@@ -925,6 +982,24 @@
         "Google"
       ],
       "collectedAt": "2026-12-15T23:14:15.126Z",
+      "starred": false
+    },
+    {
+      "id": "c26f142148477831",
+      "title": "충남교육청, 고3 900명 대상 청년정책 특강…주거·일자리 정보 제공",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPeW1HTWdwMjlEVmRCbG0tVnE0d0RBTl9yRW9vQkEySlpWcXhBVm85N0YxbXgwWnJzUEJYcXZ4b0wtYUcxZXJJUUpjM3pSajhFRDdVbDlGY1c0UUg1Zjdha3dpXy1UVWVOM0ExcGlB?oc=5",
+      "press": "국제뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-15T08:53:00.000Z",
+      "publishedDateKST": "2026-12-15",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-15T23:26:15.453Z",
       "starred": false
     },
     {
@@ -3051,6 +3126,24 @@
       "starred": false
     },
     {
+      "id": "57da2eb633fe0c0e",
+      "title": "충남교육청, 경력 자동 산정 프로그램 개발",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWQjFhMmJ6WmZqZGpWUmZMOGRaSVFYWlZuRThmM1E2U1E3aVl0aUxIWXl0RThUbDB3TEJRM3BRYzUtTDFabFl1UTJVc0d3OTdvc0k3X3JGeWlaai13ckxyV0plSmN1dWJNUHc?oc=5",
+      "press": "금강일보",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-14T03:58:18.000Z",
+      "publishedDateKST": "2026-12-14",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-15T23:26:15.453Z",
+      "starred": false
+    },
+    {
       "id": "97f6915bfe7ebe9b",
       "title": "충남교육청, 교원 경력 산정 프로그램 ‘호봉:온(ON)’ 개발·보급",
       "summary": "",
@@ -3804,6 +3897,24 @@
         "Google"
       ],
       "collectedAt": "2026-12-15T06:11:48.465Z",
+      "starred": false
+    },
+    {
+      "id": "cf5dccc472ba9373",
+      "title": "충남교육청, 감사원 자체감사 평가 전국 1위…5년 연속 최고 등급",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oODIzaXNaM0hGMlBVOXZNeXk2ZEdNZXNqSnVDNjVmS2JrTEJBMUx2ODU3OXVNSklaRkF2cVluYjd1T2l6N0ItejB6TGQybTVFVTl4YWFPSnFzWV9jRFM3bjdMekRKUWFxak1IdnpB?oc=5",
+      "press": "gukjenews.com",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-10T11:36:57.000Z",
+      "publishedDateKST": "2026-12-10",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-15T23:26:15.454Z",
       "starred": false
     },
     {
@@ -4693,6 +4804,24 @@
       "starred": false
     },
     {
+      "id": "95c5b44801d77b05",
+      "title": "부여교육지원청, 딥페이크 예방 등굣길 캠페인",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtVzR1OG5ybXM0Y0hZbEF2SGlqdHptaVVla2VlMWF4azR4RGFmZE8zWlpsQ085c2xhY2xxa1Q1bG9fb1RTbU5iSDNSN1c2WGswTWNIQVplc2stNG9YS0F3UjlDTUtUY0swSXfSAW5BVV95cUxNei1Gekk3Tjk2WmlieDh2cnAtZFJ1MWQ2aUducFB4bmZwOEpTMEttZFhGaEM1ZVE5emlmQ2dKLWxMTTl0UDE5cnFjTkpic0YtTzl3eVFKOWtVNi00eTllZzdPcHF5LWd4elJNWlJjZw?oc=5",
+      "press": "중부매일",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "부여교육지원청"
+      ],
+      "publishedAt": "2026-10-30T07:00:00.000Z",
+      "publishedDateKST": "2026-10-30",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-15T23:26:15.454Z",
+      "starred": false
+    },
+    {
       "id": "8bd7e4ef640c3bd0",
       "title": "부여교육지원청, ‘2026 소부리 가을 예술 축제’ 개최",
       "summary": "",
@@ -4726,6 +4855,24 @@
         "Google"
       ],
       "collectedAt": "2026-12-15T06:07:12.724Z",
+      "starred": false
+    },
+    {
+      "id": "6efd4ae3110bc62a",
+      "title": "부여고, ‘2026 제6회 국제교육 나눔 한마당’ 참가",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wbVdMNEpXeVlGeUFKckxtRktTVmJLdmxzaW1XMElxZ0lqQXpELXhnSTJKb1ZZeWhLRnZzRmVkYlg0bzhsdGZicXRsQ3NEUnlaU3NtZ1pwYmJiLXkzc3hUMDU5QXhsQ1E?oc=5",
+      "press": "엠뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "부여고등학교"
+      ],
+      "publishedAt": "2026-10-27T07:00:00.000Z",
+      "publishedDateKST": "2026-10-27",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-15T23:26:15.455Z",
       "starred": false
     },
     {
