@@ -1,0 +1,97 @@
+{
+  "runs": [
+    {
+      "runId": "run-1797376449467",
+      "trigger": "startup",
+      "startedAt": "2026-12-15T23:14:09.467Z",
+      "finishedAt": "2026-12-15T23:14:15.132Z",
+      "durationMs": 5665,
+      "fetchedRawCount": 385,
+      "matchedCount": 331,
+      "totalCount": 381,
+      "addedCount": 91,
+      "updatedCount": 25,
+      "todayAddedCount": 16,
+      "sourceStats": {
+        "Google": {
+          "raw": 265,
+          "ok": 3,
+          "fail": 0
+        },
+        "Naver": {
+          "raw": 60,
+          "ok": 6,
+          "fail": 0
+        },
+        "Daum": {
+          "raw": 60,
+          "ok": 6,
+          "fail": 0
+        }
+      },
+      "errors": []
+    },
+    {
+      "runId": "run-1797315102932",
+      "trigger": "manual",
+      "startedAt": "2026-12-15T06:11:42.932Z",
+      "finishedAt": "2026-12-15T06:11:48.472Z",
+      "durationMs": 5540,
+      "fetchedRawCount": 377,
+      "matchedCount": 311,
+      "totalCount": 290,
+      "addedCount": 22,
+      "updatedCount": 3,
+      "todayAddedCount": 5,
+      "sourceStats": {
+        "Google": {
+          "raw": 257,
+          "ok": 3,
+          "fail": 0
+        },
+        "Naver": {
+          "raw": 60,
+          "ok": 6,
+          "fail": 0
+        },
+        "Daum": {
+          "raw": 60,
+          "ok": 6,
+          "fail": 0
+        }
+      },
+      "errors": []
+    },
+    {
+      "runId": "run-1797314822672",
+      "trigger": "cli",
+      "startedAt": "2026-12-15T06:07:02.672Z",
+      "finishedAt": "2026-12-15T06:07:12.735Z",
+      "durationMs": 10063,
+      "fetchedRawCount": 378,
+      "matchedCount": 308,
+      "totalCount": 268,
+      "addedCount": 268,
+      "updatedCount": 15,
+      "todayAddedCount": 36,
+      "sourceStats": {
+        "Google": {
+          "raw": 258,
+          "ok": 3,
+          "fail": 0
+        },
+        "Naver": {
+          "raw": 60,
+          "ok": 6,
+          "fail": 0
+        },
+        "Daum": {
+          "raw": 60,
+          "ok": 6,
+          "fail": 0
+        }
+      },
+      "errors": []
+    }
+  ]
+}

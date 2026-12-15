@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "fluid": true,
+  "functions": {
+    "api/news.mjs": {
+      "includeFiles": "data/**",
+      "maxDuration": 30
+    }
+  }
+}

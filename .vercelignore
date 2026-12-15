@@ -1,0 +1,9 @@
+dist
+tests
+.git
+.github
+*.bat
+*.ps1
+render.yaml
+build-static.js
+collect.js
