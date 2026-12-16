@@ -1,6 +1,37 @@
 {
   "runs": [
     {
+      "runId": "run-1797414397614",
+      "trigger": "cli",
+      "startedAt": "2026-12-16T09:46:37.614Z",
+      "finishedAt": "2026-12-16T09:46:44.501Z",
+      "durationMs": 6887,
+      "fetchedRawCount": 384,
+      "matchedCount": 325,
+      "totalCount": 457,
+      "addedCount": 68,
+      "updatedCount": 17,
+      "todayAddedCount": 62,
+      "sourceStats": {
+        "Google": {
+          "raw": 264,
+          "ok": 3,
+          "fail": 0
+        },
+        "Naver": {
+          "raw": 60,
+          "ok": 6,
+          "fail": 0
+        },
+        "Daum": {
+          "raw": 60,
+          "ok": 6,
+          "fail": 0
+        }
+      },
+      "errors": []
+    },
+    {
       "runId": "run-1797377167869",
       "trigger": "cli",
       "startedAt": "2026-12-15T23:26:07.869Z",
