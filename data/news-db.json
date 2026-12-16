@@ -1,7 +1,522 @@
 {
-  "updatedAt": "2026-12-16T09:46:44.498Z",
-  "count": 457,
+  "updatedAt": "2026-12-16T22:57:17.757Z",
+  "count": 501,
   "articles": [
+    {
+      "id": "36ffa5de5c123c70",
+      "title": "[사랑방] 관훈클럽 外",
+      "summary": "◆관훈클럽(총무 이하원 조선일보 외교안보 에디터)은 22일 오전 11시 30분 한국프레스센터에서 2026년도(제73차) 정기총회를 개최한다. ◆아이돌 그룹 방탄소년단 멤버 지민이 충남지역 학생들을 위해 장학금 1억원을 기탁했다고 충남교육청이 16일 밝혔다.",
+      "url": "https://www.joongang.co.kr/article/25488243",
+      "press": "중앙일보",
+      "mediaType": "중앙지",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T22:57:12.562Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "0ca47aacb32f86eb",
+      "title": "[오늘의 주요 일정] 대전·충남(17일, 목)",
+      "summary": "= ◇대전시 -허태정 시장 14:30 공공어린이재활병원 방문재활사업 기탁식(공공어린이재활병원) ◇대전교육청 -오석진 교육감 15:00 행복이음교육지구 제3기 업무협약식(교육감실) ◇충남도 -박수현 도지사 14:00 AI수도충남 비전선포식(도청 문예회관) ◇충남교육청 -이병도 교육감 09:00 2027 교육...",
+      "url": "https://www.news1.kr/local/daejeon-chungnam/6389410",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T20:57:12.562Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "d70f2774afe44898",
+      "title": "방탄소년단 지민, 충남교육청 기탁으로 이어간 선한 영향력",
+      "summary": "충남교육청은 16일 지민으로부터 장학금 1억 원을 기탁받았다고 밝혔다. 이번 기탁금은 충남교육청 교육사랑장학재단을 통해 경제적 어려움을 겪는 지역 학생들을 지원하는 데 사용될 예정이다. 충남교육청은 따뜻한 나눔을 실천한 지민에게 교육감 명의의 감사 서한을 전달했다. 그간 교육과 아동 복지를 위한...",
+      "url": "https://enter.etoday.co.kr/news/view/306796",
+      "press": "비즈엔터",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T16:25:00.000Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Google",
+        "Naver"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "be17d13cd6184ba6",
+      "title": "서산시, 종합청렴도 4등급…노력도 2단계 하락한 5등급",
+      "summary": "다른 유관기관으로 충남교육청은 3등급, 농협중앙회(2등급), 산림조합(3등급), 수협중앙회(3등급), 대한체육회(4등급), 한국농어촌공사의 경우 청렴노력도가 전년에 비해 한 단계 떨어진 4등급을 맞았다. 조사기간은 2026년 8~11월로 전화·이메일·모바일을 통해 이뤄졌다. 서산시의 종합청렴도 하락은...",
+      "url": "https://www.kukinews.com/article/view/kuk202612160261?mtm_campaign=naver",
+      "press": "쿠키뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T14:57:12.562Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Naver",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "565589662adcaf22",
+      "title": "전북교육청, 교권침해 보호조치 비용 구상권 행사 추진",
+      "summary": "것은 물론 교육활동 침해행위에 대한 사회적 경각심을 높여 침해행위를 예방하는 효과도 거둘 것으로 기대하고 있다. 한편 충남교육청도 지난 8월 교권침해 학부모를 상대로 피해교사 2명의 보호조치 비용(190만 원)에 대한 구상권을 청구하는 등 가해자에 대한 법적...",
+      "url": "https://cp.news.search.daum.net/p/185696857",
+      "press": "글로벌뉴스통신",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T14:57:12.447Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "3912edf2482b271e",
+      "title": "이지윤 충남도의회 보건복지환경위원장, 의정 발전 공로패 수상",
+      "summary": "조직·인사·예산에 관한 독립적인 법적 기반 마련을 촉구했다. 입법 분야에서는 충청남도교육청 학생맞춤 통합지원 조례안 충청남도교육청 헌혈교육 활성화 조례안 충청남도 보육교직원 권익 보호 및 지원에 관한 조례안 충청남도 탄소중립·녹색성장 기본 조례...",
+      "url": "https://cp.news.search.daum.net/p/185693011",
+      "press": "C뉴스041",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T14:57:12.447Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "e778659ef3b61892",
+      "title": "당진시·유관기관 청렴도 결과 나와…청렴노력도 4등급, 당진화력 2등급",
+      "summary": "다른 유관기관으로 충남교육청은 3등급, 한국동서발전(당진화력)이 채감도와 노력도에서 단계가 상승하며 2등급을 기록했다. 농협중앙회(2등급), 산림조합(3등급), 수협중앙회(3등급), 대한체육회(4등급), 한국농어촌공사의 경우 청렴노력도가 전년에 비해 한 단계 떨어진 4등급을 맞았다. 조사기간은 2026년 8...",
+      "url": "https://www.kukinews.com/article/view/kuk202612160256?mtm_campaign=naver",
+      "press": "쿠키뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T13:57:12.562Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Naver",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "c0ec63325387279f",
+      "title": "충남교육청, 학교안전대응팀 운영…학교별 위험 정보 통합 관리한다",
+      "summary": "충남교육청은 학교 내 위기 상황에 신속하고 체계적으로 대응하기 위해 '학교안전대응팀'을 구성해 운영한다고 16일 밝혔다. 최근 세종지역 학교에서 발생한 흉기 피습 사건 등으로 학교 안전에 대한 우려가 커진 데 따른 조치다. 학교안전대응팀은 이달 말까지 도내 전체 학교와 교육기관을 대상으로 안전관리...",
+      "url": "https://www.nocutnews.co.kr/news/6623067?utm_source=naver&utm_medium=article&utm_campaign=20261216221929",
+      "press": "노컷뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T13:57:12.562Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Naver",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "6a233066504f3acf",
+      "title": "충남교육청, 2027년 학교민주시민교육 정책 방향 논의",
+      "summary": "교육계, 학부모, 관련 기관 전문가 등 10명이 참석해 2026년 운영 성과와 2027년 기본계획에 대한 의견을 교환했다. 회의에서는 충남민주시민학교 운영 개선, 학교 민주주의 지수 활용 방안 등이 주요 안건으로 다뤄졌다. 2027년에는 월별 주제를 학급회의와 연계해...",
+      "url": "https://cp.news.search.daum.net/p/185692475",
+      "press": "웹이코노미",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T13:57:12.447Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "6a69d9f761839185",
+      "title": "충남교육청, 2026년 학교 환경교육 자문위원회 개최",
+      "summary": "충남교육청은 16일 제2회의실에서 자문위원 13명이 참석한 가운데 학교 환경교육 자문위원회를 열었다. 이번 회의에서는 올해 추진한 생태 전환 환경교육의 성과를 점검하고, 2027년 중점 추진 과제에 대한 의견을 들었다. 주요 성과로는 초중고 환경교육 연간 4차시...",
+      "url": "https://cp.news.search.daum.net/p/185692467",
+      "press": "웹이코노미",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T13:42:19.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "e1cb8136d89891a5",
+      "title": "충남교육청, 내년 학생 주도 환경교육 확대",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsTEp5NVBEekliOWpSd3RtMjExdU9RQlNBTlpSaFhwcFViUzUwRzR4b05XdzRqcnJRZjBZQXlXN1Bxcjh2a0hGdjQ4OVhEVlB2RzZLemNEd1BtbWp6V0E?oc=5",
+      "press": "놀뫼신문",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T13:15:56.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "a5dddcc9857f05e2",
+      "title": "충남교육청 ‘2026 제2차 학교 환경교육 자문위원회’ 성황리 개최",
+      "summary": "2027년 중점 추진 과제 자문 충남학생환경회 확대 등 학생 주도 생태 시민 활동 강화 [천지일보 충남=김지현 기자] 충남교육청(교육감 이병도)이 16일(수) 도교육청 제2회의실에서 관계 기관 전문가, 학교 현장 교원, 환경단체 관계자 등 자문위원 13명이 참석한...",
+      "url": "https://cp.news.search.daum.net/p/185691784",
+      "press": "천지일보",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T13:14:14.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.754Z",
+      "starred": false
+    },
+    {
+      "id": "d5d750d3cb184ec8",
+      "title": "BTS 지민, 충남교육청에 장학금 1억 원 기탁",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0TVVidnJHWFRiZkJtVm9pVnZlaHAyWlcta0s1MkpTM0NxYWRMbXRBblo1bDYxZ2o2b1pBNFFNMHozaml3bkVUamlfaHF3Wkg2?oc=5",
+      "press": "대전노컷",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T13:05:13.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "2096bba509de5610",
+      "title": "방탄소년단(BTS) 지민, 충남 학생들에게 장학금 1억 원 기탁",
+      "summary": "방탄소년단(BTS) 지민이 장학금 1억 원을 충남교육청에 기탁했다. 전달된 기탁금은 도교육청 교육사랑장학재단을 통해 교육 소외 학생들이 경제적 어려움을 극복하고 자신의 꿈을 키워 나갈 수 있도록 지원하는 데 쓰일 예정이다. 재단은 이번 기탁금에 힘입어 2027년 유초중고 장학생 수를 올해 334명에서...",
+      "url": "http://www.cctimes.kr/news/articleView.html?idxno=942782",
+      "press": "충청타임즈",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T12:57:13.192Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "b2ce93c36e9b8800",
+      "title": "충남교육청, 2027년 학교민주시민교육 정책 방향 논의",
+      "summary": "▲ 2026년 제2차 학교민주시민교육 자문위원회 모습-충남교육청 제공 충남교육청은 16일 충남교육청교육과정평가정보원에서 '2026년 제2차 학교민주시민교육 자문위원회'를 개최했다. 이번 자문위원회에는 도의회, 학계, 교육계, 학부모 및 민주시민교육 관련 기관·단체 전문가 등 10명의 자문위원이 참여해...",
+      "url": "http://www.cctimes.kr/news/articleView.html?idxno=942783",
+      "press": "충청타임즈",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T12:57:13.192Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "f7075f2287857fbc",
+      "title": "충남교육청, 2027년 학교민주시민교육 정책 방향 논의",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kY29SX2lDdWRFSFhLLVE0Ukw4UFRiM2ZJWGppTVAtaHRlMy1qRGVTVjlUM0xvS3h0X05RdW5JRmRkMzJrYTNpMkpDVDZ5Yy1RMFdFUTc3WThmdjZXc2R1Ymg2dzRUWlVHU1g2a0RuYw?oc=5",
+      "press": "금산중앙신문방송",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T12:50:22.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.754Z",
+      "starred": false
+    },
+    {
+      "id": "7099d9d9fcf9af4c",
+      "title": "충남교육청, 방탄소년단(BTS) 지민으로부터 장학금 1억 원 기탁받아",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wb3dtbW51X1BhLTJBaHU3OXQ1QUZEQzU5WXdkbC1Ea1FCS3lkRS1fN1J6M3RFWm80Qk0yVnRfbS1jUDlYdGxmekhYY3VXai1PRUg5NXdidk9uRWxYQ0pfSVJyZ3FZQm9tOE1EX0VHc27SAXRBVV95cUxNQ3BMMEYtMU5ORHlnZ1M3Rl9MT3F2MTlNLXZHZDlPLXo2bTNjSUdyTU81RjVTZWo5UlUtOEdJdVhFNTlqWjJycjNEYnNwUU1qZmVMcU5aWXJfUjdHT09YTWFaU0N0bFFYOVRYQS1sTV9GSEVOaQ?oc=5",
+      "press": "뉴스워커",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T12:21:00.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "7c21dd20b606668e",
+      "title": "충남교육청, 학교 내 위기 상황 신속 대응 위한 학교안전대응팀 구성·운영",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsRjNmR1FUc0I2Z08zME9ISExTbGRJYUJRUWRaQUo1N3R3WWd1c2dUbFhqbTlLemdJbUdxQ3EzLXRGekJzZnczV3pFMnlpanU5WXhNbkpYWGExektpTTdKczJUYmtxRkZ5SzNuVDgyd2zSAXRBVV95cUxPSnZOWFNpeHlvcWFOaVFMUVJzMVZWLTJnMzJBTEVXdzkzWkFDZjZrZUZUZElMU0dOc3NZTFY5eElHSmgtVlVjUGFYbkhJMDRma1daM1lfank4ZTd0azE3UF9vaEktMS04MkNVQ3FqOFkxSVZpZg?oc=5",
+      "press": "뉴스워커",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T11:40:00.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "3ee177532c06552c",
+      "title": "충남교육청, 학교안전대응팀 운영으로 학교 안전 강화",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWZlhFZktwVTVaT1pkVUJRMUk5aldaVENGb0daZ2RLZW4xSFRrS0phQkl6a1hONFhfQWYxRjgxVnBDVFBlUW45ZS04c0hoZFdodW56djlWSEQ0cTAwS1BJNUlmYkpodnVrM0UxQlpYWFhfUQ?oc=5",
+      "press": "웹이코노미",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T11:24:28.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "d02680956a507d00",
+      "title": "방탄소년단 지민, 충남교육청에 장학금 1억원 기탁",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CTU5ZNzVYYXdUMWlKZzRHTEZ5V016eHRvWmplOWUxbThyRm9XV3JfYUc4N2hhOXRIZ3QxbVNnaHpMbW5GSnVJZVowWUJGTEgyb290Uw?oc=5",
+      "press": "JTBC",
+      "mediaType": "중앙지",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T11:01:42.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.754Z",
+      "starred": false
+    },
+    {
+      "id": "b15bc63cba3932c7",
+      "title": "BTS 지민, 충남교육청에 장학금 1억원 기탁",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9haFlocHV5di1HeFZMX3M4UWN0c25lcWNqNkJOcF9nM0wxcUVDeGYybUdhUFFYQV9NLW1QdkViOTc0c0dLSjdHVjVjdG9lWmgwUF9FRXV0Nk5TVHFWNEt5eElNVzdEQTRoa1RzOEp3?oc=5",
+      "press": "충청투데이",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.754Z",
+      "starred": false
+    },
+    {
+      "id": "ed0de5ce4f66fddb",
+      "title": "공주교대, 초등돌봄·교육 우수기관 선정…교육부장관 표창",
+      "summary": "대전·충남교육청 및 지역 교육지원청과 연계한 AI·SW 방과후 프로그램과 한국과학창의재단의 초등 방과후 프로그램 공급사업도 운영하고 있다.... 충남 앵커 늘봄고도화 사업을 통해서는 공주·부여 등 충남 서남부권 8개 시·군을 중심으로 지역별 교육 여건과 학교 수요를 반영한 맞춤형 프로그램을 제공하고...",
+      "url": "https://www.kukinews.com/article/view/kuk202612160239?mtm_campaign=naver",
+      "press": "쿠키뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T10:57:14.557Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "63a94ff91d3f8954",
+      "title": "[인사] 충남교육청",
+      "summary": "김동표 ▲부여교육지원청 행정과장 김영기 ▲서천교육지원청 행정과장 안미경 ▲청양교육지원청 행정과장 윤은미 ▲예산교육지원청 행정과장 임재동 ▲태안교육지원청 행정과장 이혜영 ▲공주정명학교 행정실장 백승일 ▲논산계룡교육지원청 시설팀장 송기범 ▲안전총괄과 재난관리팀장 우의순...",
+      "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448746",
+      "press": "이코노뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청",
+        "부여교육지원청"
+      ],
+      "publishedAt": "2026-12-16T10:57:14.557Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Naver",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "80e1764a1dc60842",
+      "title": "천호성, 교권 침해에 칼 빼들었다…피해 교원 치료비 교육청이 우선 지...",
+      "summary": "앞서 충남도교육청도 지난 8월 교권 침해 학부모를 상대로 피해 교원 2명에게 지원한 보호조치 비용 190만 원에 대한 구상권을 청구하는 등 교육활동 침해에 대한 금전적 책임을 묻는 움직임이 확산하고 있다. 천호성 교육감은 이번 제도 추진을 통해 교원이 교육활동에 전념할 수 있는 실질적인 보호망을...",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895132",
+      "press": "한스경제",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T10:57:13.192Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "827d0496aa7486a7",
+      "title": "충남교육청, 2027년 민주시민교육 방향 논의…학교 현장 지원 방안도",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DaExudXF5SDh0bzFnU2NwOTQyZmNZQkNTUW9hRndzOWczSHZyaW9qcEVMbTlGZ0Z6T1JSanVhNVNDS0JoM3oxTndkWnVyelM0dXdjYVlPeEMtZExnVVhIeFBpZDA1QVFYZVdZeG5n?oc=5",
+      "press": "국제뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T10:53:33.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.754Z",
+      "starred": false
+    },
+    {
+      "id": "3317b508fff411ee",
+      "title": "충남교육청, '학교안전대응팀' 운영…이달 말까지 전 학교 점검",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JNy1KSUNBVWVxbUJfLU1abThtOWw4OEUtM2U1Ym1Ib182ODdQTHFRY2dNOFRRdm5kQy11SDdwRGZHdlhVR2xROUlobVhJSzY2Y2U2OFVDblZmN21zWTBmMHVn?oc=5",
+      "press": "티제이비",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T10:43:24.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.754Z",
+      "starred": false
+    },
+    {
+      "id": "115525009b3e79b7",
+      "title": "전북, 교권침해 치료비 가해자에 구상권 행사",
+      "summary": "앞서 충남도교육청은 지난 8월 교권침해 학부모를 상대로 피해교원 2명의 보호조치 비용 190만 원에 대한 구상권을 청구했다. 도교육청은 이번 구상권 행사를 통해 피해교원에 대한 보호를 강화하고 공적 예산 집행의 책임성을 높이는 한편 교육활동 침해행위에 대한 사회적 경각심을 높여 교권침해 예방에도...",
+      "url": "https://www.hangyo.com/news/article.html?no=110451",
+      "press": "한국교육신문",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T09:57:13.192Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
+      "id": "a08bb33a0abf87d4",
+      "title": "충남교육청, 학교 환경교육 자문위원회 열고 2027년 중점 과제 논의",
+      "summary": "충남교육청(교육감 이병도)이 기후 위기 시대에 발맞춘 학교 환경교육의 현장 안착과 실질적 활성화를 도모하기 위해 16일(수) 도교육청 제2회의실에서 관계 기관 전문가, 학교 현장 교원, 환경단체 관계자 등 자문위원 13명이 참석한 가운데 '2026년 제2차 충남교육청 학교 환경교육 자문위원회(정기회의)'를...",
+      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520174",
+      "press": "뉴스워커",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T09:53:00.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google",
+        "Naver"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.754Z",
+      "starred": false
+    },
     {
       "id": "e0aad491ec429d9f",
       "title": "충남교육청, 근골격계질환 예방 프로그램 확대 운영",
@@ -36,6 +551,24 @@
         "Google"
       ],
       "collectedAt": "2026-12-16T09:46:44.497Z",
+      "starred": false
+    },
+    {
+      "id": "eb65fff519f9ed93",
+      "title": "충남교육청, 근골격계질환 예방 프로그램 확대 운영",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OUGhFUFAyS2xuVnAxM0o1bWQzV3cyVmd2Si15SmJva3QxVFU3Q0lIMXk3ZmJpTmFpYWlNdDZIeVJSZVR3U2RsejE3bHpOdERh?oc=5",
+      "press": "CTN",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T09:05:59.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
       "starred": false
     },
     {
@@ -295,6 +828,24 @@
         "Daum"
       ],
       "collectedAt": "2026-12-16T09:46:44.497Z",
+      "starred": false
+    },
+    {
+      "id": "3bd07a254bfcdf80",
+      "title": "충남교육청, 학교 환경교육 강화…학생 주도 생태활동 확대",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1eGdsUnhVa3VvTWtkZkVDbjQtdWhaUjhXLXZyMXhHVk9JaXhTUWQ4UEJLY0kydWZ1RGZ5b3lZYUIwa21PU09XX0EyUkFHSTZHa2paYlp4Nm5TamFQVHNqajNhYWtOVHYyd3VFVWRNN0licXlrRlNnU0x30gF_QVVfeXFMUDczeGQ3UXJ0bF9ETUNRaElja2Z3Z2RVV3ZSVlFjTE1leWw5VG5xTGJEN2pVOF9OOHl6andtNnFxMjY0WnZLYXhfZVpyZUlzX0VjNHoyazJ2VTRsVEtWSERXS1dNRDlnU1hBaHpTWmVISEd2MUptSk9jbUowclVFaw?oc=5",
+      "press": "뉴데일리 충청세종",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T08:12:19.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.754Z",
       "starred": false
     },
     {
@@ -660,6 +1211,24 @@
       "starred": false
     },
     {
+      "id": "02557126619ca3dc",
+      "title": "BTS 지민, 충남교육청에 1억원 기탁",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVHlSTHcyODVrSzYwTzNTV1d6b0FsdUxMc0hObUIzTVg5MDYyMHhMY3hJYXo2bUtDZkl2bW1Cb3g1X2FPTzhBSWZVUm95YnA2RjFTUlZBOWxPcndmMFQ1aTUwdTZFWVMtS2NDUF9YaFVXcHls?oc=5",
+      "press": "홍성신문",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T06:42:00.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
       "id": "29c484dfe8846852",
       "title": "충남교육청, 학교안전대응팀 구성 운영",
       "summary": "",
@@ -675,6 +1244,24 @@
         "Google"
       ],
       "collectedAt": "2026-12-16T09:46:44.497Z",
+      "starred": false
+    },
+    {
+      "id": "e6aa2278add948f8",
+      "title": "충남도교육청, 독도의 날 맞아 다채로운 활동 펼친다",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vTzRCOW1NTzZUM2xQTmItNHFCX0k5M280VjVYbmpiYjJDRXNid2tkeWJQbXFLSHBiRmk5blpoVDNQMzREQ3hXb1NnQURNaG1ZUlBmUFJLTTlCb214ZTNiampMUnM5cTFYcmfSAW5BVV95cUxPdUdVOVYwT0hHZWlVT2RMbms1ZmlkOVp5aG90TUNvSlo1X0h5OC1BT1BEamppUTItU3FMYWJTOFJyLXgyZm15akVTOTdmbzU3UllmQTE0TXpSNDE4QUhoNFNfdk9aTXdNZl9kMU5jZw?oc=5",
+      "press": "중부매일",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T06:37:20.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
       "starred": false
     },
     {
@@ -769,6 +1356,24 @@
       "starred": false
     },
     {
+      "id": "71a9fd94ee1a0fb7",
+      "title": "BTS 지민, 충남교육청에 장학금 1억원 기탁",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRanVFTENKandXYXpzZUF5LTh3WTR2dzNqU1hfV1BSdFFYYkNyQXoyRjdDQjBXLVh6Zy1rY2laSm9JVzdOVXI1OVI5MktJbEVBYnNwSnF2azI4N0HSAWBBVV95cUxOWHE4ZXJ4dWVhd3Fyem5XS3RVNUgycFl5QVctR0dJU1Q1dDQxWVZWQjkwbXRVZm9HbnU4ZzhlT3VZY2xKMlc3SkkxeUpZWV9oczV3dHhsQ1NleWZJMGhfTjQ?oc=5",
+      "press": "연합뉴스",
+      "mediaType": "중앙지",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T06:00:06.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.754Z",
+      "starred": false
+    },
+    {
       "id": "351220544c15a218",
       "title": "충남교육청, 학교안전대응팀 구성·운영…학교 안전관리 강화",
       "summary": "",
@@ -859,6 +1464,24 @@
       "starred": false
     },
     {
+      "id": "42e7dfaf0d68d198",
+      "title": "충남교육청, 2027년 학교민주시민교육 추진 방향 논의",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRRURfUG9Zc1RYaEwySjVTeUFyYXhlSXBzV3RwVmNaaGJ6R05LTHhvbk1oVWFyczFoSW1SMEdDZUtMRXN5aHZiZkx6d2hwNmdDRHJ5YTJVRUp2TzV3eEo1dmNvT3kyOFZTb2tlZFZn?oc=5",
+      "press": "뉴스홈(newshome)",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T05:32:21.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
       "id": "86594fbabab5de0c",
       "title": "충남교육청, 학교안전대응팀 운영…모든 학교 안전 실태 점검",
       "summary": "",
@@ -874,6 +1497,24 @@
         "Google"
       ],
       "collectedAt": "2026-12-16T09:46:44.497Z",
+      "starred": false
+    },
+    {
+      "id": "728e6b501a56e979",
+      "title": "충남교육청, 학교안전대응팀 구성…전체 학교·기관 안전 점검",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SVF9kandKZHFCUjJXQlFPWGhZY1NVVzdVUldKUUxBUTNCaFdQZ3RXX29MX2hDUzJnejBwN0szTXpXRm5FMkpLUDU0X0otS0lvZUhHdmRXVlIwRWhqa2c?oc=5",
+      "press": "놀뫼신문",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T05:15:50.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
       "starred": false
     },
     {
@@ -913,6 +1554,24 @@
       "starred": false
     },
     {
+      "id": "dffa4ef2ba2b1fd7",
+      "title": "충남교육청, ‘2026 제2차 학교 환경교육 자문위원회’ 성황리 개최",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtb1V0N3hwdTRCblBLMHAyM1lHcl9RcjQ1WW15d2NYejQzdlFwWnFTR3V0REVoSXpXaUxuaFJvOUhaZzBnNXZmRVB3YUNfS1A1RVRuTkE2UktNVE9tWWxnd3BOeDJabERVRF9XX2x2MA?oc=5",
+      "press": "뉴스파이어",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T04:56:39.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
       "id": "37c6d1331f0678c4",
       "title": "충남교육청, 일반직 공무원 907명 정기인사 단행",
       "summary": "",
@@ -946,6 +1605,24 @@
         "Naver"
       ],
       "collectedAt": "2026-12-16T09:46:44.498Z",
+      "starred": false
+    },
+    {
+      "id": "3b4dbe0f94563f63",
+      "title": "충남교육청, 일반직공무원 1월 1일자 정기인사 단행",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZM1BBdVZWMnpVOUdjUXNWZ0lkRmo3NEFYVGNXWVJDUHUwYUNOS3Bld2FyZEp0LTRaMlNWZEhUaTZVbVdhSkpjeWVtdVFyZnJKdlpabGtFaWh0U0ZCN2JudGd5NkdPWEJWODd3b3l30gFyQVVfeXFMTlh2R0taTkNUdmswbmlRNHdYYWZnUnV6RkRqUTB3cHpBellqeWc4UmkzcllwQ3JYVFhyWEVIUkdDVmpUbTVwNEZ6QlEwNTJ6YVNnNUZCRkJLQUZ3RGR1TWFub2hMVFNOazVVbno4enYyUUtn?oc=5",
+      "press": "엔디엔뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-16T04:43:43.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
       "starred": false
     },
     {
@@ -2233,6 +2910,24 @@
       "starred": false
     },
     {
+      "id": "a2d8337bf9489620",
+      "title": "충남교육청, 수능 마친 고3 900명에 청년정책 안내",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LOHJTNXVhT0Y1QWhSQVRQTDUyMkstVTBRa1FtemJwd1hlanJfdzJPa04ydC1wMWU0RUUyQ0JVODRIQVRGVVRibzNrX0JWMGM4OFRIT3ZxajFmcEhpNXVwdklYU2xCRV9kVUpTQnRua1dOQQ?oc=5",
+      "press": "프라임경제",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-15T07:57:54.000Z",
+      "publishedDateKST": "2026-12-15",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
       "id": "08658c81b33adfb8",
       "title": "충남교육청, 교직원 근골격계질환 예방 지원 확대",
       "summary": "",
@@ -2410,6 +3105,24 @@
         "Google"
       ],
       "collectedAt": "2026-12-15T23:14:15.126Z",
+      "starred": false
+    },
+    {
+      "id": "b2392550d88ac520",
+      "title": "충남교육청, 2026년 학교운영위원장 전문성 향상 연수 개최",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lWVhFZWIwZDNCZWI1SWZyN0tybmQzQVlEYWVoQ2lvM0RNUmYzVEcyZHREbmxsbzd2TU9DdFFFbkRwblFHUE1kUUlsYnd0Q3A3TEHSAVJBVV95cUxOZVlYRWViMGQzQmViNUlmcjdLcm5kM0FZRGFlaENpbzNETVJmM1RHMmR0RG5sbG83dk1PQ3RRRW5EcG5RR1BNZFFJbGJ3dENwN0xB?oc=5",
+      "press": "프레스뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-15T06:35:18.000Z",
+      "publishedDateKST": "2026-12-15",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
       "starred": false
     },
     {
@@ -3466,6 +4179,24 @@
         "Google"
       ],
       "collectedAt": "2026-12-15T06:07:12.723Z",
+      "starred": false
+    },
+    {
+      "id": "e6043ed382ca1be5",
+      "title": "충남교육청, 2027학년도 교육감전형 출발기점·배정 간격 추첨",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yUWViRS16WUJ4VDBhSFFKRGxRclBRVFlkWFNhd3V0V0EyMnUzOVJHUmlWXzl5bGdyOVYzSTN0RlM0Tld1dGJrVGRxMlk3d2ZQMDdLeENqTEJPWDVuUTNUcUZXVS1oMkFFY2c?oc=5",
+      "press": "천지일보",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-14T11:43:44.000Z",
+      "publishedDateKST": "2026-12-14",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
       "starred": false
     },
     {
@@ -5068,6 +5799,24 @@
         "Google"
       ],
       "collectedAt": "2026-12-15T06:07:12.723Z",
+      "starred": false
+    },
+    {
+      "id": "2364abf177a1e21b",
+      "title": "부여교육지원청, 2026년 제2회 부여학생맞춤통합지원위원회 개최",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpcnBILVdkQXMtaFdEcFYwdEJ3c05VYVFGRVpzdWRiWVhfaHo4QkplMTJCQ3k4OS1VSmdhRFR3UDhkRVphdEpmckxiQTFVZw?oc=5",
+      "press": "밝은미래신문",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "부여교육지원청"
+      ],
+      "publishedAt": "2026-12-11T01:34:00.000Z",
+      "publishedDateKST": "2026-12-11",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
       "starred": false
     },
     {
@@ -6911,6 +7660,24 @@
       "starred": false
     },
     {
+      "id": "00e9ad9521432769",
+      "title": "부여교육지원청, 호주·뉴질랜드에서 ‘학생국제교류 해외영어캠프’ 운영",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uUzFsMUdHelhhMWxaQXNNcXFSaGU5dWJYT1prMThVcEVkdnRyT3JZRVc1MHZ5R1QxOEFtaEd1aG52WTVfbmg0ei1IUDlDWEFoVmt3MWVvQXA1MGZneTZ3Z0VLZDZwVzA?oc=5",
+      "press": "엠뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "부여교육지원청"
+      ],
+      "publishedAt": "2026-07-27T07:00:00.000Z",
+      "publishedDateKST": "2026-07-27",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
+      "starred": false
+    },
+    {
       "id": "a8d15c4a7ff13dd9",
       "title": "부여교육지원청, 온돌봄·방과후학교 현장지원 실시",
       "summary": "",
@@ -7484,6 +8251,24 @@
         "Google"
       ],
       "collectedAt": "2026-12-15T06:07:12.724Z",
+      "starred": false
+    },
+    {
+      "id": "8ce3e9d56a576d0b",
+      "title": "부여교육청, 특수교육 대상 학생 '초교 적응' 돕는다",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRbWZHRTJ3T0xNVnR1X0tTLTIyMEhzajFWN1IxN3JHT2tWR1NpRF9GakNJamtLN0VHSGZJbUVSREVuN3Z5LWpaUnNPdmV6NWdMY0hOeFhBSUtGS1FUbGl0Q1JpQlNpb1JNc0k1WkUyTjE3ZlE?oc=5",
+      "press": "충남일보",
+      "mediaType": "충남 지역신문",
+      "topics": [
+        "부여교육지원청"
+      ],
+      "publishedAt": "2026-02-25T08:00:00.000Z",
+      "publishedDateKST": "2026-02-25",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.755Z",
       "starred": false
     },
     {
@@ -8241,6 +9026,24 @@
         "Google"
       ],
       "collectedAt": "2026-12-15T06:07:12.724Z",
+      "starred": false
+    },
+    {
+      "id": "7746359114fd40c3",
+      "title": "부여고, 교육공동체 소통 산행 실시",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fM0ZhX1BaRzdwYnZIdFdhNFJ6WktCTmFlakhidVhBRkpDRDE4dDBXUGFFQkR0UkdFS2M2YzVhLXVyUkxsZzBRZlNQMzRWSWxTejZjSjVkLWRKajJha2VlbDVqT1o?oc=5",
+      "press": "엠뉴스",
+      "mediaType": "인터넷 신문",
+      "topics": [
+        "부여고등학교"
+      ],
+      "publishedAt": "2015-05-11T07:00:00.000Z",
+      "publishedDateKST": "2015-05-11",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-16T22:57:17.756Z",
       "starred": false
     },
     {
