@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2026-12-17T02:20:12.370Z",
-  "count": 708,
+  "updatedAt": "2026-12-17T02:23:22.297Z",
+  "count": 710,
   "articles": [
+    {
+      "id": "bd53ba605b943eee",
+      "title": "글항아리 논쟁의 본질, 책임질 수 없는 글에는 서명하지 않는 게 맞다.",
+      "summary": "교육부가 2022년 4월 발표한 조사에선 교수가 미성년자를 공저자로 올린 논문 1033건 가운데 96건이 부당한 저자 표시로 판정됐다. 이름을 올려준 교수는 69명이고, 중징계를 받은 건 3명 뿐이다. 유명인의 이름을 빌리고, 자식의 이름을 얹더니, 이젠 없는 사람의 이름을 지어냈다. 이런 흐름에서 인공지능은 별로...",
+      "url": "https://slownews.kr/171320",
+      "press": "슬로우뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:20:50.778Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-17T02:23:22.296Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "f72772fa0a7a1ca3",
+      "title": "AI 스마트안경·소형카메라로 수능 부정행위 ... 10년간 응시 못 한다",
+      "summary": "교육부는 17일 이 같은 내용을 담은 수능 부정행위 심의위원회 심의 결과를 해당 수험생들에게 통보한다고 밝혔다. 위원회는 지난 3일과 16일 두 차례... 교육부는 이들 6명에 대해 단순한 시험 규정 위반을 넘어 시험 관리 업무를 방해한 행위로 판단하고 위계에 의한 공무집행방해 혐의로 형사고발했다....",
+      "url": "http://www.queen.co.kr/news/articleView.html?idxno=468104",
+      "press": "Queen 이코노미퀸",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:20:50.778Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-17T02:23:22.296Z",
+      "starred": false,
+      "read": false
+    },
     {
       "id": "ec167708932d2e3d",
       "title": "수능 중대 부정행위 6명, 내년부터 10년간 韓대학 입학 불가",
@@ -111,7 +151,7 @@
       "url": "https://www.news1.kr/society/education/6390025",
       "press": "뉴스1",
       "mediaType": "중앙지",
-      "category": "교육정책",
+      "category": "안전·복지",
       "topics": [
         "교육이슈"
       ],
@@ -1778,7 +1818,7 @@
       ],
       "collectedAt": "2026-12-16T22:57:17.755Z",
       "starred": false,
-      "category": "행사·협약",
+      "category": "학생·입시",
       "read": false
     },
     {
@@ -1930,7 +1970,7 @@
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91662",
       "press": "인더스트리뉴스",
       "mediaType": "인터넷 신문",
-      "category": "학생·입시",
+      "category": "안전·복지",
       "topics": [
         "교육이슈"
       ],
@@ -2512,7 +2552,7 @@
       ],
       "collectedAt": "2026-12-16T22:57:17.755Z",
       "starred": false,
-      "category": "예산·행정",
+      "category": "안전·복지",
       "read": false
     },
     {
@@ -5389,7 +5429,7 @@
       ],
       "collectedAt": "2026-12-16T09:46:44.498Z",
       "starred": false,
-      "category": "예산·행정",
+      "category": "안전·복지",
       "read": false
     },
     {

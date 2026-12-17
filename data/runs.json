@@ -1,6 +1,83 @@
 {
   "runs": [
     {
+      "runId": "run-1797474102932",
+      "trigger": "cli",
+      "startedAt": "2026-12-17T02:21:42.932Z",
+      "finishedAt": "2026-12-17T02:23:22.300Z",
+      "durationMs": 99368,
+      "fetchedRawCount": 456,
+      "matchedCount": 403,
+      "totalCount": 710,
+      "addedCount": 2,
+      "updatedCount": 13,
+      "todayAddedCount": 2,
+      "sourceStats": {
+        "Google": {
+          "raw": 366,
+          "ok": 4,
+          "fail": 0
+        },
+        "Naver": {
+          "raw": 90,
+          "ok": 9,
+          "fail": 0
+        },
+        "Daum": {
+          "raw": 0,
+          "ok": 0,
+          "fail": 9
+        }
+      },
+      "errors": [
+        {
+          "collector": "Daum",
+          "query": "부여고등학교",
+          "message": "fetch failed"
+        },
+        {
+          "collector": "Daum",
+          "query": "부여고",
+          "message": "fetch failed"
+        },
+        {
+          "collector": "Daum",
+          "query": "부여교육지원청",
+          "message": "fetch failed"
+        },
+        {
+          "collector": "Daum",
+          "query": "부여교육청",
+          "message": "fetch failed"
+        },
+        {
+          "collector": "Daum",
+          "query": "충남교육청",
+          "message": "fetch failed"
+        },
+        {
+          "collector": "Daum",
+          "query": "충남도교육청",
+          "message": "fetch failed"
+        },
+        {
+          "collector": "Daum",
+          "query": "교육부",
+          "message": "fetch failed"
+        },
+        {
+          "collector": "Daum",
+          "query": "고교학점제",
+          "message": "fetch failed"
+        },
+        {
+          "collector": "Daum",
+          "query": "지방교육재정",
+          "message": "fetch failed"
+        }
+      ]
+    },
+    {
       "runId": "run-1797474002255",
       "trigger": "cli",
       "startedAt": "2026-12-17T02:20:02.255Z",
