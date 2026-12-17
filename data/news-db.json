@@ -6253,7 +6253,8 @@
       "press": "뉴스워커",
       "mediaType": "인터넷 신문",
       "topics": [
-        "충남교육청"
+        "충남교육청",
+        "교육이슈"
       ],
       "publishedAt": "2026-12-15T06:13:00.000Z",
       "publishedDateKST": "2026-12-15",
@@ -10315,7 +10316,8 @@
       "press": "투데이충남",
       "mediaType": "충남 지역신문",
       "topics": [
-        "부여교육지원청"
+        "부여교육지원청",
+        "교육이슈"
       ],
       "publishedAt": "2026-11-20T08:00:00.000Z",
       "publishedDateKST": "2026-11-20",
@@ -11726,6 +11728,26 @@
       "collectedAt": "2026-12-15T06:07:12.724Z",
       "starred": false,
       "category": "안전·복지",
+      "read": false
+    },
+    {
+      "id": "9b48c932093438f3",
+      "title": "'불용 기자재 방치·업무 전가' 의혹에 부여교육지원청 \"소극행정 아냐\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HQU4tTjhJaXRpUF9NN3ZtXzB3SnpUZHdYUU1FaXlVbHhFMnNfaFB3YU03bWVhendzcGJ5czJLcWY1Vk41bXlqSDVtQ181bWlNdmNtZllGakJjUU0xU2NwZkRqYW9TMFB4THNzTWlQWEdGUm0xcFJR0gF0QVVfeXFMTjBjYWhhSFlyQmpobkw2WFNCbEVVNUtNeGlZM1JTWWRQLUhicDB1MXlIcmpSLVpTYW5ESEpybC15a3FGRTkwTU1rbktmVDJsR3RRaElFWnRTcEo3NmQ1NER3bk1Kei1BMmdSZ0hRMERfU3Q0dTM?oc=5",
+      "press": "OhmyNews",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "부여교육지원청"
+      ],
+      "publishedAt": "2026-06-23T07:00:00.000Z",
+      "publishedDateKST": "2026-06-23",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-17T01:32:39.538Z",
+      "starred": false,
       "read": false
     },
     {
