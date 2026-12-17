@@ -2,6 +2,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const { toKstDateString } = require('./parsers');
+const { classifyContentCategory } = require('./mediaClassifier');
 
 const DATA_DIR = path.join(__dirname, '..', 'data');
 const DB_PATH = path.join(DATA_DIR, 'news-db.json');
@@ -69,7 +70,12 @@ function pickBetterUrl(existingUrl, incomingUrl) {
 
 async function loadArticles() {
   const data = await readJsonSafe(DB_PATH, { articles: [] });
-  return Array.isArray(data.articles) ? data.articles : [];
+  const list = Array.isArray(data.articles) ? data.articles : [];
+  return list.map((a) => ({
+    ...a,
+    category: a.category || classifyContentCategory(a),
+    read: Boolean(a.read),
+  }));
 }
 
 async function saveArticles(articles) {
@@ -143,12 +149,14 @@ function mergeArticlesInMemory(existing, incomingArticles) {
         url: item.url,
         press: item.press,
         mediaType: item.mediaType,
+        category: item.category || classifyContentCategory(item),
         topics: item.topics || [],
         publishedAt: item.publishedAt,
         publishedDateKST: item.publishedDateKST || toKstDateString(item.publishedAt),
         collectors: item.collector ? [item.collector] : [],
         collectedAt: new Date().toISOString(),
         starred: false,
+        read: false,
       };
       map.set(id, created);
       addedCount++;
@@ -182,6 +190,12 @@ function mergeArticlesInMemory(existing, incomingArticles) {
         changed = true;
       }
 
+      const nextCategory = item.category || classifyContentCategory(prev);
+      if (prev.category !== nextCategory) {
+        prev.category = nextCategory;
+        changed = true;
+      }
+
       if (item.collector === 'Google' && item.publishedAt && prev.collectors.length === 1 && prev.collectors[0] !== 'Google') {
         prev.publishedAt = item.publishedAt;
         prev.publishedDateKST = toKstDateString(item.publishedAt);
@@ -194,9 +208,18 @@ function mergeArticlesInMemory(existing, incomingArticles) {
     }
   }
 
-  const all = Array.from(map.values()).sort(
-    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
-  );
+  // Keep DB lean: prune unstarred articles that belong ONLY to '교육이슈' and are older than 45 days
+  const issueCutoff = toKstDateString(new Date(Date.now() - 45 * 24 * 60 * 60 * 1000));
+  const all = Array.from(map.values())
+    .filter((a) => {
+      if (a.starred) return true;
+      const isOnlyIssue = Array.isArray(a.topics) && a.topics.length === 1 && a.topics[0] === '교육이슈';
+      if (isOnlyIssue && (a.publishedDateKST || '') < issueCutoff) {
+        return false;
+      }
+      return true;
+    })
+    .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
 
   return {
     articles: all,
@@ -233,6 +256,32 @@ async function toggleArticleStar(articleId) {
   return target;
 }
 
+async function toggleArticleRead(articleId) {
+  const articles = await loadArticles();
+  const target = articles.find((a) => a.id === articleId);
+  if (!target) return null;
+  target.read = !target.read;
+  await saveArticles(articles);
+  return target;
+}
+
+async function markArticlesRead(articleIds = []) {
+  const idSet = new Set(articleIds);
+  if (idSet.size === 0) return 0;
+  const articles = await loadArticles();
+  let updated = 0;
+  for (const art of articles) {
+    if (idSet.has(art.id) && !art.read) {
+      art.read = true;
+      updated++;
+    }
+  }
+  if (updated > 0) {
+    await saveArticles(articles);
+  }
+  return updated;
+}
+
 module.exports = {
   DATA_DIR,
   makeDedupeKey,
@@ -245,4 +294,6 @@ module.exports = {
   mergeArticlesInMemory,
   mergeCollectedArticles,
   toggleArticleStar,
+  toggleArticleRead,
+  markArticlesRead,
 };

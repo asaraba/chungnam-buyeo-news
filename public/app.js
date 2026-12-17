@@ -1,12 +1,19 @@
+const PAGE_SIZE = 50;
+
 const state = {
   topic: 'all',
   mediaType: 'all',
+  category: 'all',
+  collector: 'all',
+  readFilter: 'all',
   range: '7d',
-  date: '',
+  dateFrom: '',
+  dateTo: '',
   q: '',
   starred: false,
   sort: 'latest',
   view: 'card',
+  visibleLimit: PAGE_SIZE,
   articles: [],
   stats: null,
   meta: null,
@@ -16,6 +23,7 @@ const state = {
 
 let staticCache = null;
 const STAR_STORAGE_KEY = 'newsmoa_stars_v1';
+const READ_STORAGE_KEY = 'newsmoa_read_v1';
 
 const els = {
   liveDot: document.getElementById('liveDot'),
@@ -33,6 +41,7 @@ const els = {
   kpiChungnam: document.getElementById('kpiChungnam'),
   kpiBuyeoEdu: document.getElementById('kpiBuyeoEdu'),
   kpiBuyeoHigh: document.getElementById('kpiBuyeoHigh'),
+  kpiIssue: document.getElementById('kpiIssue'),
 
   mediaAllCount: document.getElementById('mediaAllCount'),
   mediaNationalCount: document.getElementById('mediaNationalCount'),
@@ -45,15 +54,24 @@ const els = {
   lastRunMeta: document.getElementById('lastRunMeta'),
 
   topicTabs: document.getElementById('topicTabs'),
-  exactDateInput: document.getElementById('exactDateInput'),
+  dateFromInput: document.getElementById('dateFromInput'),
+  dateToInput: document.getElementById('dateToInput'),
   searchInput: document.getElementById('searchInput'),
+  categorySelect: document.getElementById('categorySelect'),
+  collectorSelect: document.getElementById('collectorSelect'),
+  readFilterSelect: document.getElementById('readFilterSelect'),
   starredFilterBtn: document.getElementById('starredFilterBtn'),
   starredCountBadge: document.getElementById('starredCountBadge'),
   sortSelect: document.getElementById('sortSelect'),
   filteredCountLabel: document.getElementById('filteredCountLabel'),
+  unreadCountPill: document.getElementById('unreadCountPill'),
   activeFilterDescription: document.getElementById('activeFilterDescription'),
+  markAllReadBtn: document.getElementById('markAllReadBtn'),
   resetFiltersBtn: document.getElementById('resetFiltersBtn'),
   newsFeed: document.getElementById('newsFeed'),
+  loadMoreWrap: document.getElementById('loadMoreWrap'),
+  loadMoreBtn: document.getElementById('loadMoreBtn'),
+  showAllBtn: document.getElementById('showAllBtn'),
 
   runsModal: document.getElementById('runsModal'),
   runsModalBody: document.getElementById('runsModalBody'),
@@ -124,13 +142,29 @@ function formatKoreanFullDate(dateStr) {
   }).format(d);
 }
 
+function classifyCategoryFallback(art) {
+  if (art.category) return art.category;
+  const text = `${art.title || ''} ${art.summary || ''}`;
+  if (/(학교폭력|학폭|교권|안전|재난|질환|급식|Wee|위센터|상담|심리|돌봄|늘봄|아동권리|예방)/.test(text)) return '안전·복지';
+  if (/(예산|재정|교부금|추경|결산|회계|감사|청렴|계약|시설|공사|호봉|행정|조례|배정|추첨|운영위원)/.test(text)) return '예산·행정';
+  if (/(수능|대입|입시|진로|진학|장학|기탁|모교|졸업|입학|수상|대상|우승|관왕|대회|동문|특강|학생)/.test(text)) return '학생·입시';
+  if (/(인사|발령|승진|전보|취임|임용|퇴임|표창|신임)/.test(text)) return '인사·조직';
+  if (/(교육부|교육과정|고교학점제|유보통합|디지털\s*교과서|AI\s*교육|교육혁신|기본계획|정책)/.test(text)) return '교육정책';
+  if (/(협약|MOU|개최|연수|세미나|포럼|워크숍|배움자리|생각나눔|설명회|캠페인|나눔|시상식)/.test(text)) return '행사·협약';
+  return '기타';
+}
+
 function buildQueryParams() {
   const params = new URLSearchParams();
   params.set('topic', state.topic);
   params.set('mediaType', state.mediaType);
+  params.set('category', state.category);
+  params.set('collector', state.collector);
+  params.set('readFilter', state.readFilter);
   params.set('range', state.range);
-  if (state.range === 'custom' && state.date) {
-    params.set('date', state.date);
+  if (state.range === 'custom') {
+    if (state.dateFrom) params.set('dateFrom', state.dateFrom);
+    if (state.dateTo) params.set('dateTo', state.dateTo);
   }
   if (state.q.trim()) params.set('q', state.q.trim());
   if (state.starred) params.set('starred', 'true');
@@ -142,6 +176,7 @@ function getTopicBadgeClass(topic) {
   if (topic === '충남교육청') return 'badge-topic-chungnam';
   if (topic === '부여교육지원청') return 'badge-topic-buyeo-edu';
   if (topic === '부여고등학교') return 'badge-topic-buyeo-high';
+  if (topic === '교육이슈') return 'badge-topic-issue';
   return 'badge-topic-custom';
 }
 
@@ -157,6 +192,7 @@ function renderTopicTabs(customKeywords = []) {
     { id: '충남교육청', label: '충남교육청' },
     { id: '부여교육지원청', label: '부여교육지원청' },
     { id: '부여고등학교', label: '부여고등학교' },
+    { id: '교육이슈', label: '교육이슈' },
   ];
   for (const kw of customKeywords) {
     if (!baseTopics.some((t) => t.id === kw)) {
@@ -174,9 +210,23 @@ function renderTopicTabs(customKeywords = []) {
   els.topicTabs.querySelectorAll('.topic-tab').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.topic = btn.dataset.topic;
+      state.visibleLimit = PAGE_SIZE;
       fetchNews();
     });
   });
+}
+
+function renderCategorySelectOptions(byCategory = {}) {
+  const categories = ['교육정책', '학생·입시', '안전·복지', '예산·행정', '인사·조직', '행사·협약', '기타'];
+  const current = state.category;
+  const totalCat = categories.reduce((acc, c) => acc + (byCategory[c] || 0), 0);
+  els.categorySelect.innerHTML = [
+    `<option value="all">전체 내용 분류 (${totalCat})</option>`,
+    ...categories.map(
+      (c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)} (${byCategory[c] || 0})</option>`
+    ),
+  ].join('');
+  els.categorySelect.value = current;
 }
 
 function renderDashboard() {
@@ -232,6 +282,7 @@ function renderDashboard() {
   els.kpiChungnam.textContent = (stats.byTopic['충남교육청'] || 0).toLocaleString();
   els.kpiBuyeoEdu.textContent = (stats.byTopic['부여교육지원청'] || 0).toLocaleString();
   els.kpiBuyeoHigh.textContent = (stats.byTopic['부여고등학교'] || 0).toLocaleString();
+  els.kpiIssue.textContent = (stats.byTopic['교육이슈'] || 0).toLocaleString();
   els.starredCountBadge.textContent = stats.starredCount.toLocaleString();
 
   document.querySelectorAll('.kpi-card').forEach((card) => {
@@ -274,6 +325,7 @@ function renderDashboard() {
     els.topPressList.querySelectorAll('.press-chip').forEach((chip) => {
       chip.addEventListener('click', () => {
         state.q = chip.dataset.press;
+        state.visibleLimit = PAGE_SIZE;
         els.searchInput.value = state.q;
         fetchNews();
       });
@@ -282,51 +334,75 @@ function renderDashboard() {
     els.topPressList.innerHTML = '<span class="muted-text">표시할 언론사가 없습니다.</span>';
   }
 
-  // Topic tabs & range controls
+  // Topic tabs & filter controls
   renderTopicTabs(meta.settings?.customKeywords || []);
+  renderCategorySelectOptions(stats.byCategory || {});
   document.querySelectorAll('.range-btn').forEach((btn) => {
     btn.classList.toggle('active', btn.dataset.range === state.range);
   });
-  els.exactDateInput.classList.toggle('active', state.range === 'custom' && Boolean(state.date));
+  els.dateFromInput.classList.toggle('active', state.range === 'custom' && Boolean(state.dateFrom));
+  els.dateToInput.classList.toggle('active', state.range === 'custom' && Boolean(state.dateTo));
   els.starredFilterBtn.classList.toggle('active', state.starred);
 
   // Filter summary
-  els.filteredCountLabel.textContent = stats.filteredCount.toLocaleString();
+  const visibleCount = Math.min(articles.length, state.visibleLimit);
+  els.filteredCountLabel.textContent = articles.length.toLocaleString();
+  const unreadCount = typeof stats.unreadCount === 'number'
+    ? stats.unreadCount
+    : articles.filter((a) => !a.read).length;
+  els.unreadCountPill.textContent = `안 읽음 ${unreadCount.toLocaleString()}건`;
+  els.markAllReadBtn.disabled = unreadCount === 0;
+
   const activeDescParts = [];
-  if (state.topic !== 'all') activeDescParts.push(`주제: ${state.topic}`);
+  if (state.topic !== 'all') activeDescParts.push(`탭: ${state.topic}`);
   if (state.mediaType !== 'all') activeDescParts.push(`매체: ${state.mediaType}`);
-  if (state.range === 'custom' && state.date) activeDescParts.push(`날짜: ${state.date}`);
+  if (state.category !== 'all') activeDescParts.push(`분류: ${state.category}`);
+  if (state.collector !== 'all') activeDescParts.push(`경로: ${state.collector}`);
+  if (state.readFilter === 'unread') activeDescParts.push('안 읽은 기사');
+  if (state.readFilter === 'read') activeDescParts.push('읽은 기사');
+  if (state.range === 'custom' && (state.dateFrom || state.dateTo)) {
+    activeDescParts.push(`기간: ${state.dateFrom || '...'} ~ ${state.dateTo || '...'}`);
+  }
   if (state.q.trim()) activeDescParts.push(`검색어: "${state.q.trim()}"`);
   if (state.starred) activeDescParts.push('중요 기사만');
   els.activeFilterDescription.textContent = activeDescParts.length
     ? `(${activeDescParts.join(' · ')})`
     : '';
+
   const hasFilters =
     state.topic !== 'all' ||
     state.mediaType !== 'all' ||
+    state.category !== 'all' ||
+    state.collector !== 'all' ||
+    state.readFilter !== 'all' ||
     state.range !== '7d' ||
     Boolean(state.q.trim()) ||
     state.starred;
   els.resetFiltersBtn.classList.toggle('hidden', !hasFilters);
 
-  // Render articles
+  // Render paginated articles
   els.newsFeed.className = `news-feed view-${state.view}`;
   if (articles.length === 0) {
     els.newsFeed.innerHTML = `
       <div class="empty-state">
         <p><strong>선택한 조건에 해당하는 뉴스가 없습니다.</strong></p>
-        <p class="muted-text">기간을 '전체'로 변경하거나 상단의 [지금 뉴스 수집] 버튼을 눌러 최신 기사를 가져와 보세요.</p>
+        <p class="muted-text">기간을 '30일' 또는 '전체'로 변경하거나 검색 조건을 완화해 보세요.</p>
       </div>
     `;
+    els.loadMoreWrap.classList.add('hidden');
     return;
   }
 
-  els.newsFeed.innerHTML = articles
+  const sliced = articles.slice(0, state.visibleLimit);
+  els.newsFeed.innerHTML = sliced
     .map((art) => {
       const topicBadges = (art.topics || [])
         .map((t) => `<span class="badge ${getTopicBadgeClass(t)}">${escapeHtml(t)}</span>`)
         .join('');
       const mediaBadge = `<span class="badge ${getMediaBadgeClass(art.mediaType)}">${escapeHtml(art.mediaType)}</span>`;
+      const categoryLabel = classifyCategoryFallback(art);
+      const categoryBadge = `<span class="badge badge-category">${escapeHtml(categoryLabel)}</span>`;
+      const readTag = art.read ? `<span class="badge badge-read-tag">읽음</span>` : '';
       const collectorTags = (art.collectors || [])
         .map((c) => `<span class="collector-tag">${escapeHtml(c)}</span>`)
         .join('');
@@ -335,22 +411,32 @@ function renderDashboard() {
         : '';
 
       return `
-        <article class="news-card">
+        <article class="news-card ${art.read ? 'is-read' : ''}">
           <div>
             <div class="news-card-top">
               <div class="badges-wrap">
                 ${topicBadges}
                 ${mediaBadge}
+                ${categoryBadge}
+                ${readTag}
               </div>
-              <button
-                class="star-btn ${art.starred ? 'starred' : ''}"
-                data-star-id="${escapeHtml(art.id)}"
-                type="button"
-                title="중요 기사 표시"
-              >${art.starred ? '★' : '☆'}</button>
+              <div class="card-action-btns">
+                <button
+                  class="read-btn ${art.read ? 'is-read' : ''}"
+                  data-read-id="${escapeHtml(art.id)}"
+                  type="button"
+                  title="${art.read ? '안 읽음으로 변경' : '읽음으로 표시'}"
+                >${art.read ? '✓ 읽음' : '○'}</button>
+                <button
+                  class="star-btn ${art.starred ? 'starred' : ''}"
+                  data-star-id="${escapeHtml(art.id)}"
+                  type="button"
+                  title="중요 기사 표시"
+                >${art.starred ? '★' : '☆'}</button>
+              </div>
             </div>
             <h3 class="news-title">
-              <a href="${escapeHtml(art.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(art.title)}</a>
+              <a href="${escapeHtml(art.url)}" data-article-link-id="${escapeHtml(art.id)}" target="_blank" rel="noopener noreferrer">${escapeHtml(art.title)}</a>
             </h3>
             ${summaryHtml}
           </div>
@@ -367,8 +453,22 @@ function renderDashboard() {
     })
     .join('');
 
+  // Load more pagination
+  if (articles.length > visibleCount) {
+    els.loadMoreWrap.classList.remove('hidden');
+    els.loadMoreBtn.textContent = `더보기 (${visibleCount.toLocaleString()} / ${articles.length.toLocaleString()}건)`;
+  } else {
+    els.loadMoreWrap.classList.add('hidden');
+  }
+
   els.newsFeed.querySelectorAll('[data-star-id]').forEach((btn) => {
     btn.addEventListener('click', () => toggleStar(btn.dataset.starId));
+  });
+  els.newsFeed.querySelectorAll('[data-read-id]').forEach((btn) => {
+    btn.addEventListener('click', () => toggleRead(btn.dataset.readId));
+  });
+  els.newsFeed.querySelectorAll('[data-article-link-id]').forEach((link) => {
+    link.addEventListener('click', () => markOneReadIfUnread(link.dataset.articleLinkId));
   });
 }
 
@@ -377,17 +477,17 @@ function getKstDateString(daysAgo = 0) {
   return kst.toISOString().slice(0, 10);
 }
 
-function getLocalStars() {
+function getLocalIdSet(key) {
   try {
-    return new Set(JSON.parse(localStorage.getItem(STAR_STORAGE_KEY) || '[]'));
+    return new Set(JSON.parse(localStorage.getItem(key) || '[]'));
   } catch {
     return new Set();
   }
 }
 
-function saveLocalStars(starSet) {
+function saveLocalIdSet(key, idSet) {
   try {
-    localStorage.setItem(STAR_STORAGE_KEY, JSON.stringify(Array.from(starSet)));
+    localStorage.setItem(key, JSON.stringify(Array.from(idSet)));
   } catch {
     // ignore storage quota errors
   }
@@ -407,11 +507,14 @@ async function loadStaticData() {
       runs: Array.isArray(runsData.runs) ? runsData.runs : [],
     };
   }
-  const starSet = getLocalStars();
+  const starSet = getLocalIdSet(STAR_STORAGE_KEY);
+  const readSet = getLocalIdSet(READ_STORAGE_KEY);
   return {
     articles: staticCache.articles.map((a) => ({
       ...a,
+      category: classifyCategoryFallback(a),
       starred: starSet.has(a.id) || Boolean(a.starred),
+      read: readSet.has(a.id) || Boolean(a.read),
     })),
     runs: staticCache.runs,
   };
@@ -427,34 +530,50 @@ function computeStaticResponse(rawArticles, runs) {
 
   const q = state.q.trim().toLowerCase();
   const baseScoped = rawArticles.filter((art) => {
-    if (state.range === 'custom' && state.date) {
-      if (art.publishedDateKST !== state.date) return false;
+    const dStr = art.publishedDateKST || '';
+    if (state.range === 'custom') {
+      if (state.dateFrom && dStr < state.dateFrom) return false;
+      if (state.dateTo && dStr > state.dateTo) return false;
     } else if (dateCutoff) {
-      if ((art.publishedDateKST || '') < dateCutoff) return false;
+      if (dStr < dateCutoff) return false;
     }
     if (state.starred && !art.starred) return false;
+    if (state.readFilter === 'unread' && art.read) return false;
+    if (state.readFilter === 'read' && !art.read) return false;
+    if (state.collector !== 'all' && !(art.collectors || []).includes(state.collector)) return false;
     if (q) {
-      const hay = `${art.title} ${art.summary} ${art.press} ${(art.topics || []).join(' ')}`.toLowerCase();
+      const hay = `${art.title} ${art.summary} ${art.press} ${art.category} ${(art.topics || []).join(' ')}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
   });
 
-  const byTopic = { 충남교육청: 0, 부여교육지원청: 0, 부여고등학교: 0 };
+  const byTopic = { 충남교육청: 0, 부여교육지원청: 0, 부여고등학교: 0, 교육이슈: 0 };
   const byMediaType = { 중앙지: 0, '충남 지역신문': 0, '인터넷 신문': 0 };
+  const byCategory = {
+    교육정책: 0, '학생·입시': 0, '안전·복지': 0, '예산·행정': 0, '인사·조직': 0, '행사·협약': 0, 기타: 0,
+  };
 
   for (const art of baseScoped) {
-    if (state.mediaType === 'all' || art.mediaType === state.mediaType) {
+    const matchMedia = state.mediaType === 'all' || art.mediaType === state.mediaType;
+    const matchTopic = state.topic === 'all' || (art.topics || []).includes(state.topic);
+    const matchCat = state.category === 'all' || art.category === state.category;
+
+    if (matchMedia && matchCat) {
       for (const t of art.topics || []) byTopic[t] = (byTopic[t] || 0) + 1;
     }
-    if (state.topic === 'all' || (art.topics || []).includes(state.topic)) {
+    if (matchTopic && matchCat) {
       byMediaType[art.mediaType] = (byMediaType[art.mediaType] || 0) + 1;
+    }
+    if (matchTopic && matchMedia) {
+      byCategory[art.category] = (byCategory[art.category] || 0) + 1;
     }
   }
 
   const filtered = baseScoped.filter((art) => {
     if (state.topic !== 'all' && !(art.topics || []).includes(state.topic)) return false;
     if (state.mediaType !== 'all' && art.mediaType !== state.mediaType) return false;
+    if (state.category !== 'all' && art.category !== state.category) return false;
     return true;
   });
 
@@ -480,9 +599,11 @@ function computeStaticResponse(rawArticles, runs) {
       todayCount: rawArticles.filter((a) => a.publishedDateKST === todayKst).length,
       recent7dCount: rawArticles.filter((a) => (a.publishedDateKST || '') >= getKstDateString(6)).length,
       starredCount: rawArticles.filter((a) => a.starred).length,
+      unreadCount: filtered.filter((a) => !a.read).length,
       filteredCount: filtered.length,
       byTopic,
       byMediaType,
+      byCategory,
       topPress,
     },
     meta: {
@@ -508,16 +629,25 @@ async function fetchNews(extraParams = {}) {
         let articles = data.articles || [];
         const stats = data.stats;
         if (data.meta?.readOnlyCloud) {
-          const stars = getLocalStars();
+          const stars = getLocalIdSet(STAR_STORAGE_KEY);
+          const reads = getLocalIdSet(READ_STORAGE_KEY);
           articles = articles.map((a) => ({
             ...a,
+            category: classifyCategoryFallback(a),
             starred: stars.has(a.id) || Boolean(a.starred),
+            read: reads.has(a.id) || Boolean(a.read),
           }));
           if (state.starred) {
             articles = articles.filter((a) => a.starred);
-            stats.filteredCount = articles.length;
           }
+          if (state.readFilter === 'unread') {
+            articles = articles.filter((a) => !a.read);
+          } else if (state.readFilter === 'read') {
+            articles = articles.filter((a) => a.read);
+          }
+          stats.filteredCount = articles.length;
           stats.starredCount = stars.size;
+          stats.unreadCount = articles.filter((a) => !a.read).length;
         }
         state.articles = articles;
         state.stats = stats;
@@ -546,7 +676,7 @@ function scheduleStatusPoll() {
   pollTimer = setTimeout(async () => {
     pollTimer = null;
     try {
-      const res = await fetch('/api/status');
+      const res = await fetch('./api/status');
       const status = await res.json();
       if (status.isCollecting) {
         scheduleStatusPoll();
@@ -591,10 +721,10 @@ async function collectNow() {
 
 async function toggleStar(articleId) {
   if (state.staticMode || state.meta?.readOnlyCloud) {
-    const stars = getLocalStars();
+    const stars = getLocalIdSet(STAR_STORAGE_KEY);
     if (stars.has(articleId)) stars.delete(articleId);
     else stars.add(articleId);
-    saveLocalStars(stars);
+    saveLocalIdSet(STAR_STORAGE_KEY, stars);
     await fetchNews();
     return;
   }
@@ -609,16 +739,85 @@ async function toggleStar(articleId) {
   }
 }
 
+async function toggleRead(articleId) {
+  if (state.staticMode || state.meta?.readOnlyCloud) {
+    const reads = getLocalIdSet(READ_STORAGE_KEY);
+    if (reads.has(articleId)) reads.delete(articleId);
+    else reads.add(articleId);
+    saveLocalIdSet(READ_STORAGE_KEY, reads);
+    await fetchNews();
+    return;
+  }
+  try {
+    const res = await fetch(`./api/articles/${encodeURIComponent(articleId)}/read`, {
+      method: 'POST',
+    });
+    if (!res.ok) throw new Error('읽음 상태 변경 실패');
+    await fetchNews();
+  } catch (err) {
+    showToast(err.message);
+  }
+}
+
+async function markOneReadIfUnread(articleId) {
+  const target = state.articles.find((a) => a.id === articleId);
+  if (!target || target.read) return;
+  if (state.staticMode || state.meta?.readOnlyCloud) {
+    const reads = getLocalIdSet(READ_STORAGE_KEY);
+    reads.add(articleId);
+    saveLocalIdSet(READ_STORAGE_KEY, reads);
+    fetchNews();
+    return;
+  }
+  try {
+    await fetch('./api/articles/mark-read', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ids: [articleId] }),
+    });
+    fetchNews();
+  } catch {
+    // ignore background mark-read failure when opening link
+  }
+}
+
+async function markAllVisibleRead() {
+  const unreadIds = state.articles.filter((a) => !a.read).map((a) => a.id);
+  if (unreadIds.length === 0) return;
+
+  if (state.staticMode || state.meta?.readOnlyCloud) {
+    const reads = getLocalIdSet(READ_STORAGE_KEY);
+    for (const id of unreadIds) reads.add(id);
+    saveLocalIdSet(READ_STORAGE_KEY, reads);
+    showToast(`${unreadIds.length}건을 읽음으로 표시했습니다.`);
+    await fetchNews();
+    return;
+  }
+  try {
+    const res = await fetch('./api/articles/mark-read', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ids: unreadIds }),
+    });
+    if (!res.ok) throw new Error('모두 읽음 처리에 실패했습니다.');
+    showToast(`${unreadIds.length}건을 읽음으로 표시했습니다.`);
+    await fetchNews();
+  } catch (err) {
+    showToast(err.message);
+  }
+}
+
 function buildClientBriefingText(articles, labelDate) {
   const lines = [`[충남·부여 교육 뉴스 브리핑] (${labelDate}) 총 ${articles.length}건`, '='.repeat(48)];
-  const topicOrder = ['충남교육청', '부여교육지원청', '부여고등학교'];
+  const topicOrder = ['충남교육청', '부여교육지원청', '부여고등학교', '교육이슈'];
   const allTopics = Array.from(new Set([...topicOrder, ...articles.flatMap((a) => a.topics || [])]));
   for (const topic of allTopics) {
     const group = articles.filter((a) => (a.topics || []).includes(topic));
     if (group.length === 0) continue;
     lines.push('', `■ ${topic} (${group.length}건)`);
     for (const art of group.slice(0, 15)) {
-      lines.push(`- [${art.mediaType} · ${art.press}] ${art.title} (${art.publishedDateKST})`, `  ${art.url}`);
+      const cat = classifyCategoryFallback(art);
+      lines.push(`- [${art.mediaType} · ${art.press} · ${cat}] ${art.title} (${art.publishedDateKST})`, `  ${art.url}`);
     }
   }
   return lines.join('\n');
@@ -644,11 +843,18 @@ async function copyBriefing() {
 
 function exportCsv() {
   if (state.staticMode || state.meta?.readOnlyCloud) {
-    const header = ['발행일(KST)', '주제', '언론구분', '언론사', '제목', '요약', '수집처', 'URL'];
+    const header = ['발행일(KST)', '주제', '분류', '언론구분', '언론사', '제목', '요약', '수집처', 'URL'];
     const esc = (v) => `"${String(v ?? '').replace(/\r?\n/g, ' ').replace(/"/g, '""')}"`;
     const rows = state.articles.map((a) => [
-      a.publishedDateKST, (a.topics || []).join(' / '), a.mediaType, a.press,
-      a.title, a.summary || '', (a.collectors || []).join(', '), a.url,
+      a.publishedDateKST,
+      (a.topics || []).join(' / '),
+      classifyCategoryFallback(a),
+      a.mediaType,
+      a.press,
+      a.title,
+      a.summary || '',
+      (a.collectors || []).join(', '),
+      a.url,
     ]);
     const csv = '\uFEFF' + [header, ...rows].map((r) => r.map(esc).join(',')).join('\r\n');
     const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
@@ -722,7 +928,7 @@ async function openRunsModal() {
 
 async function openSettingsModal() {
   els.settingsModal.classList.remove('hidden');
-  const res = await fetch('/api/settings');
+  const res = await fetch('./api/settings');
   const data = await res.json();
   const s = data.settings;
   els.dailyTimesInput.value = (s.dailyTimes || []).join(', ');
@@ -748,7 +954,7 @@ async function saveSettingsForm(e) {
     .filter(Boolean);
 
   try {
-    const res = await fetch('/api/settings', {
+    const res = await fetch('./api/settings', {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -766,6 +972,27 @@ async function saveSettingsForm(e) {
   }
 }
 
+function resetAllFilters() {
+  state.topic = 'all';
+  state.mediaType = 'all';
+  state.category = 'all';
+  state.collector = 'all';
+  state.readFilter = 'all';
+  state.range = '7d';
+  state.dateFrom = '';
+  state.dateTo = '';
+  state.q = '';
+  state.starred = false;
+  state.visibleLimit = PAGE_SIZE;
+  els.dateFromInput.value = '';
+  els.dateToInput.value = '';
+  els.searchInput.value = '';
+  els.categorySelect.value = 'all';
+  els.collectorSelect.value = 'all';
+  els.readFilterSelect.value = 'all';
+  fetchNews();
+}
+
 function bindEvents() {
   els.collectNowBtn.addEventListener('click', collectNow);
   els.copyBriefingBtn.addEventListener('click', copyBriefing);
@@ -773,10 +1000,12 @@ function bindEvents() {
   els.openRunsBtn.addEventListener('click', openRunsModal);
   els.openSettingsBtn.addEventListener('click', openSettingsModal);
   els.settingsForm.addEventListener('submit', saveSettingsForm);
+  els.markAllReadBtn.addEventListener('click', markAllVisibleRead);
 
   document.querySelectorAll('.kpi-card').forEach((card) => {
     card.addEventListener('click', () => {
       state.topic = card.dataset.topicPick;
+      state.visibleLimit = PAGE_SIZE;
       fetchNews();
     });
   });
@@ -784,6 +1013,7 @@ function bindEvents() {
   document.querySelectorAll('.media-pill').forEach((pill) => {
     pill.addEventListener('click', () => {
       state.mediaType = pill.dataset.media;
+      state.visibleLimit = PAGE_SIZE;
       fetchNews();
     });
   });
@@ -791,33 +1021,55 @@ function bindEvents() {
   document.querySelectorAll('.range-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.range = btn.dataset.range;
-      state.date = '';
-      els.exactDateInput.value = '';
+      state.dateFrom = '';
+      state.dateTo = '';
+      state.visibleLimit = PAGE_SIZE;
+      els.dateFromInput.value = '';
+      els.dateToInput.value = '';
       fetchNews();
     });
   });
 
-  els.exactDateInput.addEventListener('change', () => {
-    if (els.exactDateInput.value) {
-      state.range = 'custom';
-      state.date = els.exactDateInput.value;
-    } else {
-      state.range = '7d';
-      state.date = '';
-    }
+  const handleDateRangeChange = () => {
+    state.dateFrom = els.dateFromInput.value;
+    state.dateTo = els.dateToInput.value;
+    state.range = state.dateFrom || state.dateTo ? 'custom' : '7d';
+    state.visibleLimit = PAGE_SIZE;
     fetchNews();
-  });
+  };
+  els.dateFromInput.addEventListener('change', handleDateRangeChange);
+  els.dateToInput.addEventListener('change', handleDateRangeChange);
 
   els.searchInput.addEventListener('input', () => {
     clearTimeout(searchDebounce);
     searchDebounce = setTimeout(() => {
       state.q = els.searchInput.value;
+      state.visibleLimit = PAGE_SIZE;
       fetchNews();
     }, 220);
   });
 
+  els.categorySelect.addEventListener('change', () => {
+    state.category = els.categorySelect.value;
+    state.visibleLimit = PAGE_SIZE;
+    fetchNews();
+  });
+
+  els.collectorSelect.addEventListener('change', () => {
+    state.collector = els.collectorSelect.value;
+    state.visibleLimit = PAGE_SIZE;
+    fetchNews();
+  });
+
+  els.readFilterSelect.addEventListener('change', () => {
+    state.readFilter = els.readFilterSelect.value;
+    state.visibleLimit = PAGE_SIZE;
+    fetchNews();
+  });
+
   els.starredFilterBtn.addEventListener('click', () => {
     state.starred = !state.starred;
+    state.visibleLimit = PAGE_SIZE;
     fetchNews();
   });
 
@@ -834,17 +1086,17 @@ function bindEvents() {
     });
   });
 
-  els.resetFiltersBtn.addEventListener('click', () => {
-    state.topic = 'all';
-    state.mediaType = 'all';
-    state.range = '7d';
-    state.date = '';
-    state.q = '';
-    state.starred = false;
-    els.exactDateInput.value = '';
-    els.searchInput.value = '';
-    fetchNews();
+  els.loadMoreBtn.addEventListener('click', () => {
+    state.visibleLimit += PAGE_SIZE;
+    renderDashboard();
   });
+
+  els.showAllBtn.addEventListener('click', () => {
+    state.visibleLimit = state.articles.length;
+    renderDashboard();
+  });
+
+  els.resetFiltersBtn.addEventListener('click', resetAllFilters);
 
   document.querySelectorAll('[data-close-modal]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -856,6 +1108,26 @@ function bindEvents() {
     backdrop.addEventListener('click', (e) => {
       if (e.target === backdrop) backdrop.classList.add('hidden');
     });
+  });
+
+  // Keyboard shortcuts: '/' focuses search, 'Esc' closes modals or clears search
+  document.addEventListener('keydown', (e) => {
+    const tag = document.activeElement?.tagName;
+    if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+      e.preventDefault();
+      els.searchInput.focus();
+    } else if (e.key === 'Escape') {
+      if (!els.runsModal.classList.contains('hidden')) {
+        els.runsModal.classList.add('hidden');
+      } else if (!els.settingsModal.classList.contains('hidden')) {
+        els.settingsModal.classList.add('hidden');
+      } else if (document.activeElement === els.searchInput && els.searchInput.value) {
+        els.searchInput.value = '';
+        state.q = '';
+        state.visibleLimit = PAGE_SIZE;
+        fetchNews();
+      }
+    }
   });
 }
 

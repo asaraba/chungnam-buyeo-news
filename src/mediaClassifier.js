@@ -175,7 +175,65 @@ const DEFAULT_TOPICS = [
       /(?<![가-힣])부여고(?=$|[\s,.\-·'"()\[\]<>!?/]|(?:은|는|이|가|을|를|에|에서|의|와|과|로|으로|측|생|출신|졸업|동문|학생|교장|교사|장학))/,
     ],
   },
+  {
+    id: '교육이슈',
+    label: '교육이슈',
+    queries: ['교육부', '고교학점제', '지방교육재정'],
+    matchPatterns: [
+      /교육부|고교학점제|지방교육재정|교육재정교부금|교육과정|늘봄학교|유보통합|교권\s*보호|디지털\s*교과서|수능|대학입시|대입제도|초중등교육법|지방교육자치|학교행정/,
+    ],
+  },
 ];
+
+const CONTENT_CATEGORIES = [
+  '교육정책',
+  '학생·입시',
+  '안전·복지',
+  '예산·행정',
+  '인사·조직',
+  '행사·협약',
+  '기타',
+];
+
+const CATEGORY_RULES = [
+  {
+    category: '안전·복지',
+    pattern: /(학교폭력|학폭|교권|안전|재난|화재|지진|감염병|보건|질환|급식|식중독|Wee센터|위센터|상담|심리|정서|돌봄|늘봄|복지|아동권리|방역|등굣길|교통안전|예방)/,
+  },
+  {
+    category: '예산·행정',
+    pattern: /(예산|재정|교부금|추경|결산|회계|감사|청렴|계약|조달|시설|공사|신축|리모델링|호봉|행정|조례|배정|추첨|정원|운영위원)/,
+  },
+  {
+    category: '학생·입시',
+    pattern: /(수능|대입|입시|모집|전형|진로|진학|장학|기탁|모교|졸업|입학|수상|대상|우승|금메달|관왕|올림피아드|대회|동아리|동문|특강|현장학습|체험|학생)/,
+  },
+  {
+    category: '인사·조직',
+    pattern: /(인사|발령|승진|전보|취임|임용|퇴임|교장\s*공모|교육감\s*선출|보직|표창|스승의\s*날|신임)/,
+  },
+  {
+    category: '교육정책',
+    pattern: /(교육부|교육과정|고교학점제|유보통합|디지털\s*교과서|AI\s*교육|교육혁신|미래교육|기본계획|개정|시범|선도|연구학교|정책)/,
+  },
+  {
+    category: '행사·협약',
+    pattern: /(협약|MOU|개최|연수|세미나|포럼|워크숍|배움자리|생각나눔|설명회|박람회|캠페인|나눔|봉사|발대식|시상식|간담회)/,
+  },
+];
+
+/**
+ * Automatically classify article content into a primary category tag.
+ */
+function classifyContentCategory(article) {
+  const haystack = `${article.title || ''} ${article.summary || ''}`;
+  for (const rule of CATEGORY_RULES) {
+    if (rule.pattern.test(haystack)) {
+      return rule.category;
+    }
+  }
+  return '기타';
+}
 
 /**
  * Determine which target topics an article belongs to, and filter out false positives.
@@ -209,8 +267,10 @@ function matchArticleTopics(article) {
 module.exports = {
   MEDIA_TYPES,
   DEFAULT_TOPICS,
+  CONTENT_CATEGORIES,
   normalizePressName,
   extractHostname,
   classifyMediaType,
+  classifyContentCategory,
   matchArticleTopics,
 };

@@ -4,8 +4,16 @@ const os = require('node:os');
 const path = require('node:path');
 const { URL } = require('node:url');
 
-const { DEFAULT_TOPICS } = require('./src/mediaClassifier');
-const { loadArticles, loadRuns, loadSettings, saveSettings, toggleArticleStar } = require('./src/store');
+const { DEFAULT_TOPICS, CONTENT_CATEGORIES, classifyContentCategory } = require('./src/mediaClassifier');
+const {
+  loadArticles,
+  loadRuns,
+  loadSettings,
+  saveSettings,
+  toggleArticleStar,
+  toggleArticleRead,
+  markArticlesRead,
+} = require('./src/store');
 const { runCollection, isCollecting } = require('./src/collector');
 const { getKstComponents, getNextScheduledRunIso, startScheduler } = require('./src/scheduler');
 
@@ -50,36 +58,53 @@ function filterArticles(articles, query) {
   const todayKst = getKstComponents().dateStr;
   const range = query.get('range') || '7d';
   const exactDate = query.get('date') || '';
+  const dateFrom = query.get('dateFrom') || '';
+  const dateTo = query.get('dateTo') || '';
   const topic = query.get('topic') || 'all';
   const mediaType = query.get('mediaType') || 'all';
+  const category = query.get('category') || 'all';
+  const collector = query.get('collector') || 'all';
+  const readFilter = query.get('readFilter') || 'all';
   const q = (query.get('q') || '').trim().toLowerCase();
   const starredOnly = query.get('starred') === 'true';
   const sort = query.get('sort') || 'latest';
 
-  // 1. Date & search & starred base scope (used for topic/media distribution counts)
+  // 1. Date & search & starred & category/collector/read base scope
   let dateCutoff = '';
   if (range === 'today') dateCutoff = todayKst;
   else if (range === '3d') dateCutoff = getDateCutoffKst(2);
   else if (range === '7d') dateCutoff = getDateCutoffKst(6);
   else if (range === '30d') dateCutoff = getDateCutoffKst(29);
 
-  const baseScoped = articles.filter((art) => {
-    if (range === 'custom' && exactDate) {
-      if (art.publishedDateKST !== exactDate) return false;
+  const normalizedArticles = articles.map((art) => ({
+    ...art,
+    category: art.category || classifyContentCategory(art),
+    read: Boolean(art.read),
+  }));
+
+  const baseScoped = normalizedArticles.filter((art) => {
+    const dStr = art.publishedDateKST || '';
+    if (range === 'custom') {
+      if (exactDate && dStr !== exactDate) return false;
+      if (dateFrom && dStr < dateFrom) return false;
+      if (dateTo && dStr > dateTo) return false;
     } else if (dateCutoff) {
-      if ((art.publishedDateKST || '') < dateCutoff) return false;
+      if (dStr < dateCutoff) return false;
     }
 
     if (starredOnly && !art.starred) return false;
+    if (readFilter === 'unread' && art.read) return false;
+    if (readFilter === 'read' && !art.read) return false;
+    if (collector !== 'all' && !(art.collectors || []).includes(collector)) return false;
 
     if (q) {
-      const hay = `${art.title} ${art.summary} ${art.press} ${(art.topics || []).join(' ')}`.toLowerCase();
+      const hay = `${art.title} ${art.summary} ${art.press} ${art.category} ${(art.topics || []).join(' ')}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
   });
 
-  // Compute scope counts for topic & media filters
+  // Compute scope counts for topic, media, and category filters
   const byTopic = {};
   for (const t of DEFAULT_TOPICS) byTopic[t.id] = 0;
   const byMediaType = {
@@ -87,24 +112,32 @@ function filterArticles(articles, query) {
     '충남 지역신문': 0,
     '인터넷 신문': 0,
   };
+  const byCategory = {};
+  for (const c of CONTENT_CATEGORIES) byCategory[c] = 0;
 
   for (const art of baseScoped) {
-    // Count topics matching current mediaType filter
-    if (mediaType === 'all' || art.mediaType === mediaType) {
+    const matchMedia = mediaType === 'all' || art.mediaType === mediaType;
+    const matchTopic = topic === 'all' || (art.topics || []).includes(topic);
+    const matchCat = category === 'all' || art.category === category;
+
+    if (matchMedia && matchCat) {
       for (const t of art.topics || []) {
         byTopic[t] = (byTopic[t] || 0) + 1;
       }
     }
-    // Count media types matching current topic filter
-    if (topic === 'all' || (art.topics || []).includes(topic)) {
+    if (matchTopic && matchCat) {
       byMediaType[art.mediaType] = (byMediaType[art.mediaType] || 0) + 1;
+    }
+    if (matchTopic && matchMedia) {
+      byCategory[art.category] = (byCategory[art.category] || 0) + 1;
     }
   }
 
-  // 2. Apply topic & mediaType filter
+  // 2. Apply topic, mediaType, and category filter
   const filtered = baseScoped.filter((art) => {
     if (topic !== 'all' && !(art.topics || []).includes(topic)) return false;
     if (mediaType !== 'all' && art.mediaType !== mediaType) return false;
+    if (category !== 'all' && art.category !== category) return false;
     return true;
   });
 
@@ -134,13 +167,15 @@ function filterArticles(articles, query) {
   return {
     articles: filtered,
     stats: {
-      totalDbCount: articles.length,
-      todayCount: articles.filter((a) => a.publishedDateKST === todayKst).length,
-      recent7dCount: articles.filter((a) => (a.publishedDateKST || '') >= getDateCutoffKst(6)).length,
-      starredCount: articles.filter((a) => a.starred).length,
+      totalDbCount: normalizedArticles.length,
+      todayCount: normalizedArticles.filter((a) => a.publishedDateKST === todayKst).length,
+      recent7dCount: normalizedArticles.filter((a) => (a.publishedDateKST || '') >= getDateCutoffKst(6)).length,
+      starredCount: normalizedArticles.filter((a) => a.starred).length,
+      unreadCount: filtered.filter((a) => !a.read).length,
       filteredCount: filtered.length,
       byTopic,
       byMediaType,
+      byCategory,
       topPress,
     },
   };
@@ -152,10 +187,11 @@ function escapeCsvCell(value) {
 }
 
 function buildCsv(articles) {
-  const header = ['발행일(KST)', '주제', '언론구분', '언론사', '제목', '요약', '수집처', 'URL'];
+  const header = ['발행일(KST)', '주제', '분류', '언론구분', '언론사', '제목', '요약', '수집처', 'URL'];
   const rows = articles.map((a) => [
     a.publishedDateKST,
     (a.topics || []).join(' / '),
+    a.category || classifyContentCategory(a),
     a.mediaType,
     a.press,
     a.title,
@@ -180,7 +216,8 @@ function buildBriefingText(articles, labelDate) {
     lines.push('');
     lines.push(`■ ${topic} (${group.length}건)`);
     for (const art of group.slice(0, 15)) {
-      lines.push(`- [${art.mediaType} · ${art.press}] ${art.title} (${art.publishedDateKST})`);
+      const cat = art.category || classifyContentCategory(art);
+      lines.push(`- [${art.mediaType} · ${art.press} · ${cat}] ${art.title} (${art.publishedDateKST})`);
       lines.push(`  ${art.url}`);
     }
   }
@@ -237,6 +274,22 @@ async function handleApi(req, res, urlObj) {
       return sendJson(res, 404, { error: 'Article not found' });
     }
     return sendJson(res, 200, { ok: true, id: updated.id, starred: updated.starred });
+  }
+
+  const readMatch = pathname.match(/^\/api\/articles\/([^/]+)\/read$/);
+  if (req.method === 'POST' && readMatch) {
+    const updated = await toggleArticleRead(decodeURIComponent(readMatch[1]));
+    if (!updated) {
+      return sendJson(res, 404, { error: 'Article not found' });
+    }
+    return sendJson(res, 200, { ok: true, id: updated.id, read: updated.read });
+  }
+
+  if (req.method === 'POST' && pathname === '/api/articles/mark-read') {
+    const body = await readRequestBody(req);
+    const ids = Array.isArray(body.ids) ? body.ids : [];
+    const updatedCount = await markArticlesRead(ids);
+    return sendJson(res, 200, { ok: true, updatedCount });
   }
 
   if (req.method === 'GET' && pathname === '/api/runs') {

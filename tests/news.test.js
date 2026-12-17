@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const {
   MEDIA_TYPES,
   classifyMediaType,
+  classifyContentCategory,
   matchArticleTopics,
 } = require('../src/mediaClassifier');
 const {
@@ -43,12 +44,35 @@ describe('mediaClassifier', () => {
       ['부여고등학교']
     );
     assert.deepEqual(
+      matchArticleTopics({ title: '교육부, 고교학점제 안착 지원 방안 발표', summary: '' }),
+      ['교육이슈']
+    );
+    assert.deepEqual(
       matchArticleTopics({ title: '부여고려 유적 발굴 성과', summary: '백제 문화재 조사' }),
       []
     );
     assert.deepEqual(
       matchArticleTopics({ title: '이정효 감독 인터뷰', summary: '그게 나에게 큰 동기부여고 에너지다' }),
       []
+    );
+  });
+
+  it('auto-classifies article content categories accurately', () => {
+    assert.equal(
+      classifyContentCategory({ title: '부여교육지원청, 학교폭력 사안처리 배움자리 개최', summary: '' }),
+      '안전·복지'
+    );
+    assert.equal(
+      classifyContentCategory({ title: '이준영 이사장, 모교 부여고에 1억 4190만 원 기탁', summary: '부여고등학교(교장 최병준)는...' }),
+      '학생·입시'
+    );
+    assert.equal(
+      classifyContentCategory({ title: '충남교육청, 2027학년도 고교 배정 기준 확정', summary: '' }),
+      '예산·행정'
+    );
+    assert.equal(
+      classifyContentCategory({ title: '교육부, 고교학점제 교육과정 개정 추진', summary: '' }),
+      '교육정책'
     );
   });
 });
@@ -137,7 +161,9 @@ describe('deduplication, filtering, and export', () => {
         publishedAt: new Date().toISOString(),
         publishedDateKST: toKstDateString(new Date()),
         collectors: ['Google', 'Naver'],
+        category: '교육정책',
         starred: true,
+        read: true,
       },
       {
         id: '2',
@@ -150,17 +176,27 @@ describe('deduplication, filtering, and export', () => {
         publishedAt: new Date().toISOString(),
         publishedDateKST: toKstDateString(new Date()),
         collectors: ['Naver'],
+        category: '학생·입시',
         starred: false,
+        read: false,
       },
     ];
 
-    const params = new URLSearchParams({ topic: '부여고등학교', mediaType: '충남 지역신문', range: 'today' });
+    const params = new URLSearchParams({
+      topic: '부여고등학교',
+      mediaType: '충남 지역신문',
+      category: '학생·입시',
+      readFilter: 'unread',
+      range: 'today',
+    });
     const res = filterArticles(sample, params);
     assert.equal(res.articles.length, 1);
     assert.equal(res.articles[0].id, '2');
 
     const csv = buildCsv(res.articles);
     assert.ok(csv.startsWith('\uFEFF'));
+    assert.ok(csv.includes('분류'));
+    assert.ok(csv.includes('학생·입시'));
     assert.ok(csv.includes('부여고등학교 장학금'));
 
     const briefing = buildBriefingText(sample, '2026-12-15');

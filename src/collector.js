@@ -1,4 +1,9 @@
-const { DEFAULT_TOPICS, classifyMediaType, matchArticleTopics } = require('./mediaClassifier');
+const {
+  DEFAULT_TOPICS,
+  classifyMediaType,
+  classifyContentCategory,
+  matchArticleTopics,
+} = require('./mediaClassifier');
 const { parseGoogleNewsRss, parseNaverNewsHtml, parseDaumNewsHtml } = require('./parsers');
 const { loadSettings, mergeCollectedArticles, appendRun } = require('./store');
 
@@ -135,10 +140,12 @@ async function collectNewsItems(customKeywords = []) {
     if (topics.length === 0) continue;
 
     const mediaType = classifyMediaType(item.press, item.sourceUrl || item.url);
+    const category = classifyContentCategory(item);
     classified.push({
       ...item,
       topics,
       mediaType,
+      category,
     });
   }
 
