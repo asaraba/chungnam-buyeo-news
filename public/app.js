@@ -56,10 +56,9 @@ const els = {
   topicTabs: document.getElementById('topicTabs'),
   dateFromInput: document.getElementById('dateFromInput'),
   dateToInput: document.getElementById('dateToInput'),
+  searchForm: document.getElementById('searchForm'),
   searchInput: document.getElementById('searchInput'),
-  categorySelect: document.getElementById('categorySelect'),
-  collectorSelect: document.getElementById('collectorSelect'),
-  readFilterSelect: document.getElementById('readFilterSelect'),
+  unreadOnlyBtn: document.getElementById('unreadOnlyBtn'),
   starredFilterBtn: document.getElementById('starredFilterBtn'),
   starredCountBadge: document.getElementById('starredCountBadge'),
   sortSelect: document.getElementById('sortSelect'),
@@ -189,9 +188,9 @@ function getMediaBadgeClass(mediaType) {
 function renderTopicTabs(customKeywords = []) {
   const baseTopics = [
     { id: 'all', label: '전체 주제' },
-    { id: '충남교육청', label: '충남교육청' },
-    { id: '부여교육지원청', label: '부여교육지원청' },
     { id: '부여고등학교', label: '부여고등학교' },
+    { id: '부여교육지원청', label: '부여교육지원청' },
+    { id: '충남교육청', label: '충남교육청' },
     { id: '교육이슈', label: '교육이슈' },
   ];
   for (const kw of customKeywords) {
@@ -214,19 +213,6 @@ function renderTopicTabs(customKeywords = []) {
       fetchNews();
     });
   });
-}
-
-function renderCategorySelectOptions(byCategory = {}) {
-  const categories = ['교육정책', '학생·입시', '안전·복지', '예산·행정', '인사·조직', '행사·협약', '기타'];
-  const current = state.category;
-  const totalCat = categories.reduce((acc, c) => acc + (byCategory[c] || 0), 0);
-  els.categorySelect.innerHTML = [
-    `<option value="all">전체 내용 분류 (${totalCat})</option>`,
-    ...categories.map(
-      (c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)} (${byCategory[c] || 0})</option>`
-    ),
-  ].join('');
-  els.categorySelect.value = current;
 }
 
 function renderDashboard() {
@@ -336,12 +322,12 @@ function renderDashboard() {
 
   // Topic tabs & filter controls
   renderTopicTabs(meta.settings?.customKeywords || []);
-  renderCategorySelectOptions(stats.byCategory || {});
   document.querySelectorAll('.range-btn').forEach((btn) => {
     btn.classList.toggle('active', btn.dataset.range === state.range);
   });
   els.dateFromInput.classList.toggle('active', state.range === 'custom' && Boolean(state.dateFrom));
   els.dateToInput.classList.toggle('active', state.range === 'custom' && Boolean(state.dateTo));
+  els.unreadOnlyBtn.classList.toggle('active', state.readFilter === 'unread');
   els.starredFilterBtn.classList.toggle('active', state.starred);
 
   // Filter summary
@@ -809,7 +795,7 @@ async function markAllVisibleRead() {
 
 function buildClientBriefingText(articles, labelDate) {
   const lines = [`[충남·부여 교육 뉴스 브리핑] (${labelDate}) 총 ${articles.length}건`, '='.repeat(48)];
-  const topicOrder = ['충남교육청', '부여교육지원청', '부여고등학교', '교육이슈'];
+  const topicOrder = ['부여고등학교', '부여교육지원청', '충남교육청', '교육이슈'];
   const allTopics = Array.from(new Set([...topicOrder, ...articles.flatMap((a) => a.topics || [])]));
   for (const topic of allTopics) {
     const group = articles.filter((a) => (a.topics || []).includes(topic));
@@ -987,9 +973,6 @@ function resetAllFilters() {
   els.dateFromInput.value = '';
   els.dateToInput.value = '';
   els.searchInput.value = '';
-  els.categorySelect.value = 'all';
-  els.collectorSelect.value = 'all';
-  els.readFilterSelect.value = 'all';
   fetchNews();
 }
 
@@ -1040,6 +1023,14 @@ function bindEvents() {
   els.dateFromInput.addEventListener('change', handleDateRangeChange);
   els.dateToInput.addEventListener('change', handleDateRangeChange);
 
+  els.searchForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    clearTimeout(searchDebounce);
+    state.q = els.searchInput.value;
+    state.visibleLimit = PAGE_SIZE;
+    fetchNews();
+  });
+
   els.searchInput.addEventListener('input', () => {
     clearTimeout(searchDebounce);
     searchDebounce = setTimeout(() => {
@@ -1049,20 +1040,8 @@ function bindEvents() {
     }, 220);
   });
 
-  els.categorySelect.addEventListener('change', () => {
-    state.category = els.categorySelect.value;
-    state.visibleLimit = PAGE_SIZE;
-    fetchNews();
-  });
-
-  els.collectorSelect.addEventListener('change', () => {
-    state.collector = els.collectorSelect.value;
-    state.visibleLimit = PAGE_SIZE;
-    fetchNews();
-  });
-
-  els.readFilterSelect.addEventListener('change', () => {
-    state.readFilter = els.readFilterSelect.value;
+  els.unreadOnlyBtn.addEventListener('click', () => {
+    state.readFilter = state.readFilter === 'unread' ? 'all' : 'unread';
     state.visibleLimit = PAGE_SIZE;
     fetchNews();
   });
