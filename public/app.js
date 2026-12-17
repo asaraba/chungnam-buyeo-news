@@ -14,6 +14,9 @@ const state = {
   sort: 'latest',
   view: 'card',
   visibleLimit: PAGE_SIZE,
+  liveSearchQuery: '',
+  liveSearchInfo: null,
+  isSearchingLive: false,
   articles: [],
   stats: null,
   meta: null,
@@ -58,6 +61,8 @@ const els = {
   dateToInput: document.getElementById('dateToInput'),
   searchForm: document.getElementById('searchForm'),
   searchInput: document.getElementById('searchInput'),
+  searchBtn: document.getElementById('searchBtn'),
+  liveSearchBanner: document.getElementById('liveSearchBanner'),
   unreadOnlyBtn: document.getElementById('unreadOnlyBtn'),
   starredFilterBtn: document.getElementById('starredFilterBtn'),
   starredCountBadge: document.getElementById('starredCountBadge'),
@@ -209,6 +214,8 @@ function renderTopicTabs(customKeywords = []) {
   els.topicTabs.querySelectorAll('.topic-tab').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.topic = btn.dataset.topic;
+      state.liveSearchQuery = '';
+      state.liveSearchInfo = null;
       state.visibleLimit = PAGE_SIZE;
       fetchNews();
     });
@@ -363,18 +370,68 @@ function renderDashboard() {
     state.readFilter !== 'all' ||
     state.range !== '7d' ||
     Boolean(state.q.trim()) ||
+    Boolean(state.liveSearchQuery) ||
     state.starred;
   els.resetFiltersBtn.classList.toggle('hidden', !hasFilters);
+
+  // Live search banner
+  if (state.liveSearchQuery && state.liveSearchInfo) {
+    const info = state.liveSearchInfo;
+    const statsText = info.sourceStats
+      ? `Google ${info.sourceStats.Google || 0}건 · Naver ${info.sourceStats.Naver || 0}건 · Daum ${info.sourceStats.Daum || 0}건`
+      : '';
+    els.liveSearchBanner.classList.remove('hidden');
+    els.liveSearchBanner.innerHTML = `
+      <div>
+        <strong>🔎 "${escapeHtml(state.liveSearchQuery)}" 실시간 통합 검색 결과</strong>
+        <span class="muted-text" style="margin-left:8px;">${escapeHtml(statsText)} (중앙지·지역신문·인터넷신문 자동 분류)</span>
+      </div>
+      <button id="exitLiveSearchBtn" class="btn-mini" type="button">기본 목록으로 돌아가기</button>
+    `;
+    document.getElementById('exitLiveSearchBtn').addEventListener('click', resetAllFilters);
+  } else if (state.staticMode && state.q.trim()) {
+    const qEnc = encodeURIComponent(state.q.trim());
+    els.liveSearchBanner.classList.remove('hidden');
+    els.liveSearchBanner.innerHTML = `
+      <div>
+        <strong>"${escapeHtml(state.q.trim())}"</strong> — 저장된 기사 외 다른 학교·키워드는 포털에서 바로 검색할 수 있습니다.
+      </div>
+      <div class="live-search-portal-links">
+        <a class="portal-link-btn" href="https://news.google.com/search?q=${qEnc}&hl=ko&gl=KR&ceid=KR:ko" target="_blank" rel="noopener noreferrer">Google 뉴스 ↗</a>
+        <a class="portal-link-btn" href="https://search.naver.com/search.naver?where=news&sort=1&query=${qEnc}" target="_blank" rel="noopener noreferrer">Naver 뉴스 ↗</a>
+        <a class="portal-link-btn" href="https://search.daum.net/search?w=news&sort=recency&q=${qEnc}" target="_blank" rel="noopener noreferrer">Daum 뉴스 ↗</a>
+      </div>
+    `;
+  } else {
+    els.liveSearchBanner.classList.add('hidden');
+    els.liveSearchBanner.innerHTML = '';
+  }
 
   // Render paginated articles
   els.newsFeed.className = `news-feed view-${state.view}`;
   if (articles.length === 0) {
+    const typedQuery = state.q.trim();
+    const qEnc = encodeURIComponent(typedQuery);
+    const liveActionHtml = typedQuery && !state.staticMode && !state.liveSearchQuery
+      ? `<p style="margin-top:12px;"><button id="emptyLiveSearchBtn" class="btn btn-primary" type="button">🔍 '${escapeHtml(typedQuery)}' 중앙지·지역신문·인터넷 포털 실시간 검색</button></p>`
+      : typedQuery && state.staticMode
+      ? `<div class="live-search-portal-links" style="margin-top:12px;">
+           <a class="portal-link-btn" href="https://news.google.com/search?q=${qEnc}&hl=ko&gl=KR&ceid=KR:ko" target="_blank" rel="noopener noreferrer">Google 뉴스에서 검색 ↗</a>
+           <a class="portal-link-btn" href="https://search.naver.com/search.naver?where=news&sort=1&query=${qEnc}" target="_blank" rel="noopener noreferrer">Naver 뉴스에서 검색 ↗</a>
+           <a class="portal-link-btn" href="https://search.daum.net/search?w=news&sort=recency&q=${qEnc}" target="_blank" rel="noopener noreferrer">Daum 뉴스에서 검색 ↗</a>
+         </div>`
+      : `<p class="muted-text">기간을 '30일' 또는 '전체'로 변경하거나 검색 조건을 완화해 보세요.</p>`;
+
     els.newsFeed.innerHTML = `
       <div class="empty-state">
-        <p><strong>선택한 조건에 해당하는 뉴스가 없습니다.</strong></p>
-        <p class="muted-text">기간을 '30일' 또는 '전체'로 변경하거나 검색 조건을 완화해 보세요.</p>
+        <p><strong>${typedQuery ? `'${escapeHtml(typedQuery)}'에 대한 저장된 기사가 없습니다.` : '선택한 조건에 해당하는 뉴스가 없습니다.'}</strong></p>
+        ${liveActionHtml}
       </div>
     `;
+    const emptyBtn = document.getElementById('emptyLiveSearchBtn');
+    if (emptyBtn) {
+      emptyBtn.addEventListener('click', () => runLivePortalSearch(typedQuery));
+    }
     els.loadMoreWrap.classList.add('hidden');
     return;
   }
@@ -601,14 +658,57 @@ function computeStaticResponse(rawArticles, runs) {
   };
 }
 
+async function runLivePortalSearch(queryText) {
+  const q = String(queryText || '').trim();
+  if (!q) {
+    resetAllFilters();
+    return;
+  }
+
+  state.q = q;
+  els.searchInput.value = q;
+
+  if (state.staticMode) {
+    state.topic = 'all';
+    state.range = 'all';
+    state.visibleLimit = PAGE_SIZE;
+    await fetchNews();
+    showToast('정적 사이트에서는 저장된 뉴스 검색과 포털 바로가기를 제공합니다.');
+    return;
+  }
+
+  state.liveSearchQuery = q;
+  state.topic = 'all';
+  if (state.range === '7d') {
+    state.range = 'all';
+  }
+  state.visibleLimit = PAGE_SIZE;
+  await fetchNews();
+}
+
 async function fetchNews(extraParams = {}) {
   try {
     if (!state.staticMode) {
+      const isLive = Boolean(state.liveSearchQuery);
       const params = buildQueryParams();
       for (const [k, v] of Object.entries(extraParams)) {
         params.set(k, v);
       }
-      const res = await fetch(`./api/news?${params.toString()}`);
+
+      if (isLive) {
+        params.set('q', state.liveSearchQuery);
+        state.isSearchingLive = true;
+        els.searchBtn.disabled = true;
+        els.newsFeed.innerHTML = `
+          <div class="empty-state">
+            <p><strong>🔎 "${escapeHtml(state.liveSearchQuery)}" 관련 기사를 중앙지 · 충남 지역신문 · 인터넷 신문에서 실시간 검색 중입니다...</strong></p>
+            <p class="muted-text">Google · Naver · Daum 뉴스를 동시에 조회하고 있습니다.</p>
+          </div>
+        `;
+      }
+
+      const endpoint = isLive ? `./api/search?${params.toString()}` : `./api/news?${params.toString()}`;
+      const res = await fetch(endpoint);
       const ctype = res.headers.get('content-type') || '';
       if (res.ok && ctype.includes('application/json')) {
         const data = await res.json();
@@ -638,11 +738,14 @@ async function fetchNews(extraParams = {}) {
         state.articles = articles;
         state.stats = stats;
         state.meta = data.meta;
+        state.liveSearchInfo = data.liveSearch || null;
         state.runs = data.runs || state.runs;
         renderDashboard();
         return;
       }
-      state.staticMode = true;
+      if (!isLive) {
+        state.staticMode = true;
+      }
     }
 
     const { articles: rawArticles, runs } = await loadStaticData();
@@ -650,10 +753,14 @@ async function fetchNews(extraParams = {}) {
     state.articles = data.articles;
     state.stats = data.stats;
     state.meta = data.meta;
+    state.liveSearchInfo = null;
     state.runs = runs;
     renderDashboard();
   } catch (err) {
     showToast(err.message);
+  } finally {
+    state.isSearchingLive = false;
+    els.searchBtn.disabled = false;
   }
 }
 
@@ -811,7 +918,7 @@ function buildClientBriefingText(articles, labelDate) {
 
 async function copyBriefing() {
   try {
-    if (state.staticMode || state.meta?.readOnlyCloud) {
+    if (state.staticMode || state.meta?.readOnlyCloud || state.liveSearchQuery) {
       const text = buildClientBriefingText(state.articles, state.meta?.todayKst || getKstDateString(0));
       await navigator.clipboard.writeText(text);
       showToast(`뉴스 브리핑(${state.articles.length}건)을 클립보드에 복사했습니다.`);
@@ -828,7 +935,7 @@ async function copyBriefing() {
 }
 
 function exportCsv() {
-  if (state.staticMode || state.meta?.readOnlyCloud) {
+  if (state.staticMode || state.meta?.readOnlyCloud || state.liveSearchQuery) {
     const header = ['발행일(KST)', '주제', '분류', '언론구분', '언론사', '제목', '요약', '수집처', 'URL'];
     const esc = (v) => `"${String(v ?? '').replace(/\r?\n/g, ' ').replace(/"/g, '""')}"`;
     const rows = state.articles.map((a) => [
@@ -968,6 +1075,8 @@ function resetAllFilters() {
   state.dateFrom = '';
   state.dateTo = '';
   state.q = '';
+  state.liveSearchQuery = '';
+  state.liveSearchInfo = null;
   state.starred = false;
   state.visibleLimit = PAGE_SIZE;
   els.dateFromInput.value = '';
@@ -988,6 +1097,8 @@ function bindEvents() {
   document.querySelectorAll('.kpi-card').forEach((card) => {
     card.addEventListener('click', () => {
       state.topic = card.dataset.topicPick;
+      state.liveSearchQuery = '';
+      state.liveSearchInfo = null;
       state.visibleLimit = PAGE_SIZE;
       fetchNews();
     });
@@ -1026,18 +1137,30 @@ function bindEvents() {
   els.searchForm.addEventListener('submit', (e) => {
     e.preventDefault();
     clearTimeout(searchDebounce);
-    state.q = els.searchInput.value;
-    state.visibleLimit = PAGE_SIZE;
-    fetchNews();
+    runLivePortalSearch(els.searchInput.value);
   });
 
   els.searchInput.addEventListener('input', () => {
     clearTimeout(searchDebounce);
-    searchDebounce = setTimeout(() => {
-      state.q = els.searchInput.value;
+    const val = els.searchInput.value;
+    if (!val.trim() && state.liveSearchQuery) {
+      state.liveSearchQuery = '';
+      state.liveSearchInfo = null;
+      state.q = '';
+      state.range = '7d';
       state.visibleLimit = PAGE_SIZE;
       fetchNews();
-    }, 220);
+      return;
+    }
+    searchDebounce = setTimeout(() => {
+      state.q = val;
+      if (state.liveSearchQuery && val.trim() !== state.liveSearchQuery) {
+        state.liveSearchQuery = '';
+        state.liveSearchInfo = null;
+      }
+      state.visibleLimit = PAGE_SIZE;
+      fetchNews();
+    }, 240);
   });
 
   els.unreadOnlyBtn.addEventListener('click', () => {

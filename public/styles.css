@@ -602,6 +602,50 @@ body {
   background: var(--primary-hover);
 }
 
+.search-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.live-search-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  font-size: 13.5px;
+  color: #1e3a8a;
+}
+
+.live-search-portal-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.portal-link-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid #93c5fd;
+  background: #ffffff;
+  color: #1e40af;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.portal-link-btn:hover {
+  background: #dbeafe;
+}
+
 .utility-controls {
   display: flex;
   align-items: center;

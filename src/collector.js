@@ -196,8 +196,114 @@ async function runCollection(trigger = 'manual') {
   }
 }
 
+const searchCache = new Map();
+const SEARCH_CACHE_TTL_MS = 5 * 60 * 1000;
+
+function matchesCustomSearch(item, rawQuery) {
+  const haystack = `${item.title || ''} ${item.summary || ''}`.toLowerCase();
+  const tokens = rawQuery
+    .toLowerCase()
+    .split(/\s+/)
+    .map((t) => t.trim())
+    .filter(Boolean);
+  if (tokens.length === 0) return false;
+
+  // For Google RSS (which often has empty summary and already matched query),
+  // accept if title matches any token/prefix or if summary is empty.
+  if (item.collector === 'Google' && !item.summary) {
+    return true;
+  }
+
+  // Require every query token (or its 2-char Korean prefix for abbreviations like 부여여고 -> 부여여자고등학교)
+  return tokens.every((tok) => {
+    if (haystack.includes(tok)) return true;
+    if (tok.length >= 3) {
+      const prefix = tok.slice(0, 2);
+      const tail = tok.slice(-1);
+      return haystack.includes(prefix) && haystack.includes(tail);
+    }
+    return false;
+  });
+}
+
+/**
+ * Live search across Google News RSS, Naver News, and Daum News for any user-entered keyword/school.
+ */
+async function searchLiveNews(rawQuery, { bypassCache = false } = {}) {
+  const query = String(rawQuery || '').trim();
+  if (!query) {
+    return {
+      query: '',
+      items: [],
+      sourceStats: { Google: 0, Naver: 0, Daum: 0 },
+      durationMs: 0,
+      cached: false,
+    };
+  }
+
+  const cacheKey = query.toLowerCase();
+  const cachedEntry = searchCache.get(cacheKey);
+  if (!bypassCache && cachedEntry && Date.now() - cachedEntry.timestamp < SEARCH_CACHE_TTL_MS) {
+    return { ...cachedEntry.data, cached: true };
+  }
+
+  const startedAt = Date.now();
+  const googleQuery = query.includes(' ') ? query : `"${query}"`;
+  const [googleRes, naverRes, daumRes] = await Promise.allSettled([
+    fetchGoogleNews(query, googleQuery),
+    fetchNaverNews(query, query),
+    fetchDaumNews(query, query),
+  ]);
+
+  const sourceStats = { Google: 0, Naver: 0, Daum: 0 };
+  const rawItems = [];
+
+  for (const [name, res] of [
+    ['Google', googleRes],
+    ['Naver', naverRes],
+    ['Daum', daumRes],
+  ]) {
+    if (res.status === 'fulfilled') {
+      sourceStats[name] = res.value.length;
+      rawItems.push(...res.value);
+    }
+  }
+
+  const classified = [];
+  for (const item of rawItems) {
+    if (!matchesCustomSearch(item, query)) continue;
+    const defaultMatched = matchArticleTopics(item);
+    const topics = Array.from(new Set([query, ...defaultMatched]));
+    const mediaType = classifyMediaType(item.press, item.sourceUrl || item.url);
+    const category = classifyContentCategory(item);
+    classified.push({
+      ...item,
+      topics,
+      mediaType,
+      category,
+    });
+  }
+
+  const result = {
+    query,
+    items: classified,
+    sourceStats,
+    durationMs: Date.now() - startedAt,
+    cached: false,
+  };
+
+  if (searchCache.size >= 30) {
+    const oldestKey = searchCache.keys().next().value;
+    searchCache.delete(oldestKey);
+  }
+  searchCache.set(cacheKey, { timestamp: Date.now(), data: result });
+
+  return result;
+}
+
 module.exports = {
   collectNewsItems,
   runCollection,
+  searchLiveNews,
   isCollecting,
 };

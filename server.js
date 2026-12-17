@@ -10,11 +10,12 @@ const {
   loadRuns,
   loadSettings,
   saveSettings,
+  mergeArticlesInMemory,
   toggleArticleStar,
   toggleArticleRead,
   markArticlesRead,
 } = require('./src/store');
-const { runCollection, isCollecting } = require('./src/collector');
+const { runCollection, searchLiveNews, isCollecting } = require('./src/collector');
 const { getKstComponents, getNextScheduledRunIso, startScheduler } = require('./src/scheduler');
 
 const PORT = Number(process.env.PORT) || 3456;
@@ -242,6 +243,51 @@ async function handleApi(req, res, urlObj) {
     const result = filterArticles(articles, urlObj.searchParams);
     return sendJson(res, 200, {
       ...result,
+      meta: {
+        todayKst: getKstComponents().dateStr,
+        isCollecting: isCollecting(),
+        lastRun: runs[0] || null,
+        nextScheduledRun: getNextScheduledRunIso(settings.dailyTimes),
+        settings,
+      },
+    });
+  }
+
+  if (req.method === 'GET' && pathname === '/api/search') {
+    const q = (urlObj.searchParams.get('q') || '').trim();
+    if (!q) {
+      return sendJson(res, 400, { error: '검색어를 입력하세요.' });
+    }
+    const fresh = urlObj.searchParams.get('fresh') === '1';
+    const [liveResult, storedArticles, runs, settings] = await Promise.all([
+      searchLiveNews(q, { bypassCache: fresh }),
+      loadArticles(),
+      loadRuns(),
+      loadSettings(),
+    ]);
+
+    const qLower = q.toLowerCase();
+    const matchingStored = storedArticles.filter((a) => {
+      const hay = `${a.title} ${a.summary} ${a.press} ${(a.topics || []).join(' ')}`.toLowerCase();
+      return hay.includes(qLower);
+    });
+
+    const merged = mergeArticlesInMemory(matchingStored, liveResult.items);
+    const filterParams = new URLSearchParams(urlObj.searchParams);
+    // Live search matches the custom query regardless of which fixed topic tab was selected
+    filterParams.set('topic', 'all');
+    filterParams.delete('q');
+    const result = filterArticles(merged.articles, filterParams);
+
+    return sendJson(res, 200, {
+      ...result,
+      liveSearch: {
+        query: q,
+        liveCount: liveResult.items.length,
+        sourceStats: liveResult.sourceStats,
+        durationMs: liveResult.durationMs,
+        cached: liveResult.cached,
+      },
       meta: {
         todayKst: getKstComponents().dateStr,
         isCollecting: isCollecting(),
