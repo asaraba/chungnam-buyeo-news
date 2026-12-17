@@ -199,6 +199,32 @@ async function runCollection(trigger = 'manual') {
 const searchCache = new Map();
 const SEARCH_CACHE_TTL_MS = 5 * 60 * 1000;
 
+function buildQueryVariants(token) {
+  const variants = new Set([token]);
+  if (token.endsWith('여자고등학교')) {
+    variants.add(token.slice(0, -6) + '여고');
+  } else if (token.endsWith('여고') && token.length >= 3) {
+    variants.add(token.slice(0, -2) + '여자고등학교');
+  } else if (token.endsWith('여자중학교')) {
+    variants.add(token.slice(0, -5) + '여중');
+  } else if (token.endsWith('여중') && token.length >= 3) {
+    variants.add(token.slice(0, -2) + '여자중학교');
+  } else if (token.endsWith('고등학교')) {
+    variants.add(token.slice(0, -4) + '고');
+  } else if (token.endsWith('고') && token.length >= 3) {
+    variants.add(token.slice(0, -1) + '고등학교');
+  } else if (token.endsWith('중학교')) {
+    variants.add(token.slice(0, -3) + '중');
+  } else if (token.endsWith('중') && token.length >= 3) {
+    variants.add(token.slice(0, -1) + '중학교');
+  } else if (token.endsWith('초등학교')) {
+    variants.add(token.slice(0, -4) + '초');
+  } else if (token.endsWith('초') && token.length >= 3) {
+    variants.add(token.slice(0, -1) + '초등학교');
+  }
+  return Array.from(variants);
+}
+
 function matchesCustomSearch(item, rawQuery) {
   const haystack = `${item.title || ''} ${item.summary || ''}`.toLowerCase();
   const tokens = rawQuery
@@ -208,21 +234,16 @@ function matchesCustomSearch(item, rawQuery) {
     .filter(Boolean);
   if (tokens.length === 0) return false;
 
-  // For Google RSS (which often has empty summary and already matched query),
-  // accept if title matches any token/prefix or if summary is empty.
+  // Google News RSS runs an exact-quoted OR query and often omits body snippets; trust exact Google hits.
   if (item.collector === 'Google' && !item.summary) {
     return true;
   }
 
-  // Require every query token (or its 2-char Korean prefix for abbreviations like 부여여고 -> 부여여자고등학교)
+  // For Naver/Daum (which include snippets and sometimes match page sidebars), require every query
+  // token or its exact school abbreviation to appear in title + summary.
   return tokens.every((tok) => {
-    if (haystack.includes(tok)) return true;
-    if (tok.length >= 3) {
-      const prefix = tok.slice(0, 2);
-      const tail = tok.slice(-1);
-      return haystack.includes(prefix) && haystack.includes(tail);
-    }
-    return false;
+    const variants = buildQueryVariants(tok);
+    return variants.some((v) => haystack.includes(v));
   });
 }
 
@@ -248,11 +269,15 @@ async function searchLiveNews(rawQuery, { bypassCache = false } = {}) {
   }
 
   const startedAt = Date.now();
-  const googleQuery = query.includes(' ') ? query : `"${query}"`;
+  const googleVariants = query.includes(' ')
+    ? [query]
+    : buildQueryVariants(query).map((v) => `"${v}"`);
+  const googleQuery = googleVariants.join(' OR ');
+  const portalQuery = query.includes(' ') ? query : `"${query}"`;
   const [googleRes, naverRes, daumRes] = await Promise.allSettled([
     fetchGoogleNews(query, googleQuery),
-    fetchNaverNews(query, query),
-    fetchDaumNews(query, query),
+    fetchNaverNews(query, portalQuery),
+    fetchDaumNews(query, portalQuery),
   ]);
 
   const sourceStats = { Google: 0, Naver: 0, Daum: 0 };
@@ -305,5 +330,7 @@ module.exports = {
   collectNewsItems,
   runCollection,
   searchLiveNews,
+  buildQueryVariants,
+  matchesCustomSearch,
   isCollecting,
 };

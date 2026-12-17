@@ -15,6 +15,7 @@ const {
   toKstDateString,
 } = require('../src/parsers');
 const { makeDedupeKey } = require('../src/store');
+const { buildQueryVariants, matchesCustomSearch } = require('../src/collector');
 const { filterArticles, buildCsv, buildBriefingText } = require('../server');
 
 describe('mediaClassifier', () => {
@@ -202,5 +203,24 @@ describe('deduplication, filtering, and export', () => {
     const briefing = buildBriefingText(sample, '2026-12-15');
     assert.ok(briefing.includes('■ 충남교육청'));
     assert.ok(briefing.includes('■ 부여고등학교'));
+  });
+
+  it('expands school abbreviations and filters unrelated custom search hits', () => {
+    assert.ok(buildQueryVariants('부여여고').includes('부여여자고등학교'));
+    assert.ok(buildQueryVariants('부여여자고등학교').includes('부여여고'));
+    assert.equal(
+      matchesCustomSearch(
+        { collector: 'Naver', title: '부여여고, 전국체전 금메달', summary: '부여여자고등학교 학생 수상' },
+        '부여여자고등학교'
+      ),
+      true
+    );
+    assert.equal(
+      matchesCustomSearch(
+        { collector: 'Naver', title: '가로주택정비 시공권 부여', summary: '정비사업 고시 공고' },
+        '부여여자고등학교'
+      ),
+      false
+    );
   });
 });
