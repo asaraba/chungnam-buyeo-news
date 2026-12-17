@@ -1,7 +1,332 @@
 {
-  "updatedAt": "2026-12-17T02:00:41.966Z",
-  "count": 691,
+  "updatedAt": "2026-12-17T02:20:12.370Z",
+  "count": 708,
   "articles": [
+    {
+      "id": "ec167708932d2e3d",
+      "title": "수능 중대 부정행위 6명, 내년부터 10년간 韓대학 입학 불가",
+      "summary": "교육부는 수능 부정행위 심의위원회에서 결정한 475명에 대한 부정행위 제재 결과를 17일 통보했다. 초소형 카메라, 스마트안경, 스마트폰 등을 활용해... 이들은 교육부가 지난달 형사 고발해 경찰 수사도 받고 있다. 부정행위자 중 88명은 올해 수능 성적이 무효 처리되고 내년 한 해 수능 응시 자격이...",
+      "url": "https://www.donga.com/news/Society/article/all/20261217/135217222/1",
+      "press": "동아일보",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:17:10.496Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "304c397b69bc2697",
+      "title": "수능 'AI 커닝' 6명, 10년간 국내 대학 못간다…명단 통합 관리(종합)",
+      "summary": "지역별로는 경기남부 3건, 서울 2건, 충남 1건이다. 중대 부정행위자들의 명단은 교육부에서 통합 관리할 예정이다. 해당 시험 무효와 함께... 교육부는 해당 진술을 토대로 시도교육청과 시험장 학교에 사실관계를 재확인한 뒤 심의한다. 수능 부정행위 신고센터에는 지난 15일 기준 348건의 제보가 접수됐다....",
+      "url": "https://www.newsis.com/view/NISX20261217_0003912938",
+      "press": "뉴시스",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:14:08.513Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "5e5af2c9be01c6a9",
+      "title": "수능 부정행위 475건…6건은 10년간 응시 제한",
+      "summary": "교육부는 17일 2027학년도 수능 부정행위 심의위원회 심의 결과를 해당 수험생에게 통보한다고 밝혔다. 지난 15일 국무회의에서 심의·의결된... 따라 응시 자격 제한 기간에 차등을 둔 데 있다. 교육부는 앞으로 수능 부정행위 신고센터를 통해 추가로 확인되는 부정행위에 대해 엄중하게 대응할 방침이다.",
+      "url": "https://www.hangyo.com/news/article.html?no=110460",
+      "press": "한국교육신문",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:12:10.496Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "f09c64a55e1cbfbb",
+      "title": "부정행위 대가 치른다…수능서 스마트기기 쓴 수험생 6명, 10년간 응시 ...",
+      "summary": "/ 뉴스1교육부는 2027학년도 수능 부정행위 심의위원회의 심의 결과를 해당 수험생들에게 통보한다고 17일 밝혔다. 심의위원회는 지난 3일과 16일 두... 나머지 2명은 각각 소형카메라와 인공지능(AI) 스마트안경 관련 사례로 적발됐다.교육부는 지난달 23일 이들을 위계에 의한 공무집행방해 혐의로 형사고발도...",
+      "url": "https://www.wikitree.co.kr/articles/1184028",
+      "press": "위키트리",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:12:10.496Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "a070566a452388df",
+      "title": "수능 스마트기기 부정행위 6명, 개정법 소급 적용돼 10년간 응시 못 한다",
+      "summary": "연합뉴스 교육부는 17일 2027학년도 수능 부정행위 심의위원회의 심의 결과를 해당 수험생에게 통보한다고 밝혔다. 위원회는 지난 3일과 16일 두 차례... 교육부는 지난달 23일 이들 6명을 형사고발했다. 통신 기능이 있는 물품을 소지하는 등 부정행위 88건은 올해 시험이 무효 처리되고 2028학년도 수능...",
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564861",
+      "press": "대경일보",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:12:10.496Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "ed7f5f2ab8081718",
+      "title": "삼육대, 5년 연속 수도권 대학 해외취업률 1위",
+      "summary": "삼육대는 교육부의 '파란사다리' 사업과 고용노동부의 해외취업연수사업을 연계해 운영하고 있다. 파란사다리는 경제적·사회적 취약계층 대학생에게 해외연수 기회를 제공하는 사업이다. 삼육대는 해외연수를 마친 학생을 대상으로 취업설명회와 진로상담을 진행한다. 해외취업 희망자에게는 직무...",
+      "url": "https://www.news1.kr/society/education/6390025",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:12:10.496Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "94ff4bc336648e9b",
+      "title": "한국환경공단, 초등돌봄·교육프로그램 우수기관 교육부장관 표창",
+      "summary": "[서울=글로벌뉴스통신] 기후에너지환경부 산하 한국환경공단은 17일(목) 초등돌봄·교육프로그램 우수기관 교육부장관 표창과 온실가스 양성과정 수료 대학생 취업률 76% 달성의 주요 업무 성과를 발표했다. 초등돌봄·교육 프로그램 우수기관 선정은 공단 인재...",
+      "url": "https://cp.news.search.daum.net/p/185712126",
+      "press": "글로벌뉴스통신",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:12:10.397Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "c65e798299a73449",
+      "title": "2027학년도 수능 부정행위 475건 무효… 스마트기기 사용 6명 ‘10년 응시...",
+      "summary": "교육부는 17일 이 같은 내용을 담은 2027학년도 수능 부정행위 심의 결과를 공식 발표했다. 이번 수능에서 부정행위로 시험 성적이 무효가 된 사례는 총... 교육부는 이들의 올해 시험을 무효화하는 동시에 앞으로 10년 동안 수능을 치를 수 없도록 조치했으며, 이들은 현재 형사 고발까지 이뤄진 상태다. 이어...",
+      "url": "https://theopiniontimes.news/2027%ed%95%99%eb%85%84%eb%8f%84-%ec%88%98%eb%8a%a5-%eb%b6%80%ec%a0%95%ed%96%89%ec%9c%84-475%ea%b1%b4-%eb%ac%b4%ed%9a%a8-%ec%8a%a4%eb%a7%88%ed%8a%b8%ea%b8%b0%ea%b8%b0-%ec%82%ac%ec%9a%a9-6/",
+      "press": "더오피니언타임즈",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:11:10.496Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "f7b09117fb032df9",
+      "title": "[이슈&인사이트] ‘결정적 한 방’",
+      "summary": "이진숙(교육부) 강선우 이혜훈 이병태 용혜인 김승원…계속되고 있는 인사참사와 낙마는 대통령의 인사권 행사에 심각한 문제가 있다는 물증이다. '인사가 만사이자 망사(亡事)'라는 말을 왜 이렇게 여러 번 반복적으로 확인시키고 있는가. 국민의 기준이나 도덕률, 정서를 대통령이 전혀 따라오지 못하고...",
+      "url": "https://www.ekn.kr/web/view.php?key=20261217023457039",
+      "press": "에너지경제",
+      "mediaType": "인터넷 신문",
+      "category": "인사·조직",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:10:10.496Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "16401c956f47f282",
+      "title": "이훈기, 골목 민생부터 국회 입법까지…19일 의정보고회",
+      "summary": "2027년도 인천 지역 국비와 행정안전부 특별교부세, 교육부 특별교부금 확보 성과도 설명할 예정이다. 이 의원은 매주 금요일 지역 곳곳을 찾아 주민 민원을 듣고 정책 과제로 연결하는 현장 활동을 이어왔다. 이 같은 활동을 바탕으로 민주당 '불금정치 골목민생단' 간사도 맡고 있다. 이 의원의 정치 브랜드가...",
+      "url": "https://www.nocutnews.co.kr/news/6623272?utm_source=naver&utm_medium=article&utm_campaign=20261217110936",
+      "press": "노컷뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:10:10.496Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "62c362740545099d",
+      "title": "한국환경공단, 온실가스 전문인력 취업률 76% 달성…초등 환경교육도 장...",
+      "summary": "우수기관 교육부장관 표창을 수여하고 있다.(한국환경공단) 한국환경공단이 초등학생 대상 환경교육과 청년 전문인력 양성사업에서 잇따라 성과를 거뒀다. 온실가스 전문인력 양성과정 수료생의 취업률이 76%를 기록한 데 이어 초등돌봄·교육프로그램 운영 성과를 인정받아 교육부장관 표창까지 받았다....",
+      "url": "http://www.queen.co.kr/news/articleView.html?idxno=468108",
+      "press": "Queen 이코노미퀸",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:10:10.496Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "6141e023167abce3",
+      "title": "[그래픽] 수능 부정행위 적발 및 조치 현황",
+      "summary": "(서울=뉴스1) 김지영 디자이너 = 교육부는 17일 수능 부정행위 심의위원회 심의 결과, 부정행위로 적발된 수험생 475명 전원의 올해 시험을 무효 처리하고 위반 유형과 경중에 따라 제재 수위를 3단계로 나눴다고 밝혔다. AI 스마트안경과 소형카메라, 휴대전화 등을...",
+      "url": "http://v.daum.net/v/20261217111007351",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:10:10.397Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "77503a4c629a0852",
+      "title": "부정행위 대가 치른다…수능서 스마트기기 쓴 수험생 6명, 10년간 응시 불가",
+      "summary": "학교에서 기말고사 감독을 맡은 교사가 스마트기기 등을 활용한 부정행위를 예방하기 위해 금속탐지기로 검사하고 있다. / 뉴스1교육부는 2027학년도 수능 부정행위 심의위원회의 심의 결과를 해당 수험생들에게 통보한다고 17일 밝혔다. 심의위원회는 지난 3...",
+      "url": "https://cp.news.search.daum.net/p/185711971",
+      "press": "위키트리",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:10:10.397Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "d65762aa8d21a1c8",
+      "title": "‘스마트기기 커닝’ 6명, 10년간 수능 못 본다",
+      "summary": "올해 대학수학능력시험(수능)에서 스마트기기를 사용하다 적발된 수험생 6명이 10년간 수능 응시 자격을 박탈당했다. 교육부는 17일 2027학년도 수능 부정행위 475건에 대한 심의 결과를 발표했다. 스마트기기를 사용한 6명은 올해 시험 무효 처리와 함께 2028학년도...",
+      "url": "https://cp.news.search.daum.net/p/185711876",
+      "press": "월간 조선",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:09:10.397Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "c32c73fe1cf40f35",
+      "title": "한국환경공단, 온실가스 전문인력 취업률 76% 달성…초등 환경교육도 장관 표창",
+      "summary": "거뒀다. 온실가스 전문인력 양성과정 수료생의 취업률이 76%를 기록한 데 이어 초등돌봄·교육프로그램 운영 성과를 인정받아 교육부장관 표창까지 받았다. 기후에너지환경부 산하 한국환경공단은 17일 이 같은 내용을 담은 2026년 주요 교육사업 성과를 발표했다...",
+      "url": "https://cp.news.search.daum.net/p/185711940",
+      "press": "Queen 이코노미퀸",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:08:10.397Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "2b11fd93aa19f742",
+      "title": "의령군, 미래교육원 체험학생 10만 명 목표…지원예산 35억 원 확정",
+      "summary": "그러나 지방교육재정이 줄어들면서 2025년에는 9만 명대로 감소했고, 올해는 7만 명대에 머물 전망이다. 군은 체험학생들의 방문이 지역 체험장과 식당의 매출로 직접 이어지는 만큼 학생 수 감소를 지역경제의 주요 현안으로 보고 도교육청과 도의회에 체험학습 지원 확대를 지속적으로 건의해 왔다. 오태완...",
+      "url": "https://www.newsgn.com/news/articleView.html?idxno=592739",
+      "press": "뉴스경남",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-17T02:06:11.752Z",
+      "publishedDateKST": "2026-12-17",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.370Z",
+      "starred": false,
+      "read": false
+    },
     {
       "id": "612d2ad42f85201b",
       "title": "‘스마트기기 활용’ 수능 부정행위 6명, 10년간 응시자격 박탈",
@@ -3358,6 +3683,26 @@
       "collectedAt": "2026-12-16T09:46:44.497Z",
       "starred": false,
       "category": "학생·입시",
+      "read": false
+    },
+    {
+      "id": "6b7e351a44e28c65",
+      "title": "교육부, 현금성 교육복지 지출 교육청에 최대 100억 감액",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwNnhkSDhUSVFwTzFmY2I1aFFLTmZjNVNJOUM2UEhCYUZoSGJjZ0hmN1NJVU1fVXYySmljcGlkYmNxeEZpcElpbWp2UQ?oc=5",
+      "press": "재경일보",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-16T07:15:38.000Z",
+      "publishedDateKST": "2026-12-16",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-17T02:20:12.369Z",
+      "starred": false,
       "read": false
     },
     {
