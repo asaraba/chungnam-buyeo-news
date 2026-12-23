@@ -1,6 +1,43 @@
 {
   "runs": [
     {
+      "runId": "run-1798019161754",
+      "trigger": "cli",
+      "startedAt": "2026-12-23T09:46:01.754Z",
+      "finishedAt": "2026-12-23T09:46:14.186Z",
+      "durationMs": 12432,
+      "fetchedRawCount": 433,
+      "matchedCount": 352,
+      "totalCount": 1960,
+      "addedCount": 109,
+      "updatedCount": 11,
+      "todayAddedCount": 103,
+      "sourceStats": {
+        "Google": {
+          "raw": 253,
+          "ok": 3,
+          "fail": 1
+        },
+        "Naver": {
+          "raw": 90,
+          "ok": 9,
+          "fail": 0
+        },
+        "Daum": {
+          "raw": 90,
+          "ok": 9,
+          "fail": 0
+        }
+      },
+      "errors": [
+        {
+          "collector": "Google",
+          "query": "\"교육부\" OR \"고교학점제\" OR \"지방교육재정\"",
+          "message": "HTTP 429 Too Many Requests"
+        }
+      ]
+    },
+    {
       "runId": "run-1797980289044",
       "trigger": "cli",
       "startedAt": "2026-12-22T22:58:09.044Z",
