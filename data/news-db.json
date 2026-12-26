@@ -1,7 +1,969 @@
 {
-  "updatedAt": "2026-12-25T22:57:39.932Z",
-  "count": 2303,
+  "updatedAt": "2026-12-26T09:31:25.361Z",
+  "count": 2353,
   "articles": [
+    {
+      "id": "bf566e8e0088f171",
+      "title": "학교 교육계획서에서 학생 선택 동아리 찾는 법새 창 열림",
+      "summary": "교육부 학교생활기록부 종합지원포털의 2026 학교생활기록부 기재요령 관련 안내에 따르면 창의적 체험활동의 동아리별 활동 내용과 평가 기준은... 교육부 학교생활기록부 종합지원포털은 자율동아리를 정규 교육과정 밖에서 학교교육계획에 따라 운영하는 활동으로 설명한다. 이름이 비슷해도 신청 절차와... 새 창 열림",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=430845",
+      "press": "비건뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:28:23.422Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "dfa78e07f7df55f7",
+      "title": "대전시교육청, ‘2026 디지털새싹 문제해결 경진대회’ 대상(교육부장관상) 수상",
+      "summary": "[대전 세계타임즈=이채봉 기자] 대전시교육청(교육감 오석진)은 교육부와 16개 시·도교육청이 주최하고 한국과학창의재단이 주관한 ‘2026 디지털새싹 문제해결 경진대회(C.O.D.E)’ 결선에서 대전대신고 ‘Privacy-D’팀이 상상(디지털 공존) 부문 대상인 교육부...",
+      "url": "https://cp.news.search.daum.net/p/186069610",
+      "press": "세계타임즈",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:28:23.258Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "86bd9bbd169db754",
+      "title": "대구시교육청, 13개국 이주배경학생 29명 한국어 발표회 개최새 창 열림",
+      "summary": "제14회 전국이중언어말하기대회에서 대상인 교육부 장관상을 받은 서대구초등학교 시린 학생은 ‘벽을 넘어’를 주제로 축하 공연을 펼쳤다. 지역사회와 연계한 교육활동의 성과도 선보였다. 학생들은 초록우산 대구종합사회복지관과 함께 준비한 창작뮤지컬 ‘진정한 보물’과 ‘크리스마스의 선물’을... 새 창 열림",
+      "url": "https://www.kbmaeil.com/article/20261226500123",
+      "press": "경북매일신문",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:26:23.422Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "bb3655c146a8a5b3",
+      "title": "대구시교육청, 13개국 이주배경학생 29명 한국어 발표회 개최",
+      "summary": "거점학교인 북동초등학교 학생들의 사물놀이 공연과 한국어 자기소개 발표도 진행됐다. 제14회 전국이중언어말하기대회에서 대상인 교육부 장관상을 받은 서대구초등학교 시린 학생은 ‘벽을 넘어’를 주제로 축하 공연을 펼쳤다. 지역사회와 연계한 교육활동의 성과...",
+      "url": "http://v.daum.net/v/20261226182410047",
+      "press": "경북매일",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:24:23.258Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "9d65aef9941e5921",
+      "title": "[속보] 안민석 \"중고생들도 탄핵 반대 집회 참여 예상…교육계 수장까지...새 창 열림",
+      "summary": "안민석 경기도교육감이 최교진 전 교육부 장관의 자진 사퇴 이후 한 달 넘게 이어지는 교육부 수장 공백에 우려를 표하며 \"장관 후보 지명이 신속히 이뤄져야 한다\"고 밝혔다. 안 교육감은 26일 자신의 네이버 블로그에 '장관 없는 교육부 - AI 시대, 차기 장관이 답해야 할 다섯 가지'라는 제목의 글을 올려 \"한 해가... 새 창 열림",
+      "url": "https://www.imaeil.com/page/view/2026122618173463171",
+      "press": "매일신문",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:23:23.422Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "4b0a462f9b4fc017",
+      "title": "중고생도 교복 입고 거리로…안민석 \"엄중한 시기, 답답하다\" 왜?",
+      "summary": "조희대 대법원장 탄핵 소추에 반발하는 움직임이 대학가를 넘어 중고등학생들로 확산할 조짐을 보이자 안민석 경기도교육감이 교육부 장관 공백 장기화에 우려를 표했다. 안 교육감은 26일 네이버 블로그에 '장관 없는 교육부 - AI 시대, 차기 장관이 답해야 할 다섯...",
+      "url": "http://v.daum.net/v/20261226181708990",
+      "press": "한국경제TV",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:17:23.258Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "d61db7e61c7bf209",
+      "title": "중고생도 교복 입고 거리로…안민석 \"엄중한 시기, 답답하다\" 왜?새 창 열림",
+      "summary": "조희대 대법원장 탄핵 소추에 반발하는 움직임이 대학가를 넘어 중고등학생들로 확산할 조짐을 보이자 안민석 경기도교육감이 교육부 장관 공백 장기화에 우려를 표했다. 안 교육감은 26일 네이버 블로그에 '장관 없는 교육부 - AI 시대, 차기 장관이 답해야 할 다섯 가지'라는 제목의 글을 올려 차기 교육부 장관... 새 창 열림",
+      "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260037&t=NN",
+      "press": "한국경제TV",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:15:23.422Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "b37162fbb0367a01",
+      "title": "중원대학교 학사시스템 해킹…주민등록번호·계좌번호·보호자 정보 유...새 창 열림",
+      "summary": "교육부와 개인정보보호위원회에도 사고 사실을 신고했다. 다만 정확한 공격 발생 시점과 침투 경로, 실제 개인정보 유출 여부 및 피해 인원, 비밀번호의 암호화 여부 등은 공개되지 않았다. 대학 측은 구성원들에게 대학 통합정보시스템과 포털의 비밀번호를 변경하고, 동일한 비밀번호를 사용하는 외부... 새 창 열림",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210502",
+      "press": "데일리시큐",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:04:23.422Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "e2a172bd39e9aa6d",
+      "title": "중원대학교 학사시스템 해킹…주민등록번호·계좌번호·보호자 정보 유출 추정",
+      "summary": "공격자 IP와 관련 시스템의 통신을 차단하는 등 긴급 보안조치를 시행했으며, 관련 로그를 확보해 사고 원인을 조사하고 있다. 교육부와 개인정보보호위원회에도 사고 사실을 신고했다. 다만 정확한 공격 발생 시점과 침투 경로, 실제 개인정보 유출 여부 및 피해...",
+      "url": "https://cp.news.search.daum.net/p/186069486",
+      "press": "데일리시큐",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:03:23.258Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "1dc9d7ed29cc9764",
+      "title": "경기도의회 김한슬 의원, 2026 한국청년의정 대상 ‘의정최우수상’ 수상",
+      "summary": "개발기금 채권 관리 등에 관한 조례 개정을 추진하며 지방재정의 건전성과 책임성을 강화하는 데 힘써 왔다. 교육 분야에서도 고교학점제로 인한 지역별·학교별 교육격차 문제를 지속적으로 제기하고, 교육자원 공유체계 구축과 권역별 거점학교 운영 등 구체적인...",
+      "url": "https://cp.news.search.daum.net/p/186069484",
+      "press": "경기북부포커스",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:02:23.903Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "c7ecd14ed0600746",
+      "title": "교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹에 악성...새 창 열림",
+      "summary": "연세대학교와 경희대학교 등 국내 대학을 겨냥한 사이버 공격이 잇따르면서 교육부가 전국 대학에 긴급 보안권고를 내렸다. 교육부는 지난 12월 25일 오후 9시경 내부 정보공유시스템을 통해 전국 대학과 한국대학교육협의회에 사이버 공격에 악용된 해외 인터넷주소(IP)의 대학 대표 홈페이지 및 주요... 새 창 열림",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210501",
+      "press": "데일리시큐",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:02:23.422Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "ec00dea62a0dbfa4",
+      "title": "교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹에 악성 해외 IP 차단 요청",
+      "summary": "연세대학교와 경희대학교 등 국내 대학을 겨냥한 사이버 공격이 잇따르면서 교육부가 전국 대학에 긴급 보안권고를 내렸다. 교육부는 지난 12월 25일 오후 9시경 내부 정보공유시스템을 통해 전국 대학과 한국대학교육협의회에 사이버 공격에 악용된 해외 인터넷주소...",
+      "url": "https://cp.news.search.daum.net/p/186069457",
+      "press": "데일리시큐",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:00:33.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "82717be5578a998f",
+      "title": "군위, 광역철도 예타 통과·예산 5000억 시대…신공항 보상은 과제",
+      "summary": "국비 확보와 제도 개선에도 공동 대응하기로 했다. ◇ 교육혁신에 147억5000만원…소멸대응기금 100억원 확보 교육 분야에서는 교육부 교육혁신선도지역에 선정됐다. 인구감소지역 소규모학교 혁신을 위한 사업으로, 5년간 국비 100억원을 포함해 총 147억5000만원을...",
+      "url": "http://v.daum.net/v/20261226175932846",
+      "press": "이데일리",
+      "mediaType": "중앙지",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T09:00:23.258Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "fe4c56c79f7ba4a9",
+      "title": "군위, 광역철도 예타 통과·예산 5000억 시대…신공항 보상은 과제새 창 열림",
+      "summary": "◇ 교육혁신에 147억5000만원…소멸대응기금 100억원 확보 교육 분야에서는 교육부 교육혁신선도지역에 선정됐다. 인구감소지역 소규모학교 혁신을 위한 사업으로, 5년간 국비 100억원을 포함해 총 147억5000만원을 투입한다. 군은 거점학교를 중심으로 유아부터 고교까지 이어지는 교육체계를 구축할... 새 창 열림",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01456326645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "press": "이데일리",
+      "mediaType": "중앙지",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:58:23.422Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "59fbb3b9889191db",
+      "title": "대학들 잇단 해킹 피해에… 교육부, 전국 대학에 ‘긴급 보안 권고’새 창 열림",
+      "summary": "최근 국내 주요 대학을 겨냥한 해킹 공격이 잇따르자 교육부가 전국 대학에 ‘긴급 보안 강화 조치’를 권고했다. 연말연시 연휴 기간 대학들의 대응력이 떨어진 틈을 타 사이버 공격이 추가로 발생할 수 있다는 우려 때문이다. 26일 교육부에 따르면, 교육부는 전날 오후 전국 380여 대학과... 새 창 열림",
+      "url": "https://www.chosun.com/national/education/2026/12/26/GH6655ZP6JF7JMVOA4K6U6V6SQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "press": "조선일보",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:53:23.422Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "22154b09c0c4ccb6",
+      "title": "대학들 잇단 해킹 피해에… 교육부, 전국 대학에 ‘긴급 보안 권고’",
+      "summary": "연도별 전 세계 랜섬웨어 공격 증가. /게티이미지뱅크, 그래픽=김의균 최근 국내 주요 대학을 겨냥한 해킹 공격이 잇따르자 교육부가 전국 대학에 ‘긴급 보안 강화 조치’를 권고했다. 연말연시 연휴 기간 대학들의 대응력이 떨어진 틈을 타 사이버 공격이 추가로...",
+      "url": "http://v.daum.net/v/20261226175333801",
+      "press": "조선일보",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:52:00.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "ce0e42dbaf8ee703",
+      "title": "안민석 \"학생들 거리로 나선 엄중한 시기, 교육 수장 없어 답답\"",
+      "summary": "안민석 경기도교육감 [경기도교육청 제공. 재판매 및 DB 금지] (수원=연합뉴스) 이영주 기자 = 안민석 경기도교육감은 최교진 전 교육부 장관 자진 사퇴 이후 한 달 넘게 수장 공백이 이어지고 있다며 차기 장관 후보를 신속히 지명해야 한다고 촉구했다. 안 교육감...",
+      "url": "http://v.daum.net/v/20261226174924770",
+      "press": "연합뉴스",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:50:23.258Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "56e7b10972351add",
+      "title": "안민석 \"학생들 거리로 나선 엄중한 시기, 교육 수장 없어 답답\"새 창 열림",
+      "summary": "\"작금 상황, 교육부 뭐라 말할지…장관 후보 지명 신속히 이뤄져야\" 안민석 경기도교육감은 최교진 전 교육부 장관 자진 사퇴 이후 한 달 넘게 수장 공백이 이어지고 있다며 차기 장관 후보를 신속히 지명해야 한다고 촉구했다. 안 교육감은 26일 네이버 블로그에 올린 '장관 없는 교육부 - AI 시대, 차기 장관이... 새 창 열림",
+      "url": "https://www.yna.co.kr/view/AKR20261226044400061?input=1195m",
+      "press": "연합뉴스",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:47:23.422Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "574a5267260abf9a",
+      "title": "교육부, 전국 대학에 ‘해외 IP 제한’ 보안 권고",
+      "summary": "교육부 [연합뉴스 제공] 최근 대학을 겨냥한 해킹 공격이 잇따르자 교육부가 전국 대학에 보안 강화를 권고했습니다. 교육부는 어제(25일) 오후 전국 380여 개 대학에 ‘해외 인터넷 주소(IP)를 통한 시스템 접속을 제한하라’는 내용의 보안 권고문을 발송했다고...",
+      "url": "http://v.daum.net/v/20261226174452716",
+      "press": "연합뉴스TV",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:45:23.258Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "2308ca0ee8fcb637",
+      "title": "교육부, 전국 대학에 ‘해외 IP 제한’ 보안 권고새 창 열림",
+      "summary": "최근 대학을 겨냥한 해킹 공격이 잇따르자 교육부가 전국 대학에 보안 강화를 권고했습니다. 교육부는 어제(25일) 오후 전국 380여 개 대학에 ‘해외 인터넷 주소(IP)를 통한 시스템 접속을 제한하라’는 내용의 보안 권고문을 발송했다고 밝혔습니다. 지난 10월 연세대에 이어 이달 경희대와 극동대... 새 창 열림",
+      "url": "http://www.yonhapnewstv.co.kr/news/AKR20261226174257LP1",
+      "press": "연합뉴스TV",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:43:23.422Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "13033edb6d702b1e",
+      "title": "“해외IP 접속 제한을”…교육부, 전국 380개 대학에 보안 강화 권고",
+      "summary": "교육부가 최근 대학을 겨냥한 사이버 공격이 잇따르자 전국 대학에 정보보안 강화를 주문했다. 연말 연휴 기간 보안 대응 체계가 취약해질 수 있다는 판단에서다. 26일 교육부에 따르면 교육부는 전날 오후 전국 약 380개 대학에 해외 인터넷주소(IP)를 통한 시스템...",
+      "url": "http://v.daum.net/v/20261226174201683",
+      "press": "서울경제",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:42:23.258Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "4f70c47c28ac4c0f",
+      "title": "필리버스터 확대 대치…대통령 철회 요청에 국민의힘 반박",
+      "summary": "무제한토론을 진행하려 했지만, 이후 이를 제외한 일몰법안 8건으로 대상을 넓혔다. 이번에 다뤄진 개정안은 예금자보호법과 지방교육재정교부금법을 비롯해 지방세기본법, 지방세법, 지방세특례제한법, 지방자치단체 기금관리기본법, 세종특별자치시 설치 등에 관한...",
+      "url": "https://cp.news.search.daum.net/p/186069314",
+      "press": "재경일보",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:36:24.576Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "db25d8355fb0c3ff",
+      "title": "대학가 잇단 해킹…교육부, 전국 380여개 대학에 긴급 보안 권고",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xcklrSWNzMDBfelY0QjRTN2loOHBRdHJMOWlFeE52d2llUDJENko5b19KSmpZMlFIN0NzOGhLeU9lV01vWTBDSFNrRkpOeW5WcWd6YkNmcmhHQQ?oc=5",
+      "press": "경향신문",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:29:00.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "51d27ff6ba187ca9",
+      "title": "교육부, 전국 대학에 '해외 IP 제한' 긴급 보안권고",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02a3I0aW95V3RlS1drWFZGMEdYeU5xZVd2bEZKZzh2MDh4NU9WejRFdHpXWjdvT2JxQU9iMTF6aHVKN3EwVVBPQ1ZGU2M1ZmhJZWp2aWluX1A5VF9PaUtvTml2OURIN3JyRUE?oc=5",
+      "press": "천지일보",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:16:44.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "132e99fc73f8ce32",
+      "title": "교육부, 전국 대학에 ‘해외 IP 제한’ 보안 권고",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00SkNtYW1HUER6cWVjUjl5d2JDNkhHRVY2dnVDb3RLUE4weXkwRUxpUHk4YnM0Z2pySUR6MFNNbktBbjg0aTVSR1Y3N1Vqa3VSVFowMGJSelB5ZFU?oc=5",
+      "press": "KBS 뉴스",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:16:00.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "d44d2b5cfb9fabbf",
+      "title": "연세대·경희대 잇단 해킹에…교육부, 전국 대학 보안강화 긴급 권고",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KMmg4TXh2dU16T0JXRDVwd01feWZxMUNoamJaRGZmY191Um5UUklBQUc5SzY5TjYwMnlLXzQycVN5aG5Ba1NkN3h4V3NtT2wxcjBuQWplS0tMcVRsTWQ2Z0d6WFE?oc=5",
+      "press": "아시아경제",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T08:06:14.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "0f5bfd97e623453d",
+      "title": "대학 노린 랜섬웨어 공격 확산…교육부, 전국 대학에 해외 IP 접속 제한 권고",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnFNN291TXZUc3N3azZXWURyV0JDaHVVSWFxMFl3ZU9wMmFJQmZBYV94R0pBdmdkalNBYjZHWFFrN1NuMEJJWXUyOHU5c044ZVR0S191c2Z5NC10aGZpeTlsVVZOMmFLbnRXMEVPVFlJdkJ0Z3FXNjkyTmtvWW1BUQ?oc=5",
+      "press": "이데일리",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T07:58:46.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "16289ab2a20cd37f",
+      "title": "해외 IP 통한 해킹 공격 증가…교육부, 전국 대학에 보안 강화 권고",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrcklld2dlMHh2ZmpKUkdPTHpoLWlfYjdENVZtSXMySVRxZWR0RzJhUVNTaTB2SzV4dGJ4TlllWEVpTXk2UGQzdjJhV1pfVGFBeEk5bnZXSlZpQQ?oc=5",
+      "press": "아주경제",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T07:54:22.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "dc55a9a1739b23a5",
+      "title": "교육부, 전국 대학 380여 곳에 해외 IP 접속 제한 권고",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwdTJ0d05RXzU5OGZfbnA4MGRTM1ZDOGRiV29NVFpYNDVlcklzaWE5N25raWNYdWtobE1HbV9ya09fRFZqRXo5aC12MS1LN0Q0T3p0ek9icnpRV09FU1JWdzMweGxSWUtDVm82eHdpVdIBc0FVX3lxTE16U1BZVzc5TTVnOGhzMFpWTEMyRDNDMm9TaVVVcHA3WmxfNkloWGdwTjJDSmlkbzZCaFhVaHZRUXAwWWU3TjFTNEpwMEh0OWlqUlBHUjlSV2xocDRwaUFIZmhNM1ZSRFFpMEJiZW5FblU3bnc?oc=5",
+      "press": "대전일보",
+      "mediaType": "충남 지역신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T07:50:00.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "22c17eac5c8c6371",
+      "title": "교육부 380개 대학에 보안권고…해외 IP 접속 차단",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pTGVQaDRhM3RweHNlcWFjT0s2czBGc21VZlhuLUJvaXFaN2YwYS1GNV9yR3FDVDUwMld0V1JnVlQxT3JQb3Y1VkdJQQ?oc=5",
+      "press": "재경일보",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T07:47:55.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "fbabdca57e94b1c6",
+      "title": "교육부, 전국 대학에 해외 IP 접속 제한 권고…랜섬웨어 공격 잇따라 부제",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FY2E1S2htWTNUZlNpQk1ZSzNOamhVQ3Rja25JdkdNQlQ4SVhXcTZsSTlnanp5U1Z0T2l6ZGE5QS13a2d1S2t2dkxoeFkyZHJqTm9uNVFB?oc=5",
+      "press": "헤럴드경제",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T07:45:53.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "5cf874735c3459cf",
+      "title": "교육부, 전국 대학에 ‘해외 IP 접속 제한’ 권고...랜섬웨어 공격 주의",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1keDg3T2pzRkR2bVIwWjRDM0g5Z2l1S0VJeUI2Mk9JT2V4NGh3cnlFRXl4ZzE1TF9feE1TWXR0Tjd4Zy1jRjRwYjJ1cTZuY0RNOVdDa0l6b0Q4NThMRDFLT1JB?oc=5",
+      "press": "CWN",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T07:45:01.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "c67da84ead00b57d",
+      "title": "교육부, 전국 대학에 '해외 IP 제한' 긴급 보안권고",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JWEthTkhhdTBVNEhnRUJFMzJUUWxNZmlxMDZpUVJlc1YtU09oeElOTExfNmREMEpocFFRU2hzelk2OUl4QXVNR0FaUE9fTk5PQWtNTGhEa0wzSEXSAWBBVV95cUxQVm5zZmRMUE9HR3A4RWtHajVja2hiWUZ3dG5nOHE1WThqUDVJUFVNRWxGdHdibzVMelJERF9WeWVYYjRlY1lTeHdPS2JuVUtQZ3FORHE0Y182RTNjY3locVI?oc=5",
+      "press": "연합뉴스",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T07:27:45.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "d3b3808c067362f2",
+      "title": "연세대·경희대 해킹…교육부, 전국 대학 '해외 IP 차단' 긴급 권고",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VaXk3am9UeHlReEdiS01TV3RqQTFaQXZaUWgwUjhWREl4S3BwWVhnWjhWeTlIRENWbXhUa3NNMndTZW1OYU5EZmt0cFdRUDV3OGdzQjdEcUZfNFNp?oc=5",
+      "press": "뉴스핌",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T06:58:00.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "cd03a10a34dc3e8c",
+      "title": "안민석 교육감, 장관 없는 교육부에 쓴소리...차기 교육부 장관에 5가지 조언",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BbHJ0SG5qTmRNRUdlR0hWRGtIU0VtRzRUX2w0UWU1ZmVSeWI1WEZtM3czaHVxLXNKTDVTUDQ4TW9mc1NTY09KX3FkOFdoTUZOUUJKQWtLaGhWdw?oc=5",
+      "press": "아주경제",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T06:28:25.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "d39caff4f973385e",
+      "title": "연세대·경희대 해킹으로 인한 피해…교육부, 전국 대학에 '보안 강화 긴급 권고'",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xVy0zdmRLQnU1em16aTZVWDJmV1FLSnVzLVBORVRXSmk5bU5DdWZycHVRUFFZekNKcmtZY0hyR2ZqWHpMRDhiV1E1dHgxYjNBUWRPMHhLYzdIT2NhN2ZFQlRwTlY1ZTFvWnJNSDhqZ9IBc0FVX3lxTE5Mc3dQQUVEX1FZVlZXRGFmcnZzZDN4YWo1VnBrdXU2UWRvaHZKV2ROYk5iUjJDNFlocnQ0aXlDR2Fvb3F1MWx1M1QzdU90akU1SXJ4OGdaOC1XaDE3T1BmSzVoZWxVZDJ3Tl9WcEE3SDBGc0k?oc=5",
+      "press": "뉴스웍스",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T05:36:38.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "963aa7c67a38733a",
+      "title": "양순봉 특별시의원, 법정의무경비 미편성 지적...민생예산 우선 확보 촉구",
+      "summary": "의무경비는 법령에 따라 지방자치단체가 의무적으로 부담하거나 지출해야 하는 경비로, 지방채 원리금 상환액, 일반조정교부금, 교육재정교부금 등이 대표적이다.양 의원은 “반드시 지급해야 할 법정의무경비조차 충분히 확보하지 못한 상황에서 실천계획이 확정...",
+      "url": "https://cp.news.search.daum.net/p/186067769",
+      "press": "더코리아",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T05:31:24.576Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "20b90c964ded82ab",
+      "title": "연세대·경희대 잇단 해킹에… 교육부 \"해외 IP 막아라\" 긴급 권고",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PZmVNZ3JQVHNjNFR2ZVV1S3VldGxOMDFsQmJSbC12cm00Wm9EVldqY0M3RTZEZFRrV2RTMVY3T1llWUJhMTJhOUlXeV9fb3FoNTVaaDB6aW1KZVB2Wkh4QW1QRWFSX1FhejlxNDlR0gFzQVVfeXFMTWRRbUtiNV9DbnUxUC1TeEtmd3RjVnhKMXdtRXpIUkdYODBtbERUdUloNmVEdEF6MEVJZ3QwcVpGblNPSkRZUFR6WFhEZ1g5OFU3N3NDOFY3YlQ5bGpVTUE0bmljTDlrNzB6c0lXMkVyUUxkMA?oc=5",
+      "press": "한국일보",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T05:07:00.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "57cfbb4dfa186272",
+      "title": "교육부, 2030년까지 국공립 4459개교에 태양광 설치…학교 전력 20% 자급 목표",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxdVdhQXRJOHNVTjRWb1gxcjREZ3AtR3owNl8wSUJ1V1MzeGdBVjgzMG5nclg5WUpNWlFrcG0yWG9XRENFZ0RrRVpUSGlnR2g4T05aalc3cEt6VGpYa0NDSQ?oc=5",
+      "press": "전북미래교육신문",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T05:00:18.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "0c987dd7a0398e90",
+      "title": "李대통령, 국힘에 “부부싸움 해도 아이 때리지 말아야…필버 철회 간절...새 창 열림",
+      "summary": "이에 민주당 단독으로 법안을 처리하려 해도 필리버스터 종결까지 24시간이 필요하기 때문에 국민의힘이 입장을 바꾸지 않으면 예금자보호법, 지방교육재정교부금법, 청년고용촉진 특별법 등 8개 일몰 법안의 연내 처리가 사실상 불가능한 상황이다. 민주당은 오는 29일 본회의에서 해당 법안을 일괄 처리하자는... 새 창 열림",
+      "url": "https://www.dt.co.kr/article/12102420?ref=naver",
+      "press": "디지털타임스",
+      "mediaType": "중앙지",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T04:31:24.734Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "12546792539e522c",
+      "title": "경기도의회 조병진 의원, 공교육 진학지원 강화…“현장 안착과 상담의 질이 중요”",
+      "summary": "높이기 위해 마련됐다.특히 조병진 의원은 현재 고등학생 중심으로 이루어지는 진학상담을 중학생까지 확대할 것을 요청했다.고교학점제와 대입제도 변화에 대응하려면 중학교 단계부터 학생들이 자신의 진로와 적성을 탐색하고 이를 바탕으로 고교 진학과 이후의...",
+      "url": "https://cp.news.search.daum.net/p/186067453",
+      "press": "광교신문",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T04:31:23.903Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "e4f7b9499c99eae5",
+      "title": "성탄연휴 대학 사이버 공격에…교육부 \"해외 IP 접속 제한 권고\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01dFNXR3dTU3NPRUdDaTZneXVlOVIzbkhLLTNmWlRWdGRhalB5d3I5OG0xOTNUN3Q4bVJqUjJiT1QtQ1ZocHJTVk5QNUJXNWVUT21mdUtmX18wRzluRXZVVNIBeEFVX3lxTE9UREFMcHBzT1BPUnB6ZGFuaVh0YTFaeDd3NzZwV3RibTNkdW5XUTFtNHhBLXB0dUhWNFBRbDBaT3lVVkREcEVYWlE4Z1poTVpwbnlPaVN6NEY2b1RiUkY2SGxpVDJwcVJDQl9ISjQ4TGJ2VVJURnhvQg?oc=5",
+      "press": "뉴시스",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T04:19:03.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "1f1b1a71697ad926",
+      "title": "[단독]연세대·경희대 잇단 해킹…교육부, 전국 대학에 보안 강화 긴급 권고",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfR00wd0lNc203SXZONjdVV0pGaGlxYXE4V1JlWW1CYnVaM1BKWEJsNlhTTm1RR0EyZmpXMVQzdU1ROHZYV2hQR09YZkpfMl9jMVpacFg5dFVGbFY4eWxKU1ZDM3c?oc=5",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T03:28:46.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "625351ebd3414141",
+      "title": "72시간공부캠프, ‘정더정’ 교육 철학 바탕으로 2027 윈터스쿨 신입생...새 창 열림",
+      "summary": "이번 윈터스쿨은 고교학점제와 내신 5등급제 등 변화하는 교육 환경에 맞춰 학생별 학습 방향을 설정하는 데 중점을 둔다. 특히 선택과목 수강이 본격화되는 예비 고2 학생의 경우 기존 공통과목의 학습 내용을 점검하고, 진로에 따라 선택한 과목의 주요 개념을 미리 학습하도록 지도한다. 학습 관리는 수능... 새 창 열림",
+      "url": "https://www.gosiweek.com/article/1065598378278282",
+      "press": "피앤피뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T02:31:24.051Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "60886fc48c184d92",
+      "title": "72시간공부캠프, ‘정더정’ 교육 철학 바탕으로 2027 윈터스쿨 신입생 모집",
+      "summary": "26일까지 각각 23일 과정으로 운영되며, 인천 강화와 경기 안성 캠퍼스에서 기숙형 프로그램으로 진행된다.이번 윈터스쿨은 고교학점제와 내신 5등급제 등 변화하는 교육 환경에 맞춰 학생별 학습 방향을 설정하는 데 중점을 둔다. 특히 선택과목 수강이 본격화되는...",
+      "url": "https://cp.news.search.daum.net/p/186066410",
+      "press": "피앤피뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-26T02:31:23.903Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "9b907e0a0293eb84",
+      "title": "농협은행 충남본부·충남건축사회, 충남교육청에 4000만원 기탁",
+      "summary": "농협은행 충남본부와 충청남도건축사회가 지역 인재 육성과 학생들의 건강한 성장을 위해 따뜻한 나눔에 동참했다. 충남교육청은 24일 교육청 미래동행실에서 장학금과 교육사업 지원금 등 총 4000만원의 기탁금 전달식을 개최했다. 이날 전달식에는 이병도 교육감과...",
+      "url": "https://cp.news.search.daum.net/p/186065770",
+      "press": "천안신문",
+      "mediaType": "충남 지역신문",
+      "category": "학생·입시",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-26T01:31:21.224Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "6db1233ffbed20c7",
+      "title": "농협은행 충남본부·충남건축사회, 충남교육청에 4000만원 기탁 > 뉴스",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HM0xxQTd0b3JJSkdqUm9nWlk3Q0c0ZzB2dGZlLWhOTnhkTlNjbnhtZEtBcy1jdGRrbmtFemFpNXkxSUU?oc=5",
+      "press": "천안신문",
+      "mediaType": "충남 지역신문",
+      "category": "학생·입시",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-26T00:34:28.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.357Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "d56703a0455dd85c",
+      "title": "거제 ‘함께 할 거제’ 팀, 신산업 진로교육으로 교육부 장관상",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HakxTbkdpVUx6MHZDWXBXX1dzTXIyS2VFY3NOQ1NsM0ExdEhCM0JVdktTSW5MUmdCUVlOOXprZVY1aTBiU3JQVnpLWi1TWlIxemVvdTlFeUNHOVhMWWUzZnNneGFLeGVwMXhN?oc=5",
+      "press": "새거제신문",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-25T23:22:35.000Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.358Z",
+      "starred": false,
+      "read": false
+    },
     {
       "id": "7c69fd4f0de20460",
       "title": "여야 성탄절에도 냉전… 일몰 법안 처리 불투명새 창 열림",
@@ -39,6 +1001,26 @@
         "Daum"
       ],
       "collectedAt": "2026-12-25T22:57:39.930Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "c34654bcef51c195",
+      "title": "경기도의회 조병진 의원, 25개 교육지원청 진학정보센터 운영 준비 점검",
+      "summary": "논의했다. 앞서 17일 도의회 본회의에서 공교육 진학지원 강화를 위한 5분 자유발언을 한 데 따른 후속 활동이다. 조 의원은 고교학점제와 대입제도의 변화에 대비해 현재 고교생 중심의 진학상담 대상을 중학생까지 확대할 것을 요청했다. 도교육청 중등교육과는...",
+      "url": "https://cp.news.search.daum.net/p/186066572",
+      "press": "오늘뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-25T22:31:23.903Z",
+      "publishedDateKST": "2026-12-26",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.359Z",
       "starred": false,
       "read": false
     },
@@ -699,6 +1681,27 @@
         "Naver"
       ],
       "collectedAt": "2026-12-25T09:43:33.677Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "03ca10428a4e3bc6",
+      "title": "충남교육청, ‘2026학년도 충남 직업교육 토론회’ 성료… 교원 등 400여 명 참석",
+      "summary": "12월 18일(금) 충남교육청과학교육원 대강당에서 교육전문직원과 도내 직업계고 교원 등 400여 명이 참석한 가운데 ‘2026학년도 충남 직업교육 토론회’를 개최했다. 이번 토론회는 ‘[충]분히 [남]다른 직업교육, 기술인재로 미래를 열다’를 주제로, 올해 충남...",
+      "url": "https://cp.news.search.daum.net/p/186066246",
+      "press": "교육연합신문",
+      "mediaType": "인터넷 신문",
+      "category": "행사·협약",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-25T09:37:00.000Z",
+      "publishedDateKST": "2026-12-25",
+      "collectors": [
+        "Google",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-26T09:31:25.357Z",
       "starred": false,
       "read": false
     },
