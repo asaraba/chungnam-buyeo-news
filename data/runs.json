@@ -1,6 +1,83 @@
 {
   "runs": [
     {
+      "runId": "run-1798585091725",
+      "trigger": "cli",
+      "startedAt": "2026-12-29T22:58:11.725Z",
+      "finishedAt": "2026-12-29T22:58:20.840Z",
+      "durationMs": 9115,
+      "fetchedRawCount": 444,
+      "matchedCount": 391,
+      "totalCount": 2964,
+      "addedCount": 36,
+      "updatedCount": 3,
+      "todayAddedCount": 18,
+      "sourceStats": {
+        "Google": {
+          "raw": 354,
+          "ok": 4,
+          "fail": 0
+        },
+        "Naver": {
+          "raw": 0,
+          "ok": 0,
+          "fail": 9
+        },
+        "Daum": {
+          "raw": 90,
+          "ok": 9,
+          "fail": 0
+        }
+      },
+      "errors": [
+        {
+          "collector": "Naver",
+          "query": "부여고등학교",
+          "message": "HTTP 403 Forbidden"
+        },
+        {
+          "collector": "Naver",
+          "query": "부여고",
+          "message": "HTTP 403 Forbidden"
+        },
+        {
+          "collector": "Naver",
+          "query": "부여교육지원청",
+          "message": "HTTP 403 Forbidden"
+        },
+        {
+          "collector": "Naver",
+          "query": "부여교육청",
+          "message": "HTTP 403 Forbidden"
+        },
+        {
+          "collector": "Naver",
+          "query": "충남교육청",
+          "message": "HTTP 403 Forbidden"
+        },
+        {
+          "collector": "Naver",
+          "query": "충남도교육청",
+          "message": "HTTP 403 Forbidden"
+        },
+        {
+          "collector": "Naver",
+          "query": "교육부",
+          "message": "HTTP 403 Forbidden"
+        },
+        {
+          "collector": "Naver",
+          "query": "고교학점제",
+          "message": "HTTP 403 Forbidden"
+        },
+        {
+          "collector": "Naver",
+          "query": "지방교육재정",
+          "message": "HTTP 403 Forbidden"
+        }
+      ]
+    },
+    {
       "runId": "run-1798537628803",
       "trigger": "cli",
       "startedAt": "2026-12-29T09:47:08.803Z",
