@@ -1,7 +1,1192 @@
 {
-  "updatedAt": "2026-12-30T09:45:25.375Z",
-  "count": 3118,
+  "updatedAt": "2026-12-30T23:00:40.725Z",
+  "count": 3185,
   "articles": [
+    {
+      "id": "03f1e31cf47a8d68",
+      "title": "장애인 수사 소통법 발의하고 ‘초품아’ 체육 활동 금지 공론화새 창 열림",
+      "summary": "천 의원이 교육부와 전국 17개 시도교육청에서 제출받은 자료에 따르면 지난해 전국 초등학교 6189곳 중 312곳(5.04%)이 정규 수업시간 외 축구·야구 등 스포츠 활동을 금지했다. 이 같은 질의를 계기로 학교 현장의 과도한 민원과 교권 침해 문제가 공론화됐다. 천 의원은 같은 달 29일 청와대 오찬에서 이재명... 새 창 열림",
+      "url": "https://www.segye.com/newsView/20261230518591?OutUrl=naver",
+      "press": "세계일보",
+      "mediaType": "중앙지",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T23:00:38.830Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "bf30013978575407",
+      "title": "\"전 중도라니까요\" 10대들이 정치에 입 다문 이유... '좌파·우파' 낙인...새 창 열림",
+      "summary": "충남 천안에 사는 유재희(16)양은 학교 국어 시간에 '투표를 왜 해야 할까'라는 주제의 논설문을 읽으며 정치 참여가 필요하다는 걸 알았다. \"뉴스는... B씨는 \"교육청이나 교육부가 날 지켜줄 거라는 신뢰가 없다\"면서 \"징계도, 처벌도, 민원도 모두 각자의 책임\"이라고 했다. 이는 자기검열로 이어졌다. A 교사는... 새 창 열림",
+      "url": "https://www.hankookilbo.com/news/article/A2026122922400003845?did=NA",
+      "press": "한국일보",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T23:00:36.793Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "b0b618d4fd93a83e",
+      "title": "[신년사] 이병도 “모두의 성장 꽃피우는 충남교육 열겠다”",
+      "summary": "지키며 ‘삶의 주체로 함께 성장하는 세계시민’을 기르겠다”고 강조했다. 그는 이어 “2022 개정 교육과정 전 학년 적용과 고교학점제 안착에 맞춰 교육과정·수업·평가 혁신과 책임교육학년 확대, ‘충남온학력’ 맞춤지원, 독서·예술·체육 교육 활동으로 배움...",
+      "url": "https://cp.news.search.daum.net/p/186245919",
+      "press": "로컬투데이",
+      "mediaType": "충남 지역신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:59:39.293Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "05463890e7c54a2e",
+      "title": "안양시의회 조지영 의원 “학교 밖 청소년 지원, 환경 개선과 조기 연결부터 바꿔야”",
+      "summary": "변경 등 다양한 요인이 실제 사례에 어떻게 작용하는지 세밀하게 살펴야 한다는 지적이다. 조 의원은 내신과 입시 부담이나 고교학점제평가제도 변화가 영향을 주는 사례가 있을 수 있지만, 모든 학업중단을 성적이나 제도 하나로 설명할 수는 없다며 청소년과...",
+      "url": "https://cp.news.search.daum.net/p/186245862",
+      "press": "(주)안양광역신문사",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:54:39.293Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "48e4339499a5b9c1",
+      "title": "일몰법 5건 연내 처리 위기…국힘 필리버스터 이틀째, 범여권도 종결 외면",
+      "summary": "처리하지 못한 일몰 법안은 지방세기본법·지방세법·지방자치단체기금관리기본법과 세종특별자치시 설치 등에 관한 특별법, 지방교육재정교부금법 5건이다. 이 가운데 지방세기본법·지방세법·지방자치단체기금관리기본법은 담배소비세분 지방교육세를 소방 재원과...",
+      "url": "https://cp.news.search.daum.net/p/186245772",
+      "press": "톱뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:51:39.931Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.723Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "6dd4f87e0154f66b",
+      "title": "방산고, 고3 전환기 교육과정 '스물 ON 방산' 운영…졸업 후의 삶을 준비한다",
+      "summary": "배움으로 학교 밖 세상에 자신 있게 첫발을 내디딜 수 있도록 지원하겠다\"고 말했다. 방산고는 '2026 중등 학교급 전환기 교육과정 선도학교'로서 활동집과 홈페이지 운영 사례를 2027 고교학점제 기반 3학년 전환기 교육과정에 활용할 수 있도록 공유해 나갈 예정...",
+      "url": "https://cp.news.search.daum.net/p/186245773",
+      "press": "톱뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:51:39.293Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.723Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "0a2b6ae117150990",
+      "title": "[이슈 톡톡] 결혼은 현실?‥배우자 고를 때 '돈' 본다",
+      "summary": "원, 여성 6천만 원이지만, 현실은 만만치 않은데요. 지난해 대졸 취업자 중 절반은 월급이 275만 원 이하인 것으로 나타났습니다. 교육부 등이 발표한 '2025년도 고등교육기관 졸업자 취업 통계 조사 결과'에 따르면 지난해 일반대학 졸업자의 월평균 소득은 317만...",
+      "url": "http://v.daum.net/v/20261231073121025",
+      "press": "MBC",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:31:38.692Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "425baf152322ec38",
+      "title": "한병도 농성 “12월31일 자정까지 나가지 않겠다”",
+      "summary": "관련 법안은 모두 5개로, 지방세기본법과 지방세법, 지방자치단체 기금관리기본법, 세종특별자치시 설치 등에 관한 특별법, 지방교육재정교부금법 개정안이 포함된다. 민주당은 이 법안들이 처리되지 않으면 2027년 1월 1일부터 제도 공백이 생길 수 있다고 주장했다...",
+      "url": "https://cp.news.search.daum.net/p/186245480",
+      "press": "재경일보",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:29:39.931Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.723Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "b1ff112e19c2f413",
+      "title": "[이슈 톡톡] 결혼은 현실?‥배우자 고를 때 '돈' 본다새 창 열림",
+      "summary": "교육부 등이 발표한 '2025년도 고등교육기관 졸업자 취업 통계 조사 결과'에 따르면 지난해 일반대학 졸업자의 월평균 소득은 317만 5천 원으로 집계됐는데요. 하지만 절반은 월 275만 원 이하를 받는 것으로 나타났습니다. 전체 조사 대상자 중 월급이 2백만 원이 안 되는 졸업자도 10%에 달했습니다. 지난해... 새 창 열림",
+      "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004383_37012.html",
+      "press": "MBC",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:27:38.830Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "465bc23eecd03c01",
+      "title": "공주교육지원청, 폐교 앞둔 의당초, 호계초 마지막 모습 기록하다",
+      "summary": "담긴 공간이 사라지는 것을 의미한다. 이에 공주교육지원청은 폐교 전 학교의 모습을 체계적으로 기록하고 보존하기 위해 충청남도교육청기록원과 연계해 폐교 기록물 수집·기록화 사업을 추진 중이다. 이번 촬영은 기록연구사와 전문 촬영업체가 학교를 방문해...",
+      "url": "https://cp.news.search.daum.net/p/186245441",
+      "press": "충남신문",
+      "mediaType": "충남 지역신문",
+      "category": "기타",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-30T22:27:36.615Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "159e0be28fca6be2",
+      "title": "여야, 필리버스터 대치 속 해 넘기나… 일몰법안 연내 처리 불투명새 창 열림",
+      "summary": "재적의원 5분의 3 이상의 찬성이 필요한 필리버스터 종결에도 어려움을 겪고 있다. 국민의힘은 지방세기본법 개정안 외에도 지방세법과 지방교육재정교부금법 개정안 등 4개 안건에 대한 필리버스터를 예고한 상태로 여야 원내지도부 간 협의가 연내 법안 처리의 관건이 될 전망이다. 안재민 로이슈 기자새 창 열림",
+      "url": "https://www.lawissue.co.kr/view.php?ud=202612310715426710b3279dfb36_12",
+      "press": "로이슈",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:18:40.095Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.723Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "faeb6c05642a273f",
+      "title": "[기획] 이기형 김포시장, 민선 9기 출범 6개월 앞두고 공약 재점검…예...새 창 열림",
+      "summary": "다른 지방자치단체의 운영 사례와 이용료를 비교하고 시범 예식과 홍보 영상 제작을 통해 시설의 이용 가능성을 알리는 방안도 제시했다. 예식에 필요한... 따른 재정 부담과 관리 여건을 검토하도록 했다. 해양레저교육센터는 프로그램별 이용 수요를 분석해 시민 참여가 많은 교육과정을 중심으로 운영... 새 창 열림",
+      "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=823465",
+      "press": "오늘경제",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:16:40.095Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.723Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "59d6ccdd7dfcbc15",
+      "title": "여야, 필리버스터 대치 속 해 넘기나… 일몰법안 연내 처리 불투명",
+      "summary": "의원 5분의 3 이상의 찬성이 필요한 필리버스터 종결에도 어려움을 겪고 있다. 국민의힘은 지방세기본법 개정안 외에도 지방세법과 지방교육재정교부금법 개정안 등 4개 안건에 대한 필리버스터를 예고한 상태로 여야 원내지도부 간 협의가 연내 법안 처리의 관건이...",
+      "url": "https://cp.news.search.daum.net/p/186245201",
+      "press": "로이슈",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:16:39.931Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.723Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "47c41deadd14d2fa",
+      "title": "대학가 '曺대법원장 탄핵 규탄' 확산…100곳서 총회 소집[오늘아침]새 창 열림",
+      "summary": "조국혁신당과 진보당 등 범여권 정당들도 청해부대 파견 연장 동의안 처리에 반발하면서 필리버스터 종결이 쉽지 않은 상황이어서 지방세법과 지방교육재정교부금법, 지방자치단체 기금관리기본법, 세종시 특별법 등 남은 법안들의 연내 처리는 사실상 어려울 전망입니다. 공정위, 네이버파이낸셜·두나무... 새 창 열림",
+      "url": "https://www.nocutnews.co.kr/news/6629398?utm_source=naver&utm_medium=article&utm_campaign=20261231071036",
+      "press": "노컷뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:11:40.095Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.723Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "308132334f82507f",
+      "title": "AI 부정행위 막을 ‘인스펙터’ 1월 3일 양성 시작",
+      "summary": "부정행위에 대응할 범정부 긴급 대응팀을 구성했다. 시험장 내 스마트기기 반납과 시험 중 소지 여부 점검도 추진하기로 했다. 교육부는 올해 수능에서 스마트안경을 포함한 전자기기 반입을 금지하고, 착용이나 사용이 확인되면 해당 시험 무효 처리와 다음 연도...",
+      "url": "https://cp.news.search.daum.net/p/186245137",
+      "press": "재경일보",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:08:38.692Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "7bd1187cb4e55ee7",
+      "title": "“올해 정시, 중상위권 경쟁 치열… 내 성적 구조 파악하는 게 관건”",
+      "summary": "김진석 EBS 입시 강사로부터 2027학년도 정시 지원 전략과 함께, 고교학점제와 내신 5등급제가 전면 적용되는 2028학년도 대입 제도 대비 겨울방학 학습법을 들었다. AI 안경 등을 활용한 부정행위 논란으로 시험 전부터 어수선했던 가운데 2027학년도 대학수학...",
+      "url": "http://v.daum.net/v/20261231070249600",
+      "press": "여성동아",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:03:39.293Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.723Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "19be766fa774585a",
+      "title": "“올해 정시, 중상위권 경쟁 치열… 내 성적 구조 파악하는 게 관건”새 창 열림",
+      "summary": "EBS 입시 강사 김진석 선생님 김진석 EBS 입시 강사로부터 2027학년도 정시 지원 전략과 함께, 고교학점제와 내신 5등급제가 전면 적용되는 2028학년도 대입 제도 대비 겨울방학 학습법을 들었다. AI 안경 등을 활용한 부정행위 논란으로 시험 전부터 어수선했던 가운데 2027학년도 대학수학능력시험이 막을 내리고... 새 창 열림",
+      "url": "https://woman.donga.com/3/all/12/6517765/1",
+      "press": "여성동아",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:02:39.444Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "a7b6bb750ba78c10",
+      "title": "[2026 송년사] 윤병태 나주시장 \"시민과 함께 더 큰 나주의 미래 열겠다...새 창 열림",
+      "summary": "장애인 평생학습도시에 4년 연속 선정되는 등('23.~'26./교육부) 장애인의 자립과 사회참여를 위한 기반도 꾸준히 마련해 왔습니다. 옛 전남 최초로 분기별 45만 원의 예술인 활력소득을 지원하며 예술인의 안정적인 창작활동과 여건 개선에도 힘썼습니다. 또한, 2023년 옛 전남 최초로 도입한 나주愛배움바우처를... 새 창 열림",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3462200",
+      "press": "천지일보",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:02:38.830Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "5c4cbca500c7bfde",
+      "title": "李, 1월 신년회견 앞두고 3년차 메시지 고심…'성과'냐 '쇄신'이냐",
+      "summary": "거리를 두고 있으나 대통령이 직접 질문을 받는 자리에서는 같은 답변을 반복하기 어렵다는 관측이 나온다. 한 달 넘게 공석인 교육부 장관 인선과 청문보고서 없는 임명 등 인사 논란도 회견의 주요 쟁점으로 꼽힌다. 김 대변인은 교육부 장관 인선에 대해 \"가급적...",
+      "url": "http://v.daum.net/v/20261231070210568",
+      "press": "데일리안",
+      "mediaType": "인터넷 신문",
+      "category": "인사·조직",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:02:38.692Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "b99ca9cac5a36a71",
+      "title": "[송년기획-2026 되돌아본 달성군 下] ② 보육·교육·문화관광의 도약…...새 창 열림",
+      "summary": "지난 11월 21일 화원역사문화체험관에서는 지역 중·고등학생과 학부모 등 200여명이 참석한 가운데 고교학점제와 과목 선택, 자기주도학습법 등을 안내하는 맞춤형 진로·진학 설명회가 열렸다. 학교시설을 지역 주민과 함께 활용하는 사업도 진행돼 지난 4월 화원초등학교 내 유휴공간을 활용한 화원 천내... 새 창 열림",
+      "url": "https://www.ajunews.com/view/20261230163525777",
+      "press": "아주경제",
+      "mediaType": "중앙지",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:39.444Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "5178bc0b745ad23d",
+      "title": "수능 마친 고3 절반은 ‘결석’…맞춤형 수업으로 빈 교실 채운다새 창 열림",
+      "summary": "그래서 이 시간을 아무것도 안 하고 날리기엔 조금 아까웠던 것 같은데 유익한 시간을 가져서 좋았던 것 같아요.\"] 교육청은 학교 현장의 반응과 효과를 보고 고교학점제 선택 과목 신설에 참고할 계획입니다. KBS 뉴스 오대성입니다. 촬영기자:이정태/영상편집:이인영/그래픽:박미주새 창 열림",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752587&ref=A",
+      "press": "KBS",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:39.444Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "93bd1660bf31c0ea",
+      "title": "수능 마친 고3 절반은 ‘결석’…맞춤형 수업으로 빈 교실 채운다",
+      "summary": "안 하고 날리기엔 조금 아까웠던 것 같은데 유익한 시간을 가져서 좋았던 것 같아요.\"] 교육청은 학교 현장의 반응과 효과를 보고 고교학점제 선택 과목 신설에 참고할 계획입니다. KBS 뉴스 오대성입니다. 촬영기자:이정태/영상편집:이인영/그래픽:박미주 ■ 제보...",
+      "url": "http://v.daum.net/v/20261231065843449",
+      "press": "KBS",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:39.293Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.723Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "3625fdc2507c5f37",
+      "title": "李, 1월 신년회견 앞두고 3년차 메시지 고심…'성과'냐 '쇄신'이냐새 창 열림",
+      "summary": "한 달 넘게 공석인 교육부 장관 인선과 청문보고서 없는 임명 등 인사 논란도 회견의 주요 쟁점으로 꼽힌다. 김 대변인은 교육부 장관 인선에 대해 \"가급적 빠른 시일 내에 임명하겠다는 뜻이 대통령의 의지\"라고만 언급했다. 결국 이 대통령이 인적 쇄신 요구에 어떤 답을 내놓느냐가 이번 회견의 성패를 가를... 새 창 열림",
+      "url": "https://www.dailian.co.kr/news/view/1734126/?sc=Naver",
+      "press": "데일리안",
+      "mediaType": "인터넷 신문",
+      "category": "인사·조직",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.830Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "5b5f7af6baeef821",
+      "title": "보건의료노조, 부산대치과병원장 연임 저지 나서새 창 열림",
+      "summary": "올해 8월 국립대병원 소관 부처가 교육부에서 복지부로 바뀌면서 병원장 임명권은 복지부 장관에게 있다. 지부는 각종 법령과 단체협약 위반 의혹에 대해 법적 대응에 나서는 한편 복지부와 고용노동부에 각각 특별감사와 특별근로감독을 요청할 예정이다. 지부는 \"각종 위법 의혹의 당사자로 지목되고 있는... 새 창 열림",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238503",
+      "press": "매일노동뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.830Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "4e249ed3acde575b",
+      "title": "성인지적 안전보건 관점, 정부 정책과 현장에 심을 때새 창 열림",
+      "summary": "2019년 당시 여성가족부(현 성평등부)는 2018년 특정성별영향평가 후 보건복지부, 노동부, 교육부에 요양보호사 근로환경 개선을 위해 수급자와 그 가족을 대상으로 인권교육 강화, 요양보호사 성별균형을 위해 제도 개선을 주문했다. 여전히 폭언이나 폭력에 노출되는 요양보호사의 노동권, 건강권을 위한 정책을... 새 창 열림",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238509",
+      "press": "매일노동뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.830Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "cb34e8791c441277",
+      "title": "평생학습계좌에 이력 남길 강좌, ‘평가인정’ 확인새 창 열림",
+      "summary": "평가해 교육부장관이 인정한 과정이다. 평생교육법 제23조는 학습계좌와 학습과정 평가인정의 근거를 두고 있다. 다만 평가인정강좌 목록에 없다고 해서 학습 이력을 계좌에 남길 수 없는 것은 아니다. 국가평생교육진흥원은 평생학습 이수 경험을 학습이력으로 등록할 수 있도록 안내하고 있으며, 교육부도... 새 창 열림",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=434218",
+      "press": "비건뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.830Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "d5ca26d9f00ad672",
+      "title": "[신년 인터뷰] 강미애 세종교육감 \"글로벌 진로탐험대 공감대 넓혀 재추...새 창 열림",
+      "summary": "정원 문제는 교육부와 함께 풀어야 할 과제다. 학교마다 상황이 달라 현장을 직접 살펴보고 필요한 지원을 찾아야 한다. 학교에 가면 학생들의 연필 하나까지 교육과 연결돼 있다는 것을 실감한다. - 새해 교육 가족에게 당부하고 싶은 말은. ▶ 긍정적인 시각으로 교육과 학생, 학부모를 바라봤으면 좋겠다.... 새 창 열림",
+      "url": "https://www.news1.kr/local/sejong-chungbuk/6401081",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.830Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "67fe451f01bdead3",
+      "title": "AI커닝 불안에 수능 개편까지...‘이중고’ 진 2028년도 재수생의 한숨새 창 열림",
+      "summary": "교육부는 관계부처와 협력해 부정행위 방지 대책을 마련하고 있다는 입장이다. 최은옥 교육부 장관 직무대행은 지난 17일 AI 부정행위 차단을 위한 스마트기기 탐지 실험 등을 진행하고 있다고 밝혔다. 내년 6월 수능 모의평가 등을 통해 관련 대책을 시험 적용한 뒤 본시험에 대비한다는 구상이다.... 새 창 열림",
+      "url": "https://www.kukinews.com/article/view/kuk202612300066?mtm_campaign=naver",
+      "press": "쿠키뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.830Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "81595c6369f11840",
+      "title": "[2026 송년사] 윤병태 나주시장 “시민과 함께 더 큰 나주의 미래 열겠다”",
+      "summary": "언어장애인과 지적장애인을 위한 지원센터를 각각 개소(’25)했습니다. 장애인 평생학습도시에 4년 연속 선정되는 등(’23.~’26./교육부) 장애인의 자립과 사회참여를 위한 기반도 꾸준히 마련해 왔습니다. 옛 전남 최초로 분기별 45만 원의 예술인 활력소득을 지원...",
+      "url": "https://cp.news.search.daum.net/p/186245019",
+      "press": "천지일보",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.692Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "b1c9c348832d0197",
+      "title": "울산 중구, 2026년 하반기 적극행정 우수공무원 5명 선발",
+      "summary": "사례를 만든 세무1과 김수정 주임과 ‘전국 지자체 첫 도전! 피지컬AI 로봇개 마루‧나래, 미래교육으로 아이들의 꿈을 키우고, 교육부 인증까지!’ 사례를 추진한 교육체육과 유창협 주무관이 선정됐다. 최우수 등급에 선정된 전통시장과 이수종 주무관은 젊음의1...",
+      "url": "https://cp.news.search.daum.net/p/186244798",
+      "press": "부울경뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.692Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "5b6029842dd1b851",
+      "title": "성인지적 안전보건 관점, 정부 정책과 현장에 심을 때",
+      "summary": "및 현장 반영이 간단한 문제는 아니다. 2019년 당시 여성가족부(현 성평등부)는 2018년 특정성별영향평가 후 보건복지부, 노동부, 교육부에 요양보호사 근로환경 개선을 위해 수급자와 그 가족을 대상으로 인권교육 강화, 요양보호사 성별균형을 위해 제도 개선을...",
+      "url": "http://v.daum.net/v/20261231063253180",
+      "press": "매일노동뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.692Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "04ae42d4c168830f",
+      "title": "보건의료노조, 부산대치과병원장 연임 저지 나서",
+      "summary": "이사회 추천을 받아 보건복지부 장관이 임명한다. 임기는 3년으로 한 차례 연임할 수 있다. 올해 8월 국립대병원 소관 부처가 교육부에서 복지부로 바뀌면서 병원장 임명권은 복지부 장관에게 있다. 지부는 각종 법령과 단체협약 위반 의혹에 대해 법적 대응에...",
+      "url": "http://v.daum.net/v/20261231063244174",
+      "press": "매일노동뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.692Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "ff73c3521b940905",
+      "title": "[신년 인터뷰] 강미애 세종교육감 \"글로벌 진로탐험대 공감대 넓혀 재추진\"",
+      "summary": "지 10년이 넘은 곳이 많아 시설 개선 요구가 적지 않다. 학생 수가 줄면서 학교별 정원 배정 문제도 제기되고 있다. 정원 문제는 교육부와 함께 풀어야 할 과제다. 학교마다 상황이 달라 현장을 직접 살펴보고 필요한 지원을 찾아야 한다. 학교에 가면 학생들의 연필...",
+      "url": "http://v.daum.net/v/20261231060450792",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.692Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "73ca4a96e1778b78",
+      "title": "장애인 수사 소통법 발의하고 ‘초품아’ 체육 활동 금지 공론화",
+      "summary": "못한 아이가 소외감을 느낀다’는 등의 민원으로 일부 초등학교가 학생들의 운동장 사용을 제한한 사례를 소개했다. 천 의원이 교육부와 전국 17개 시도교육청에서 제출받은 자료에 따르면 지난해 전국 초등학교 6189곳 중 312곳(5.04%)이 정규 수업시간 외 축구...",
+      "url": "http://v.daum.net/v/20261231060348755",
+      "press": "세계일보",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.692Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "9b25f5eb1bedb65a",
+      "title": "AI커닝 불안에 수능 개편까지...‘이중고’ 진 2028년도 재수생의 한숨",
+      "summary": "속도를 고려하면 특정 기기 적발에 초점을 맞춘 기존 감독 체계만으로는 부정행위를 차단하는 데 한계가 있다는 지적도 나온다. 교육부는 관계부처와 협력해 부정행위 방지 대책을 마련하고 있다는 입장이다. 최은옥 교육부 장관 직무대행은 지난 17일 AI 부정행위...",
+      "url": "http://v.daum.net/v/20261231060210599",
+      "press": "쿠키뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T22:00:38.692Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "c8b6029364d07c74",
+      "title": "[미래교육] 학교 공통 AI 기준 없다 55%…교육부 윤리원칙, 4년 만에 손본다",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QMC1LU0xmdWVteEZDcHlXenVtM2NjOXQzQ1lZbGI5c1gxaVV5dGVuVVhtQlp2MEh3TmR5ZjIzQ1BzVTM3cDFLRE5xMWd3V1FES0ZOYmY2LWVBOU9GYUo4Yw?oc=5",
+      "press": "전북미래교육신문",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T21:30:34.000Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "4348813a454e385a",
+      "title": "[단국대 ②] \"개교 80주년 앞두고 교육혁신 박차\" … 모든 전공에 AI 접목...새 창 열림",
+      "summary": "외국인 유학생의 한국어 교육부터 전공 진입, 학업·생활 적응까지 단계별로 지원하기 위해 프리무스(PRIMUS) 국제대학을 설립했다. 2026년 교육부 교육국제화역량 인증제에서 최상위 등급인 ‘우수 인증대학’에 선정됐다. 학생 교육·생활환경 개선도 추진한다. 죽전·천안 캠퍼스 학생식당을 푸드코트... 새 창 열림",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150003.html",
+      "press": "뉴데일리",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T21:00:38.830Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "f448b6d01b87ad42",
+      "title": "수능 개편과 무관하다지만…서·논술형 평가 힘 싣는 교육부새 창 열림",
+      "summary": "교육부가 고교학점제 전담 부서를 없애고 서·논술형 평가 확대를 맡을 전담 부서를 신설한다. 교사의 출제·채점 역량을 키우고 서·논술형 평가를 학교 현장에 안착시킬 정책적 기반을 닦는다. 교육부는 대학수학능력시험(수능) 개편과는 무관하다고 선을 그었다. 다만 학교에 서·논술형 평가가 자리... 새 창 열림",
+      "url": "https://www.news1.kr/society/education/6402851",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T20:00:39.444Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "54b87a3d1f7510d8",
+      "title": "수능 개편과 무관하다지만…서·논술형 평가 힘 싣는 교육부",
+      "summary": "교육부 전경. (뉴스1 DB) (서울=뉴스1) 김재현 기자 = 교육부가 고교학점제 전담 부서를 없애고 서·논술형 평가 확대를 맡을 전담 부서를 신설한다. 교사의 출제·채점 역량을 키우고 서·논술형 평가를 학교 현장에 안착시킬 정책적 기반을 닦는다. 교육부는 대학...",
+      "url": "http://v.daum.net/v/20261231050112606",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T20:00:00.000Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Google",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "54446e4ca0fef9a4",
+      "title": "충남과학고, KAIST 부설 영재학교로 전환",
+      "summary": "최종 선정했다고 밝혔다. 이번 공모는 영재학교가 없는 충남 등 7개 지역을 대상으로 지난 8월부터 10월까지 진행됐다. 충청남도교육청은 10월 14일 교직원, 학부모, 도민 등 200여 명이 참석한 공청회를 열어 의견을 수렴했다. 이후 11월 평가와 12월 교육부 중앙...",
+      "url": "https://cp.news.search.daum.net/p/186242807",
+      "press": "충남신문",
+      "mediaType": "충남 지역신문",
+      "category": "학생·입시",
+      "topics": [
+        "충남교육청",
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T16:00:36.615Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "dcfac33ce4cc55a1",
+      "title": "동작구, 겨울방학 맞아 EBS 강사진 공부법 특강 '올바른 공부법, 오를 수...새 창 열림",
+      "summary": "이어 30일(토) 오후 1시부터 6시까지는 국어(윤혜정), 수학(정유빈), 사회탐구(이다은), 고교학점제·대입 전략(정제원) 순으로 강연이 이어진다. 같은 날 오전 9시 30분부터 낮 12시 50분까지 4층 로비에서는 숭실대학교 교육대학원 진로코칭단 6명이 참여해 학생 60명을 대상으로 1:1 진로·학습 상담을... 새 창 열림",
+      "url": "https://www.cnbizm.com/news/articleView.html?idxno=326463",
+      "press": "CNB저널(문화경제)",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T15:00:39.444Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "20ffbc841d9cbf6c",
+      "title": "광양고, 하루 한 문장으로 생각을 깨우다",
+      "summary": "광양고등학교(교장 강성종)는 2026학년도 자율형 공립고 2.0 및 고교학점제와 연계해 1학년 희망 학생을 대상으로 ‘하루 한 문장, 생각을 깨우다 – 아침을 여는 필사 노트 프로젝트’를 운영했다. 이번 프로젝트는 인공지능(AI) 시대에 필요한 인문학적 소양과...",
+      "url": "https://cp.news.search.daum.net/p/186242480",
+      "press": "더코리아",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T15:00:39.293Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.723Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "63a745f432baf606",
+      "title": "서천진로체험지원센터 ‘매듭’, 충남 진로체험지원센터 운영평가 우수센터 선정",
+      "summary": "연속 최우수센터로 선정된 데 이어 올해도 우수센터에 이름을 올리며 5년 연속 진로체험 지원 분야에서 성과를 인정받았다.충청남도교육청진로융합교육원과 진로체험지원단은 도내 14개 시·군 진로체험지원센터를 대상으로 운영 현황 보고서와 예산 지출 증빙자료...",
+      "url": "https://cp.news.search.daum.net/p/186242426",
+      "press": "충남도민일보",
+      "mediaType": "충남 지역신문",
+      "category": "예산·행정",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-30T15:00:36.615Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "f7611e3544ffbcd1",
+      "title": "충남교육청, ‘2027 충남 온돌봄 운영 길라잡이’ 책자·인터넷 기반 응용 프로그램(Web-App) 동시 발간",
+      "summary": "광고]▲ 충남교육청, ‘2027 충남 온돌봄 운영 길라잡이’ 책자·인터넷 기반 응용 프로그램(Web-App) 동시 발간충남교육청은 2027학년도 충남 온돌봄 정책의 안정적인 현장 안착과 업무 효율성 향상을 위해 '2027 충남 온돌봄 운영 길라잡이'를 발간하고, 도내 학교...",
+      "url": "https://cp.news.search.daum.net/p/186242403",
+      "press": "충남도민일보",
+      "mediaType": "충남 지역신문",
+      "category": "안전·복지",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-30T15:00:36.615Z",
+      "publishedDateKST": "2026-12-31",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "9233e1cebe207e70",
+      "title": "충남교육청, '2027 온돌봄 운영 길라잡이' 책자·웹앱 동시 발간새 창 열림",
+      "summary": "충남교육청이 기존 인쇄 책자와 PDF 파일에 더해 웹앱(Web-App) 형태의 실무 안내서를 제공한다. 충남교육청은 2027학년도 충남 온돌봄 정책의 안정적인 현장 정착과 업무 효율성 향상을 위해 '2027 충남 온돌봄 운영 길라잡이'를 발간하고 도내 학교와 관계 기관에 총 1520부를 배부한다고 30일 밝혔다.... 새 창 열림",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=736543",
+      "press": "뉴스티앤티",
+      "mediaType": "충남 지역신문",
+      "category": "안전·복지",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-30T14:00:36.793Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "179f44f236c2515d",
+      "title": "[정책 돋보기] 익산 전북과학고, KAIST 부설 영재학교로…전북 학생 입학...새 창 열림",
+      "summary": "과학기술정보통신부는 28일 과학기술원 부설 과학영재학교 지정·전환 공모에서 전북·충남·경남·경산과학고 등 4개 학교를 최종 선정했다고 밝혔다.... 전북교육청은 KAIST와 교육과정을 공동 설계하고 대학 교수진과 연구시설, 첨단 장비를 활용한 심화 교육을 추진한다. 지역 연구기관·기업과 연계한 연구... 새 창 열림",
+      "url": "http://www.dtnews24.com/news/articleView.html?idxno=819150",
+      "press": "디트뉴스24",
+      "mediaType": "충남 지역신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T14:00:36.793Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "15889f64a34006a2",
+      "title": "서천진로체험지원센터 ‘매듭’, 5년 연속 우수 이상 선정",
+      "summary": "교육감 표창을 받는다. 지난해까지 4년 연속 최우수센터로 선정된 데 이어 올해도 우수센터에 이름을 올렸다. 이번 평가는 충청남도교육청진로융합교육원과 진로체험지원단이 도내 14개 시·군 진로체험지원센터의 운영 현황 보고서와 예산 지출 증빙자료 등을 검토...",
+      "url": "https://cp.news.search.daum.net/p/186241385",
+      "press": "뉴스티앤티",
+      "mediaType": "충남 지역신문",
+      "category": "예산·행정",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-30T14:00:36.615Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "fd521b460d5b2aaf",
+      "title": "서산 서일중, 2026년 인성·체육·건강걷기·학부모 참여 분야 교육장·교육감 표창 휩쓸어",
+      "summary": "지원청 주관 ‘2026학년도 교육활동 우수교직원(유공인사) 및 기관 교육장 표창’ 인성교육 분야 우수학교로 선정됐다. 이어 충청남도교육청 주관 학교체육 활성화 및 건강걷기 365 활성화 유공 교육감 표창과 학부모 교육참여 활성화 유공 표창을 받으며 교육활동의...",
+      "url": "https://cp.news.search.daum.net/p/186242682",
+      "press": "충남신문",
+      "mediaType": "충남 지역신문",
+      "category": "인사·조직",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-30T14:00:36.615Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "5abf91dbad9c6bdd",
+      "title": "이상근 충남도의원 “내포신도시 과학고 설립 추진 계속돼야”",
+      "summary": "유일한 과학고가 영재학교로 전환되는 만큼, 일반 과학고 진학을 희망하는 학생들을 위한 새로운 대책이 필요하다고 짚었다. 충남교육청이 새 과학고 설립을 추진하겠다고 밝혔지만, 설립 지역과 구체적인 추진 일정은 아직 제시되지 않았다는 것이다. 이 의원은 새...",
+      "url": "https://cp.news.search.daum.net/p/186241596",
+      "press": "C뉴스041",
+      "mediaType": "충남 지역신문",
+      "category": "학생·입시",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-30T14:00:36.615Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "fb17e46d0d58d3a9",
+      "title": "김희영 충남도의원 ‘2026년 행복교육 대상’ 수상 영예",
+      "summary": "좌장으로서 지역 간 교육 격차 해소와 교외 체험활동 안전·이동 지원 등 실효성 있는 협력 모델을 제시해 왔다. 아울러 ‘충청남도교육청 청소년활동시설 연계 교육 지원에 관한 조례안’을 대표 발의하고 도내 15개 시·군 청소년수련시설장 간담회를 주재하는 등...",
+      "url": "https://cp.news.search.daum.net/p/186241597",
+      "press": "C뉴스041",
+      "mediaType": "충남 지역신문",
+      "category": "안전·복지",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-30T14:00:36.615Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "9908b2cfcd0d399e",
+      "title": "충남교육청, ‘2027 온돌봄 운영 길라잡이’ 책자·웹앱 동시 발간",
+      "summary": "충남지역 학교의 방과후·돌봄 담당자들이 스마트폰으로 온돌봄 운영 지침을 확인할 수 있게 됐다. 충남교육청이 기존 인쇄 책자와 PDF 파일에 더해 웹앱(Web-App) 형태의 실무 안내서를 제공한다. 충남교육청은 2027학년도 충남 온돌봄 정책의 안정적인 현장 정착과...",
+      "url": "https://cp.news.search.daum.net/p/186241148",
+      "press": "뉴스티앤티",
+      "mediaType": "충남 지역신문",
+      "category": "안전·복지",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-30T13:35:02.000Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Google",
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.721Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "348ee3e70c6ec2c7",
+      "title": "김희영 충남도의원, 행복교육 대상 수상새 창 열림",
+      "summary": "충남도의회에서는 공공 청소년활동시설과 정규 교육과정의 연계를 제안하는 5분 발언을 했으며, '학교 담장을 넘는 공교육' 의정토론회 좌장을 맡아 지역 간 교육격차 해소와 교외 체험활동 안전·이동 지원 방안을 논의했다. 또한 '충청남도교육청 청소년활동시설 연계 교육 지원에 관한 조례안'을 대표... 새 창 열림",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331892",
+      "press": "포인트데일리",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "충남교육청",
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T13:00:36.793Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "3eabe2e62a9c0792",
+      "title": "김희영 충남도의원, 행복교육 대상 수상",
+      "summary": "7월부터 2026년 6월까지는 아산시의회 의원과 의장으로 활동하며 교육경비 지원 확대와 통학로 안전 개선 관련 의정활동을 해왔다. 충남도의회에서는 공공 청소년활동시설과 정규 교육과정의 연계를 제안하는 5분 발언을 했으며, ‘학교 담장을 넘는 공교육’ 의정...",
+      "url": "https://cp.news.search.daum.net/p/186238490",
+      "press": "포인트데일리",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "충남교육청",
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T13:00:36.615Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "976bb996e4b8299c",
+      "title": "'교육정책·교육자치 정통' 이강복 신임 전북교육청 부교육감 임명새 창 열림",
+      "summary": "2027년 1월 1일자 부임…교육부 핵심 보직 두루 거친 정통 교육행정 관료 전북특별자치도교육청 신임 부교육감에 이강복(57) 교육부 교원교육자치지원관이 임명됐다. 이 신임 부교육감은 2027년 1월 1일부터 공식 업무에 들어간다. 충남 출신인 이 부교육감은 대전 보문고등학교와 서울대학교 독어교육과를... 새 창 열림",
+      "url": "https://www.pressian.com/pages/articles/2026123020122708931?utm_source=naver&utm_medium=search",
+      "press": "프레시안",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T12:00:36.793Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "a6faa471c9deda30",
+      "title": "덕성여대 박경희 기획예산과장 '제18회 한국대학신문 대학직원대상' 교육부장관상 수상",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VMVh4cFZ3Y292OWdCcnJIdHNOYkxqcy15cHE2bk00SkJDTUJidzRjTl92S2NONzdILVVaNVRQS3hMbXM4ME5PN1JsZHZzallQWEtEbDFUelMyOHVjYzliSmpWSnpHSVFweFk2Ug?oc=5",
+      "press": "서울동북신문",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T11:33:16.000Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "4e532e59f4d35333",
+      "title": "이상근 충남도의원 \"새 과학고 내포신도시에 세워야\"새 창 열림",
+      "summary": "이 의원은 충남교육청이 새 과학고 설립을 추진하겠다고 밝혔으나 구체적인 지역과 일정이 제시되지 않았다고 설명했다. 이어 내포신도시가 새 과학고의 최적지라며, 과학교육 인프라 확충의 필요성이 여전히 남아 있다고 강조했다. 또한 박수현 도지사가 지난 10월 6일 홍성군민과의 대화에서 영재학교... 새 창 열림",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797076",
+      "press": "국제뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "기타",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-30T11:00:36.793Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "9181976839ed64ac",
+      "title": "[충남교육청] 2027년 신년사",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzQTdCY1JMczRuZWJTYUxrck5mVVpOV0xLa00yMWRMdUM3RGdMWmFHWXgyVG9qTDRlME11TTRsVUYxejl5TnlBR2lsYzFBa1RPMlNuaGt1ejExdl9acVJDSmpxOXB2Tl9acnc?oc=5",
+      "press": "도민연합뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "기타",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-30T10:33:01.000Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.721Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "249f838094617f41",
+      "title": "[이수정칼럼] 교육감의 통고권자 지정을 반대한다새 창 열림",
+      "summary": "이러한 우려는 개정안이 교육감에게 '적절한 처분권'이 부여되어야 한다고 밝히고 있다는 점에서 한층 뚜렷하게 드러난다. 통고는 어디까지나 소년부에... 아울러 교육지원청에는 이미 학교폭력대책심의위원회와 지역교권보호위원회가 존재한다. 그러나 교육감의 통고제도가 이들 위원회의 심의와 어떤 관계에... 새 창 열림",
+      "url": "https://www.joongboo.com/news/articleView.html?idxno=363746544",
+      "press": "중부일보",
+      "mediaType": "충남 지역신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T10:00:34.731Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.721Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "79462b3fa81559ac",
+      "title": "[이수정칼럼] 교육감의 통고권자 지정을 반대한다",
+      "summary": "것이다. 이러한 우려는 개정안이 교육감에게 '적절한 처분권'이 부여되어야 한다고 밝히고 있다는 점에서 한층 뚜렷하게 드러난다...유엔 아동권리협약 제12조에 명백히 위배된다. 아울러 교육지원청에는 이미 학교폭력대책심의위원회와 지역교권보호위원회가 존재...",
+      "url": "http://v.daum.net/v/20261230185503304",
+      "press": "중부일보",
+      "mediaType": "충남 지역신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T10:00:34.521Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.721Z",
+      "starred": false,
+      "read": false
+    },
     {
       "id": "9beccda283ba74b4",
       "title": "[2026 이슈] 올해의 대구경북 10대 뉴스새 창 열림",
@@ -523,6 +1708,26 @@
       "read": false
     },
     {
+      "id": "e13e69ce4d104add",
+      "title": "AI 시대 인문학의 역할 재정립… 교육부, 제3차 인문학 진흥 기본계획 발표",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HZGZMOTdEVWZZV2JmUlFPa29GTGNsWjk4MHozNDF5NDJXM2ZFRHpoeXZleGxsc0dGUm43Wm96c3MwUHctWFEwaExkaFhackJMeExsOFBCNUozdw?oc=5",
+      "press": "서남투데이",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T09:08:23.000Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
       "id": "c16c033d4feb625d",
       "title": "충남교육청, 충남 온돌봄 운영 길라잡이 발간…도내 학교·관계 기관에 1,520부 배부",
       "summary": "",
@@ -845,6 +2050,26 @@
       "read": false
     },
     {
+      "id": "35db38a91864cc50",
+      "title": "전북교육청 신임 부교육감에 이강복 교육부 교원교육자치지원관",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXTmdtZlRqa21seGM3dTZQdENMS0N5S2JpM3VGaXVVa1lYbFN5TDFSYzIwWUlKczg3NkxLcGVGTjhxWjl4RkJscWhFNEFvbHZ3RnNicNIBWEFVX3lxTFBYSkFDWGl5MlZoR1hJQ0VlaUhrUWN2bUljOG52X1B3RGZ1V2JWMzJ2Yk9panhHMlZBWlZ2d1dydnh1UlpMdW5mOFZmR2VSV29ncW5mVl8tWXc?oc=5",
+      "press": "전북일보 인터넷신문",
+      "mediaType": "인터넷 신문",
+      "category": "인사·조직",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T08:21:37.000Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
       "id": "9048ec2572a01def",
       "title": "청와대 “교육부 장관 각계 추천 받는 중”…새해 초 임명하나",
       "summary": "",
@@ -861,6 +2086,26 @@
         "Google"
       ],
       "collectedAt": "2026-12-30T09:45:25.371Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "5dafc714f8522062",
+      "title": "청와대 “교육부 장관 각계 추천 받는 중”…새해 초 임명 가능성",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jNE1wV24xSVNJTUpoVkJwaTlhRjRpcTlwdS1aUEZwX2p6eWNIRFFUREdpZXBLS2x1el9Fc1ZvQ1BzN1NDZnF3d3lac3BzWE1ieGdUUy1jRzB2R0UyU1RXSXNnRlJnQzNl?oc=5",
+      "press": "에듀프레스",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T08:18:12.000Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
       "starred": false,
       "read": false
     },
@@ -1365,6 +2610,26 @@
         "Google"
       ],
       "collectedAt": "2026-12-30T09:45:25.371Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "bd152bad81188cae",
+      "title": "교육부, 제3차 인문학 및 인문정신문화 진흥 기본계획 발표",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtNzEwY3ZBUkhtLThsdnVtQ183cy1FMGRSZHlGZjdhYnRxRXpMNjVUeEFZYzJyQXBYM0tRQ2pVdEZoV1RFVFdmd3RYMnFYa1otQ182cDM3cll0UUxTUDRJ?oc=5",
+      "press": "누리일보",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-30T07:10:50.000Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
       "starred": false,
       "read": false
     },
@@ -3286,6 +4551,26 @@
         "Google"
       ],
       "collectedAt": "2026-12-29T22:58:20.816Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "64f8d51610e85bd6",
+      "title": "충남교육청, 거점형 PCR 검사소 확대… 천안, 아산, 서산, 당진",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWQ3c1h4TmhnWjlRZEFmS1hOeV8xY2hDSl95bFJ3dmE2cmZ1dG5DT2tkRGF1RkhNaXh2S2pWUHp6cUZlUWZyOFdIRDU0YjM0b1NCaXpaRC1EZTZuaUxma2tJUzJxVFdWaVZTakNQaDFSLVhOLV9vLUpRMFBQb0FUM3FTRmJoN2VKWDZrT1VvOTI5TzQ?oc=5",
+      "press": "아산뉴스",
+      "mediaType": "충남 지역신문",
+      "category": "기타",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-29T21:04:16.000Z",
+      "publishedDateKST": "2026-12-30",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.721Z",
       "starred": false,
       "read": false
     },
@@ -6336,6 +7621,26 @@
       "read": false
     },
     {
+      "id": "64c5a1666dde25b2",
+      "title": "교육부, '교육공동체지원관' 신설…학폭·마음건강 부서 통합",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42LVNqR2tqUEczekE0a2RxbFBQVnhKX0NXSlhzbEh6clQ0NC1jc3BxRlgtSGpRNTZoRlM5ZE9Uai1nUWVTQ3lTM3o3Rk9uN3M2dVdvUkFCSmt0NWFQbUlLYw?oc=5",
+      "press": "아시아경제",
+      "mediaType": "중앙지",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-29T04:22:28.000Z",
+      "publishedDateKST": "2026-12-29",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.722Z",
+      "starred": false,
+      "read": false
+    },
+    {
       "id": "f452d07d73509923",
       "title": "교육부 조직 개편, 교권보호·수업평가·고위기학생 지원 조직 신설",
       "summary": "",
@@ -8215,6 +9520,26 @@
         "Daum"
       ],
       "collectedAt": "2026-12-28T23:04:41.559Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "d55f084777ce9753",
+      "title": "충남교육청, 감동 사연이 있는 ‘장학금 기탁식’",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1od0hhd0E5dWZfa0F4S01fTXdxNnZ2SWxINE1JN3dUNTNhaGozTkE0VnI5dU94TVNuaVhCb3l4blZpNHNwUUhCanZnb1JGN0JWZzFsVGQ1X0JwQ3hCUlFQeEkyNmxZUmVTQXlkbE53?oc=5",
+      "press": "금산중앙신문방송",
+      "mediaType": "충남 지역신문",
+      "category": "학생·입시",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-28T13:51:10.000Z",
+      "publishedDateKST": "2026-12-28",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.721Z",
       "starred": false,
       "read": false
     },
@@ -62389,6 +63714,26 @@
       "collectedAt": "2026-12-15T06:07:12.724Z",
       "starred": false,
       "category": "기타",
+      "read": false
+    },
+    {
+      "id": "56d4dc8abe6e4351",
+      "title": "부여고, 졸업생이 첫 봉급 장학금으로 기탁",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nSlBQX3hCekp1Q3BhaVVVN0JTU3RoVU1KYzQ0MlRCY0NlTE9ueXlRR1FWZk80ZXViU1RhbXhoQ0lYR2xsOVBCYS0zME8yVkxpUUpwdWdrNTk1aWphLUNsMFoxcDV4dw?oc=5",
+      "press": "엠뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "부여고등학교"
+      ],
+      "publishedAt": "2021-03-31T07:00:00.000Z",
+      "publishedDateKST": "2021-03-31",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2026-12-30T23:00:40.720Z",
+      "starred": false,
       "read": false
     },
     {
