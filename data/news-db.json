@@ -1,7 +1,547 @@
 {
-  "updatedAt": "2027-01-01T09:45:04.908Z",
-  "count": 3394,
+  "updatedAt": "2027-01-01T22:58:51.229Z",
+  "count": 3425,
   "articles": [
+    {
+      "id": "5d208e86b2444114",
+      "title": "당진 시민사회단체, 호수공원 일대 30만 평 공영개발 제안새 창 열림",
+      "summary": "어기구 의원은 기존 IC와의 거리와 토지 매입비를 고려해 대덕IC 신설이 기존 도로 건설보다 경제적이라는 근거를 제시할 필요가 있다며 당진시와 충남도가 공동으로 사업계획을 세우면 국회에서도 협의하겠다고 했다. 어 의원은 수청지구 고교 신설에 관한 교육청·교육부와의 협의가 마무리 단계여서 올해... 새 창 열림",
+      "url": "http://www.lak.co.kr/news/boardview.php?id=24667",
+      "press": "환경과조경",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T22:46:47.137Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.224Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "d3d8a4501ac2260d",
+      "title": "당진 시민사회단체, 호수공원 일대 30만 평 공영개발 제안",
+      "summary": "있다며 당진시와 충남도가 공동으로 사업계획을 세우면 국회에서도 협의하겠다고 했다. 어 의원은 수청지구 고교 신설에 관한 교육청·교육부와의 협의가 마무리 단계여서 올해 발표가 있을 것으로 내다봤다. 스카이브리지는 형태와 규모를 검토할 필요가 있다고...",
+      "url": "https://cp.news.search.daum.net/p/186300619",
+      "press": "e-환경과조경",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T22:42:49.066Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "ce49fd039570dacd",
+      "title": "청년일자리도약장려금 신청방법… 2027 지방 취업 지원금 2년 최대 1800만...새 창 열림",
+      "summary": "마지막 학기 교육과정을 마친 졸업예정자, 방송통신대·야간대학·대학원 재학생은 예외입니다. 사업주의 배우자와 직계존비속, 외국인도 제외입니다. 같은 사업주나 관련 사업주가 1년 안에 다시 뽑은 청년도 제외됩니다. 정부나 지방자치단체 예산으로 인건비 지원을 받는 청년은 월 60만원... 새 창 열림",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089685",
+      "press": "뉴스클레임",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T22:16:50.580Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "29a6407942bbba81",
+      "title": "청년일자리도약장려금 신청방법… 2027 지방 취업 지원금 2년 최대 1800만원",
+      "summary": "학기 교육과정을 마친 졸업예정자, 방송통신대·야간대학·대학원 재학생은 예외입니다. 사업주의 배우자와 직계존비속, 외국인도...관련 사업주가 1년 안에 다시 뽑은 청년도 제외됩니다. 정부나 지방자치단체 예산으로 인건비 지원을 받는 청년은 월 60만원 이상...",
+      "url": "https://cp.news.search.daum.net/p/186300466",
+      "press": "뉴스클레임",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T22:14:50.396Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "24b58e95299e7cad",
+      "title": "[대입 대전환]① 30년 넘은 수능 기로…3월 대입 개편 윤곽",
+      "summary": "국교위)는 오는 3월 말까지 수립할 '중장기 국가교육발전계획'(2028~2037년)에 대입제도 개편 방향을 담을 예정이다. 올해는 교육부가 2023년 말 확정한 대입 개편안을 처음 적용하는 해다. 오는 11월 치르는 2028학년도 수능부터 국어와 수학에서 선택과목이...",
+      "url": "http://v.daum.net/v/20270102070215343",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T22:02:49.066Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "789567808ca43f4a",
+      "title": "서울대서 또 개인정보 유출… 중앙도서관 해킹 한 달 만",
+      "summary": "시스템에 외부인의 비정상적인 접근이 발생하면서 재학생과 졸업생의 개인정보가 유출됐다. 이처럼 대학을 겨냥한 해킹 공격이 계속되자 교육부는 지난달 25일 전국 380여 개 대학에 해외 IP를 통한 시스템 접속을 제한하라는 긴급 보안 권고문을 발송했다. 이소현 기자",
+      "url": "http://v.daum.net/v/20270102070050284",
+      "press": "문화일보",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T22:01:49.066Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "8ebaa971b4dbe82c",
+      "title": "[대입 대전환]① 30년 넘은 수능 기로…3월 대입 개편 윤곽새 창 열림",
+      "summary": "올해는 교육부가 2023년 말 확정한 대입 개편안을 처음 적용하는 해다. 오는 11월 치르는 2028학년도 수능부터 국어와 수학에서 선택과목이 사라진다. 사회... 고등교육법에 따라 교육부는 수능 과목이나 평가 방식, 출제 형식 등을 바꾸려면 입학연도 4년 전 학년도가 시작되기 전에 공표해야 한다. 2031학년도... 새 창 열림",
+      "url": "https://www.news1.kr/society/education/6404328",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T22:00:49.231Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "0f63de971f6e6f21",
+      "title": "서울대서 또 개인정보 유출… 중앙도서관 해킹 한 달 만새 창 열림",
+      "summary": "경희대에서도 지난달 11일 홈페이지와 학사·행정 시스템에 외부인의 비정상적인 접근이 발생하면서 재학생과 졸업생의 개인정보가 유출됐다. 이처럼 대학을 겨냥한 해킹 공격이 계속되자 교육부는 지난달 25일 전국 380여 개 대학에 해외 IP를 통한 시스템 접속을 제한하라는 긴급 보안 권고문을 발송했다.새 창 열림",
+      "url": "https://www.munhwa.com/article/11642725?ref=naver",
+      "press": "문화일보",
+      "mediaType": "중앙지",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T22:00:49.231Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "eb8b2eb6256ffdfa",
+      "title": "정시 원서접수 4일 시작…‘깜깜이 3시간’ 눈치작전 변수새 창 열림",
+      "summary": "교육부와 대교협은 지난해 수시모집 원서접수 전산 장애를 계기로 대학별로 달랐던 경쟁률 공개 기준을 통일했다. 원서접수 마감 3시간 전까지 마지막 경쟁률을 공개하고 최종 경쟁률은 원칙적으로 마감 다음 날 오전 9시 이후 발표한다. 가령 오후 6시 원서접수를 마감하는 대학의 경우 오후 3시 이후 지원자가... 새 창 열림",
+      "url": "https://www.etoday.co.kr/news/view/2667474",
+      "press": "이투데이",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T22:00:49.231Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "76f201de7f63fa88",
+      "title": "경산과학고, 경북 첫 영재학교 된다 DGIST 부설로 2029년 개교",
+      "summary": "첫 영재학교가 들어서게 됐다. 공모는 영재학교가 없는 전국 7개 시·도를 대상으로 했다. 서류평가와 현장평가, 발표평가에 이어 교육부 중앙영재교육진흥위원회 심의를 거쳐 경북과 경남, 전북, 충남 등 4곳이 선정됐다. 새 영재학교는 학년당 72명 규모로 운영...",
+      "url": "https://cp.news.search.daum.net/p/186300346",
+      "press": "시사문경",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T22:00:49.066Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "6bb026bef464d446",
+      "title": "“얼음 탑은 왜 붙을까”…소금 뿌린 직후와 잠시 뒤 비교새 창 열림",
+      "summary": "교육부·전국 시도교육청과 육아정책연구소가 만든 2025년 1월 과학놀이 자료는 얼음에 소금을 뿌려 두 조각을 붙이는 활동과 털실을 얼음에 붙이는 활동을 제시한다. 자료는 소금이 얼음을 잠시 녹이고, 다시 차가워지며 얼어붙는 과정을 설명한다. 소금은 물의 어는점을 낮춰 얼음이 녹도록 한다. 소금이 섞인 물... 새 창 열림",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=435432",
+      "press": "비건뉴스",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T21:58:49.231Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "0ece32ed2fdc23f9",
+      "title": "인하대학교 심인욱·조영근 교수, 로봇산업 발전·공간지능 연구 성과로...새 창 열림",
+      "summary": "인하대학교는 올해 교육부의 첨단산업 특성화대학 재정지원사업 로봇 분야에 선정돼 지능형 모바일 로봇 산업을 이끌 전문 인재 육성에 본격적으로 나섰다. 로봇특성화대학사업단은 '초연결 물류 서비스 산업을 선도하는 지능형 모바일 로봇 혁신 인재 양성'을 목표로 AI로봇 융합전공을 운영하고 있다.... 새 창 열림",
+      "url": "https://www.lecturernews.com/news/articleView.html?idxno=216204",
+      "press": "한국강사신문",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T21:58:49.231Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "9256c92d5161b08f",
+      "title": "초등생도 빠져든 챗GPT…겨울방학 부모가 알아야 할 AI 사용법새 창 열림",
+      "summary": "교육부와 과학기술정보통신부는 지난달 30일 발간한 초등학생용 ‘학교에서의 안전한 생성형 AI 활용 가이드’를 공개했다. 특히 정부는 어린이들이 AI를 이용하면서 마주할 수 있는 다양한 상황을 만화와 함께 소개하고 올바른 대처 방법을 제시했다. AI에게만 속상한 마음을 털어놓아도 될까 안내서는... 새 창 열림",
+      "url": "https://www.sedaily.com/article/20133195?ref=naver",
+      "press": "서울경제",
+      "mediaType": "중앙지",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T21:58:49.231Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "5d06517726b49fbe",
+      "title": "[2027 교육] AI·첨단산업 시대 직업교육 재편…직업계고부터 전문대까...새 창 열림",
+      "summary": "◆ AI·첨단산업 중심으로 직업계고 체질 개선 교육부는 지난해 직업계고(특성화고·마이스터고) 재구조화 지원사업 대상으로 전국 82개교 117개 학과를... 교육부는 약 811억5000만원을 투입해 교육과정 개발과 교원 역량 강화, 실습 기자재 확충 등을 지원한다. 선정 학과는 준비 기간을 거쳐 2028학년도부터... 새 창 열림",
+      "url": "https://www.newspim.com/news/view/20261231000378",
+      "press": "뉴스핌",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T21:58:49.231Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "149440b331e86e8f",
+      "title": "인하대학교 심인욱·조영근 교수, 로봇산업 발전·공간지능 연구 성과로 잇단 수상",
+      "summary": "함께 전문 교육과정 운영, 산학협력 확대, 실습 인프라 구축 등을 추진하며 로봇 전문 인재 양성에 힘쓰고 있다. 인하대학교는 올해 교육부의 첨단산업 특성화대학 재정지원사업 로봇 분야에 선정돼 지능형 모바일 로봇 산업을 이끌 전문 인재 육성에 본격적으로...",
+      "url": "https://cp.news.search.daum.net/p/186300103",
+      "press": "한국강사신문",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T21:58:49.066Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "f13ebabb317dcef7",
+      "title": "초등생도 빠져든 챗GPT…겨울방학 부모가 알아야 할 AI 사용법",
+      "summary": "AI 이용이 일상화하면서 겨울방학을 맞은 학부모들도 자녀에게 AI를 어떻게 활용하도록 지도해야 할지 고민이 커지고 있다. 교육부와 과학기술정보통신부는 지난달 30일 발간한 초등학생용 ‘학교에서의 안전한 생성형 AI 활용 가이드’를 공개했다. 특히 정부는...",
+      "url": "http://v.daum.net/v/20270102060206826",
+      "press": "서울경제",
+      "mediaType": "중앙지",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T21:58:49.066Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "de6e115f6cd0eba9",
+      "title": "[2027 교육] AI·첨단산업 시대 직업교육 재편…직업계고부터 전문대까지 혁신",
+      "summary": "교원 전문성 확보와 산업현장 연계 강화 등이 과제로 남아 있다. [일러스트=Chat GPT] ◆ AI·첨단산업 중심으로 직업계고 체질 개선 교육부는 지난해 직업계고(특성화고·마이스터고) 재구조화 지원사업 대상으로 전국 82개교 117개 학과를 선정했다. 분야별로는 AI...",
+      "url": "https://cp.news.search.daum.net/p/186300063",
+      "press": "뉴스핌",
+      "mediaType": "중앙지",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T21:58:49.066Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "df7d4eaaff1cf08f",
+      "title": "일몰 법안 3건 새해로 넘어가며 국회 일정 공백 우려",
+      "summary": "지방 관련 일몰 법안 3건 효력 잃어 지방자치단체기금관리기본법 개정안과 세종특별자치시 설치 등에 관한 특별법 개정안, 지방교육재정교부금법 개정안은 12월 31일까지 처리되지 않아 효력을 잃게 됐다. 정부는 이들 법안을 다시 국회에 제출하기 위한 재입법 절차...",
+      "url": "https://cp.news.search.daum.net/p/186299853",
+      "press": "재경일보",
+      "mediaType": "인터넷 신문",
+      "category": "예산·행정",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T20:58:50.396Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "f51c7dfd0bb15366",
+      "title": "문과도 과학, 이과도 사회… 34년 만에 달라지는 올해 수능새 창 열림",
+      "summary": "교육부가 2023년 12월 확정한 2028학년도 대입제도 개편안은 이 선택과목을 없앴다. 2028학년도부터 사회·과학탐구 응시자는 통합사회와 통합과학을... 교육부가 선택과목을 없앤 것은 어떤 과목을 고르느냐에 따라 표준점수가 달라진다는 논란 때문이다. 또한 사교육 유발 원인을 제거하기 위해... 새 창 열림",
+      "url": "https://news.unn.net/news/articleView.html?idxno=603199",
+      "press": "한국대학신문",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T20:58:49.231Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "d7fb9b907c1b59c3",
+      "title": "총선 1년여 앞으로…민생 힘싣는 청와대, 선거 채비하는 여당새 창 열림",
+      "summary": "대학수학능력시험(수능) 관리 부실 책임을 지고 물러난 최교진 전 교육부 장관의 후임 인선이 지연되는 가운데 1기 국무위원 일부의 교체 가능성이 거론되고 있다. 청와대 역시 디지털소통비서관, 국토교통비서관, 국정기록비서관, 자치발전비서관, 국민통합비서관, 문화체육비서관, 과학기술연구비서관 등 7개... 새 창 열림",
+      "url": "https://www.news1.kr/politics/president/6404866",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T20:58:49.231Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "2e8cc3f39834f01f",
+      "title": "문과도 과학, 이과도 사회… 34년 만에 달라지는 올해 수능",
+      "summary": "통합사회·통합과학 응시 = 현행 수능은 국어와 수학에서 공통과목에 선택과목을 더하고 탐구는 17개 과목 중 최대 2개를 고른다. 교육부가 2023년 12월 확정한 2028학년도 대입제도 개편안은 이 선택과목을 없앴다. 2028학년도부터 사회·과학탐구 응시자는 통합...",
+      "url": "https://cp.news.search.daum.net/p/186300004",
+      "press": "한국대학신문",
+      "mediaType": "인터넷 신문",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T20:58:49.066Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "2c5077a48b698540",
+      "title": "'AI 커닝' 방지책, 모의고사서 시험해보고 9월 확정",
+      "summary": "교란할 수 있는 문구를 삽입하거나 초소형 기기까지 탐지할 수 있는 기술을 적용하는 방안 등을 시험해보고 있다고 설명했습니다. 교육부는 이런 기술들을 올해 상·하반기 모의고사에 적용해 볼 방침입니다. 올해부터 모의고사 성적을 받아본 뒤 수시모집에 지원할...",
+      "url": "http://v.daum.net/v/20270102053111651",
+      "press": "YTN",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T20:58:49.066Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "cce304a94f7fa5e6",
+      "title": "총선 1년여 앞으로…민생 힘싣는 청와대, 선거 채비하는 여당",
+      "summary": "맞아 청와대와 내각의 인적 구성에도 변화가 예상된다. 대학수학능력시험(수능) 관리 부실 책임을 지고 물러난 최교진 전 교육부 장관의 후임 인선이 지연되는 가운데 1기 국무위원 일부의 교체 가능성이 거론되고 있다. 청와대 역시 디지털소통비서관, 국토교통...",
+      "url": "http://v.daum.net/v/20270102053104649",
+      "press": "뉴스1",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T20:58:49.066Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "c4a2aedb7e2c770c",
+      "title": "[2027년 신년사] 이병도 충청남도교육감 신년사",
+      "summary": "교육의 본질을 지키며 ‘삶의 주체로 함께 성장하는 세계시민’을 기르겠습니다.먼저 2022 개정 교육과정 전 학년 적용과 고교학점제 안착에 맞춰 교육과정·수업·평가 혁신과 책임교육학년 확대, ‘충남온학력’ 맞춤지원, 독서·예술·체육 교육 활동으로 배움과...",
+      "url": "https://cp.news.search.daum.net/p/186299951",
+      "press": "내외일보",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T17:58:49.726Z",
+      "publishedDateKST": "2027-01-02",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "154a9afdeb89a8c0",
+      "title": "경기도의회 조병진 의원, 공교육 진학지원 강화…“현장 안착과 상담의 질이 중요”",
+      "summary": "높이기 위해 마련됐다. 특히 조병진 의원은 현재 고등학생 중심으로 이루어지는 진학상담을 중학생까지 확대할 것을 요청했다. 고교학점제와 대입제도 변화에 대응하려면 중학교 단계부터 학생들이 자신의 진로와 적성을 탐색하고, 이를 바탕으로 고교 진학과 이후의...",
+      "url": "https://cp.news.search.daum.net/p/186297565",
+      "press": "더코리아",
+      "mediaType": "인터넷 신문",
+      "category": "안전·복지",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T13:58:49.726Z",
+      "publishedDateKST": "2027-01-01",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "8744463757ecf50c",
+      "title": "통합형 수능 첫 시행…교육비 지원 확대새 창 열림",
+      "summary": "[리포트] 희망하는 진로와 적성에 맞게 원하는 과목을 골라 듣는 고교학점제. 고교학점제로 대표되는 2022 교육과정이 올해 완전히 정착합니다. 초등학교 1학년부터 고등학교 3학년까지 모든 학생이 2022 개정 교육과정에 따라 배우게 됩니다. 새 교육과정에 맞춰 대학수학능력시험도 크게 달라집니다. 먼저... 새 창 열림",
+      "url": "http://news.ebs.co.kr/ebsnews/allView/60806035/N",
+      "press": "EBS",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T10:58:49.878Z",
+      "publishedDateKST": "2027-01-01",
+      "collectors": [
+        "Naver"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "ff60a1b0d2e330e5",
+      "title": "통합형 수능 첫 시행…교육비 지원 확대",
+      "summary": "교육제도, 먼저 금창호 기자의 보도로 살펴보겠습니다. [리포트] 희망하는 진로와 적성에 맞게 원하는 과목을 골라 듣는 고교학점제. 고교학점제로 대표되는 2022 교육과정이 올해 완전히 정착합니다. 초등학교 1학년부터 고등학교 3학년까지 모든 학생이 2022 개정...",
+      "url": "http://v.daum.net/v/20270101190406309",
+      "press": "EBS",
+      "mediaType": "중앙지",
+      "category": "학생·입시",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2027-01-01T10:58:49.726Z",
+      "publishedDateKST": "2027-01-01",
+      "collectors": [
+        "Daum"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.225Z",
+      "starred": false,
+      "read": false
+    },
     {
       "id": "4918b6c90042b568",
       "title": "취약아동 집중지원…빈곤 대물림 끊은 英새 창 열림",
@@ -831,7 +1371,7 @@
       "url": "https://www.kukinews.com/article/view/kuk202701010004?mtm_campaign=naver",
       "press": "쿠키뉴스",
       "mediaType": "인터넷 신문",
-      "category": "안전·복지",
+      "category": "예산·행정",
       "topics": [
         "충남교육청",
         "교육이슈"
@@ -934,7 +1474,7 @@
       "url": "https://cp.news.search.daum.net/p/186286067",
       "press": "뉴스핌",
       "mediaType": "중앙지",
-      "category": "교육정책",
+      "category": "안전·복지",
       "topics": [
         "충남교육청",
         "교육이슈"
@@ -10070,6 +10610,26 @@
         "Google"
       ],
       "collectedAt": "2026-12-29T09:47:18.324Z",
+      "starred": false,
+      "read": false
+    },
+    {
+      "id": "8814015eb8ea2ef2",
+      "title": "교육부, 교육공동체 신뢰 회복 및 청년 지원 강화를 위한 교육부 조직개편 추진",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43bzhseEFvSmdLVzV2STRldXR1cEc5VlM3bzl1NDlIRmZuQ3d6RXZFVXh6YzhpQ0dudzdiNUpUbUJxSl9SOGdjNEMtcTZQbkYtWVFKVlZ3cGdWb18tTjJmeG5FRThud3A3ajM4Rg?oc=5",
+      "press": "서울포커스",
+      "mediaType": "인터넷 신문",
+      "category": "교육정책",
+      "topics": [
+        "교육이슈"
+      ],
+      "publishedAt": "2026-12-29T08:16:01.000Z",
+      "publishedDateKST": "2026-12-29",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.224Z",
       "starred": false,
       "read": false
     },
@@ -43008,6 +43568,26 @@
       "read": false
     },
     {
+      "id": "ab54daa55793f63f",
+      "title": "충남교육청, 2026학년도 충남 직업교육 토론회 개최",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QRl9SbHplT0ZFUTlXZU9ER1V0NmtwazRSVnp6Qi1wSFJ3QzF1NUhLUlF3bUNaRzJfUUt5RWt4N3hGeHh4aE9zY3pRaDdqRTlBRjJhNnNST2xsTlNyUi03T0xKd0dlUjZ5R09mYXl3QQ?oc=5",
+      "press": "금산중앙신문방송",
+      "mediaType": "충남 지역신문",
+      "category": "행사·협약",
+      "topics": [
+        "충남교육청"
+      ],
+      "publishedAt": "2026-12-18T12:37:03.000Z",
+      "publishedDateKST": "2026-12-18",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.224Z",
+      "starred": false,
+      "read": false
+    },
+    {
       "id": "cf84f0f823f04a4f",
       "title": "충남교육청, 어려운 재정 여건 속 특별 지원금(인센티브) 20억 원 확보",
       "summary": "",
@@ -67411,6 +67991,26 @@
       "read": false
     },
     {
+      "id": "cba765453fa5afb5",
+      "title": "부여고 구석호, 항공우주과학경진대회 드론부문 '최우수상'",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81STNHU2p5eHA4aTY0aXJlMFVzOEpnUmRmSjRFUjlkMWgyWWNCSkhCWFBkNDRxOHRvN3J5Vkw0MUZNNVBpb29DcUpxVGJ5TGNCQ1c3c0FqUmlpQmJMMlVFX25yRW1LZkhN0gFsQVVfeXFMTmE2RXI1YjZ2TXBzMDQ2TFZmLWZXRHVpSzQyemw0bHRzZGdacW91LVlhdjRnZHRIX19nZl9SUlNoeVc1Yno0Wmp5WTZmYzlMUURJOGwtVVFtZm5QM1l4TGh6VkhldXZ5QmQ2VmRq?oc=5",
+      "press": "중부매일",
+      "mediaType": "충남 지역신문",
+      "category": "학생·입시",
+      "topics": [
+        "부여고등학교"
+      ],
+      "publishedAt": "2024-10-21T17:37:04.000Z",
+      "publishedDateKST": "2024-10-22",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.222Z",
+      "starred": false,
+      "read": false
+    },
+    {
       "id": "2ab41b7104034e4b",
       "title": "부여교육지원청, 2024년 영재혁신프로그램 운영",
       "summary": "",
@@ -68291,6 +68891,26 @@
       "collectedAt": "2026-12-15T06:07:12.724Z",
       "starred": false,
       "category": "기타",
+      "read": false
+    },
+    {
+      "id": "fdacf75ae44181c0",
+      "title": "부여고, 독서골든벨 대회 쾌거",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1veWF2am52VmdqU1F0VmgtbWZXbTEzWjlYWlA0Wm8yWFB4cW5Jc3RWU1BkTjFLaVN0eFE3NTZPbUl0T2NMYkJEbVYzLVNzTUdIMTJPdU9SZkFCczhiMVhqNHpFM1p4cFdB?oc=5",
+      "press": "충청신문",
+      "mediaType": "충남 지역신문",
+      "category": "학생·입시",
+      "topics": [
+        "부여고등학교"
+      ],
+      "publishedAt": "2011-09-25T07:00:00.000Z",
+      "publishedDateKST": "2011-09-25",
+      "collectors": [
+        "Google"
+      ],
+      "collectedAt": "2027-01-01T22:58:51.222Z",
+      "starred": false,
       "read": false
     },
     {
